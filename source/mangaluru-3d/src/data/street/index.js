@@ -18,5 +18,6 @@ import milagres from './milagres.json' with { type: 'json' };
 import bejaikapikad from './bejaikapikad.json' with { type: 'json' };
 import kapikadroad from './kapikadroad.json' with { type: 'json' };
 import honnakatte from './honnakatte.json' with { type: 'json' };
+import honnakattenorth from './honnakattenorth.json' with { type: 'json' };
 /** All records, with e and n in metres added (and to: the other end, for a stretch). */
-export const STREET = [court, courts, hampankatta, clocktower, mgroad, maidan, stand, balmatta, groundMgroad, groundKsrao, groundJyoti, groundBunts, balmattacross, milagres, bejaikapikad, kapikadroad, honnakatte].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });
+export const STREET = [court, courts, hampankatta, clocktower, mgroad, maidan, stand, balmatta, groundMgroad, groundKsrao, groundJyoti, groundBunts, balmattacross, milagres, bejaikapikad, kapikadroad, honnakatte, honnakattenorth].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });

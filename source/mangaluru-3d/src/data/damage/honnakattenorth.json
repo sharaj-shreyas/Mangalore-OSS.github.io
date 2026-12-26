@@ -1,0 +1,165 @@
+[
+  {
+    "id": "honnakattenorth-1",
+    "kind": "no-footpath",
+    "what": "West side, 158 to 208 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8048702,
+    "lat": 12.9693601,
+    "to": [
+      74.8047712,
+      12.9698045
+    ],
+    "length_m": 50.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eiREEvSu24oj5Qk9olsJ9g&heading=347&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-2",
+    "kind": "no-footpath",
+    "what": "West side, 208 to 258 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8047748,
+    "lat": 12.9698052,
+    "to": [
+      74.8046998,
+      12.9702593
+    ],
+    "length_m": 50.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kuSWr_BJfMEnHlNPFEjsgw&heading=347&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-3",
+    "kind": "no-footpath",
+    "what": "West side, 258 to 308 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8047035,
+    "lat": 12.9702598,
+    "to": [
+      74.8046452,
+      12.9707088
+    ],
+    "length_m": 50.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HtSWZnvw-pQMvLJeWoEErQ&heading=347&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-4",
+    "kind": "no-footpath",
+    "what": "West side, 308 to 358 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8046452,
+    "lat": 12.9707088,
+    "to": [
+      74.804587,
+      12.9711568
+    ],
+    "length_m": 50.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CH6D0wwxVeuOhloSPCFSkw&heading=347&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-5",
+    "kind": "no-footpath",
+    "what": "East side, 158 to 195 m north of Honnakatte junction: no footpath, only a strip of grass before the wall",
+    "lon": 74.8050689,
+    "lat": 12.9694076,
+    "to": [
+      74.8049963,
+      12.9697317
+    ],
+    "length_m": 36.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V9pr7_tcaz0Nppbtm1aYZQ&heading=76&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-6",
+    "kind": "no-footpath",
+    "what": "East side, 195 to 248 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8049963,
+    "lat": 12.9697317,
+    "to": [
+      74.8049113,
+      12.9701966
+    ],
+    "length_m": 52.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6EntF7HNCdttLgemmJRhYA&heading=167&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-7",
+    "kind": "no-footpath",
+    "what": "East side, 248 to 303 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8049113,
+    "lat": 12.9701966,
+    "to": [
+      74.8048466,
+      12.9706878
+    ],
+    "length_m": 54.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Lc2MYgAPcD7PwHauBeQ_lA&heading=347&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-8",
+    "kind": "no-footpath",
+    "what": "East side, 303 to 358 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8048466,
+    "lat": 12.9706878,
+    "to": [
+      74.8047826,
+      12.9711814
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2023-04",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YoU1rwFUg7jciWx-03sf3A&heading=167&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakattenorth-9",
+    "kind": "open-drain",
+    "what": "East side before the first granite yard: shallow ditch with loose stones at its edge",
+    "lon": 74.8049433,
+    "lat": 12.9702869,
+    "to": [
+      74.8049442,
+      12.9703363
+    ],
+    "length_m": 5.5,
+    "width_m": 0.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Lc2MYgAPcD7PwHauBeQ_lA&heading=76&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

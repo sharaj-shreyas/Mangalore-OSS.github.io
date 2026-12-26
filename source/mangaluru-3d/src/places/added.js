@@ -9,5 +9,7 @@ import bejaikapikad from './bejaikapikad/place.json' with { type: 'json' };
 import kapikadroad from './kapikadroad/place.json' with { type: 'json' };
 import honnakatte from './honnakatte/place.json' with { type: 'json' };
 import { withStreet as honnakatteStreet } from './honnakatte/street.js';
+import honnakattenorth from './honnakattenorth/place.json' with { type: 'json' };
+import { withStreet as honnakattenorthStreet } from './honnakattenorth/street.js';
 
-export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad].map(fromMap), honnakatteStreet(fromMap(honnakatte))];
+export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad].map(fromMap), honnakatteStreet(fromMap(honnakatte)), honnakattenorthStreet(fromMap(honnakattenorth))];
