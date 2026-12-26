@@ -1,0 +1,10 @@
+// The street's own measure for street.js and build.js, as in place.json: s metres north along the middle of the divider from Honnakatte junction (this place starts at 358), t metres to the right (east) of it.
+// The first twelve corners are the same as in ../honnakattenorth/line.js, so that both places meet. The others lie on a smooth curve through the lamp posts of the divider, sighted from Street View positions of 2022 and 2025: the road turns by about 11 degrees to the left and then back. Metres of the scene: [e, n].
+const A = [[-4302.85, 10195.22], [-4309.3, 10213.1], [-4329, 10267.7], [-4337.7, 10296], [-4344.1, 10319.7], [-4352, 10352.1], [-4364.0, 10408.0], [-4368.35, 10438.2], [-4372.05, 10466.5], [-4375.6, 10495.0], [-4379.4, 10524.9], [-4382.9, 10552.2], [-4385.41, 10572.0], [-4388.15, 10595.0], [-4391.06, 10620.0], [-4394.0, 10645.0], [-4397.08, 10670.0], [-4400.45, 10695.0], [-4403.45, 10715.0], [-4406.79, 10735.0], [-4410.52, 10755.0], [-4414.65, 10775.0], [-4419.21, 10795.0], [-4424.2, 10815.0], [-4429.6, 10835.0], [-4435.38, 10855.0], [-4441.48, 10875.0], [-4447.83, 10895.0], [-4454.32, 10915.0], [-4460.84, 10935.0], [-4467.24, 10955.0], [-4473.36, 10975.0], [-4479.01, 10995.0], [-4483.98, 11015.0], [-4488.04, 11035.0], [-4490.95, 11055.0], [-4492.53, 11080.0], [-4496.13, 11110.0]];
+const PARTS = A.slice(1).map((q, i) => { const p = A[i], l = Math.hypot(q[0] - p[0], q[1] - p[1]); return { p, l, u: [(q[0] - p[0]) / l, (q[1] - p[1]) / l] }; }); PARTS.reduce((s, q) => (q.from = s, s + q.l), 0);
+const part = (s) => PARTS.find((q) => s <= q.from + q.l) || PARTS.at(-1);
+export const place = (s, t) => { const { p, u, from } = part(s), d = s - from; return [p[0] + u[0] * d + u[1] * t, p[1] + u[1] * d - u[0] * t]; };
+/** Turn of the scene that makes -z look along the road at s. */
+export const north = (s) => { const { u } = part(s); return Math.atan2(-u[0], u[1]); };
+/** The same as a compass direction. */
+export const compass = (s) => { const { u } = part(s); return (Math.atan2(u[0], u[1]) * 180 / Math.PI + 360) % 360; };

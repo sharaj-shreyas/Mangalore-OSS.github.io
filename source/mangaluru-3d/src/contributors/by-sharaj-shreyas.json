@@ -2,10 +2,11 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sharaj-shreyas",
   "github": "sharaj-shreyas",
-  "did": "NH 66 in Surathkal: Honnakatte junction to 358 m north",
+  "did": "NH 66 in Surathkal: Honnakatte junction to 858 m north",
   "areas": [
     "honnakatte",
-    "honnakattenorth"
+    "honnakattenorth",
+    "hosabettu"
   ],
   "made_with": [
     {

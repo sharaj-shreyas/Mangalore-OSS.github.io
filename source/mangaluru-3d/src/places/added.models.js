@@ -10,5 +10,6 @@ import * as theresa from './theresa/build.js';
 import { hpcreamth } from './theresa/front.js';
 import * as honnakatte from './honnakatte/build.js';
 import * as honnakattenorth from './honnakattenorth/build.js';
+import * as hosabettu from './hosabettu/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...honnakattenorth };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...honnakattenorth, ...hosabettu };

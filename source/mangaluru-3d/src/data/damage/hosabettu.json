@@ -1,0 +1,389 @@
+[
+  {
+    "id": "hosabettu-1",
+    "kind": "no-footpath",
+    "what": "West side, 358 to 413 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.804587,
+    "lat": 12.9711568,
+    "to": [
+      74.8045249,
+      12.9716514
+    ],
+    "length_m": 55.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Fzhhg-joQlzd4Xw5PTwQBQ&heading=353&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-2",
+    "kind": "no-footpath",
+    "what": "West side, 413 to 468 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8045249,
+    "lat": 12.9716514,
+    "to": [
+      74.8044656,
+      12.9721445
+    ],
+    "length_m": 54.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ObLX6X7eNLKLKbW44Pb3Rw&heading=353&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-3",
+    "kind": "no-footpath",
+    "what": "West side, 468 to 523 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8044656,
+    "lat": 12.9721445,
+    "to": [
+      74.8043985,
+      12.9726347
+    ],
+    "length_m": 54.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VJoVq84Wc9L4lknwZ3q4gQ&heading=353&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-4",
+    "kind": "no-footpath",
+    "what": "West side, 523 to 578 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8043985,
+    "lat": 12.9726347,
+    "to": [
+      74.8043116,
+      12.9731191
+    ],
+    "length_m": 54.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AtOdOHOVKT9CA6wc8Y6ZmQ&heading=351&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-5",
+    "kind": "no-footpath",
+    "what": "West side, 578 to 633 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8043116,
+    "lat": 12.9731191,
+    "to": [
+      74.8041989,
+      12.9735996
+    ],
+    "length_m": 54.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0MnMEPjeTsOZcDJcfjjNjw&heading=348&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-6",
+    "kind": "no-footpath",
+    "what": "West side, 633 to 688 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8041989,
+    "lat": 12.9735996,
+    "to": [
+      74.8040612,
+      12.9740729
+    ],
+    "length_m": 54.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q7UQ-M6KTgnEVclVjxrHhQ&heading=344&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-7",
+    "kind": "no-footpath",
+    "what": "West side, 688 to 706 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8040612,
+    "lat": 12.9740729,
+    "to": [
+      74.8040122,
+      12.9742271
+    ],
+    "length_m": 17.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4FE6ZOCIooz10ol2YzzCLQ&heading=10&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-8",
+    "kind": "no-footpath",
+    "what": "West side, 717 to 770 m north of Honnakatte junction: no footpath, people walk on the dusty strip beside the road",
+    "lon": 74.8039817,
+    "lat": 12.9743213,
+    "to": [
+      74.803831,
+      12.9747775
+    ],
+    "length_m": 53.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_U0D-OIDriQeXtV888CQSg&heading=341&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-9",
+    "kind": "no-footpath",
+    "what": "West side, 780 to 820 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8038025,
+    "lat": 12.9748648,
+    "to": [
+      74.8036977,
+      12.9752136
+    ],
+    "length_m": 40.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3e8MoCzuckvOk9mcM56OgQ&heading=343&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-10",
+    "kind": "no-footpath",
+    "what": "West side, 820 to 858 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8036977,
+    "lat": 12.9752136,
+    "to": [
+      74.8036172,
+      12.9755554
+    ],
+    "length_m": 38.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8CPn8zoG5oYWWzXe93uKmw&heading=346&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-11",
+    "kind": "no-footpath",
+    "what": "East side, 358 to 413 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8047826,
+    "lat": 12.9711814,
+    "to": [
+      74.8047207,
+      12.9716738
+    ],
+    "length_m": 54.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2023-04",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ecn-W4weyklB4zrHPUEl8g&heading=83&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-12",
+    "kind": "no-footpath",
+    "what": "East side, 413 to 468 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8047207,
+    "lat": 12.9716738,
+    "to": [
+      74.8046613,
+      12.9721682
+    ],
+    "length_m": 55.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_i6_vAY65NrZ8DtonM4lIA&heading=84&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-13",
+    "kind": "no-footpath",
+    "what": "East side, 468 to 523 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8046613,
+    "lat": 12.9721682,
+    "to": [
+      74.8045935,
+      12.9726634
+    ],
+    "length_m": 55.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UXF6zoTKK3pdTarhMbpZtw&heading=85&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-14",
+    "kind": "no-footpath",
+    "what": "East side, 523 to 578 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8045935,
+    "lat": 12.9726634,
+    "to": [
+      74.8045048,
+      12.9731582
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cu2Jf8EupqqVLCCoE7qBA&heading=83&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-15",
+    "kind": "no-footpath",
+    "what": "East side, 586 to 641 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8044898,
+    "lat": 12.973229,
+    "to": [
+      74.8043706,
+      12.9737181
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vgyJSNq6HlRJnuzjtrroPg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-16",
+    "kind": "no-footpath",
+    "what": "East side, 641 to 696 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8043706,
+    "lat": 12.9737181,
+    "to": [
+      74.804228,
+      12.9741995
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6d7to0XgnAWnJCEDXochfg&heading=162&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-17",
+    "kind": "no-footpath",
+    "what": "East side, 706 to 748 m north of Honnakatte junction: no footpath, people walk on the dusty strip beside the road",
+    "lon": 74.8042001,
+    "lat": 12.9742857,
+    "to": [
+      74.8040809,
+      12.9746477
+    ],
+    "length_m": 42.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GlRzgxWKTrR-psjiJTx89g&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-18",
+    "kind": "no-footpath",
+    "what": "East side, 760 to 810 m north of Honnakatte junction: no footpath, people walk on the dusty strip and the earth beside the road",
+    "lon": 74.8040469,
+    "lat": 12.9747503,
+    "to": [
+      74.8039125,
+      12.9751792
+    ],
+    "length_m": 49.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FQnN-h6M8uRs68hsypGBw&heading=162&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-19",
+    "kind": "no-footpath",
+    "what": "East side, 810 to 858 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8039125,
+    "lat": 12.9751792,
+    "to": [
+      74.8038104,
+      12.9755938
+    ],
+    "length_m": 47.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7Xc02JUohC2gDwrRV2sIFg&heading=172&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-20",
+    "kind": "pothole",
+    "what": "East side: shallow hollow full of rain water before the long showroom",
+    "lon": 74.8046999,
+    "lat": 12.9720046,
+    "length_m": 6,
+    "width_m": 1.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_i6_vAY65NrZ8DtonM4lIA&heading=84&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-21",
+    "kind": "broken-surface",
+    "what": "East side at 2nd Cross Road: edge of the asphalt broken off",
+    "lon": 74.8042292,
+    "lat": 12.9742853,
+    "length_m": 2.4,
+    "width_m": 0.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hOjfeBh5y0Ki1vOz-Z4KsQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "hosabettu-22",
+    "kind": "broken-surface",
+    "what": "East side: hole in the paved strip opposite the bus shelter",
+    "lon": 74.8040452,
+    "lat": 12.9747555,
+    "length_m": 1.2,
+    "width_m": 0.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FQnN-h6M8uRs68hsypGBw&heading=162&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

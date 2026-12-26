@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hosabettu-x1",
+    "kind": "zebra-crossing",
+    "road": "NH 66",
+    "what": "East side, about 34 m north of the middle of 2nd Cross Road: white bars on the paved strip only; the carriageway beside it has new asphalt without bars",
+    "lon": 74.8041095,
+    "lat": 12.9745264,
+    "to": [
+      74.8041516,
+      12.9745398
+    ],
+    "width_m": 3.3,
+    "bars": 7,
+    "condition": "clear",
+    "dropped_kerb": "none",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GlRzgxWKTrR-psjiJTx89g&heading=71&pitch=0&fov=90",
+    "basis_position": "measured"
+  }
+]

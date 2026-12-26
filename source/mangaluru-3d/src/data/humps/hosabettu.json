@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hosabettu-h1",
+    "kind": "speed-bump",
+    "road": "NH 66",
+    "what": "East side, south of the crossing: yellow and black blocks on the paved strip only, the carriageway has none",
+    "lon": 74.8041337,
+    "lat": 12.9744591,
+    "to": [
+      74.8041705,
+      12.9744708
+    ],
+    "along_m": 0.4,
+    "height_cm": 5,
+    "material": "not-seen",
+    "paint": "clear",
+    "warning_sign": "not-seen",
+    "note": "height_cm is estimated.",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GlRzgxWKTrR-psjiJTx89g&heading=71&pitch=0&fov=90",
+    "basis_position": "measured"
+  },
+  {
+    "id": "hosabettu-h2",
+    "kind": "speed-bump",
+    "road": "NH 66",
+    "what": "East side, north of the crossing: yellow and black blocks on the paved strip only, the carriageway has none",
+    "lon": 74.8040799,
+    "lat": 12.9746217,
+    "to": [
+      74.8041202,
+      12.9746346
+    ],
+    "along_m": 0.4,
+    "height_cm": 5,
+    "material": "not-seen",
+    "paint": "clear",
+    "warning_sign": "not-seen",
+    "note": "height_cm is estimated.",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AaQa4QwjhhRtuuD_uC7LoQ&heading=72&pitch=0&fov=90",
+    "basis_position": "measured"
+  },
+  {
+    "id": "hosabettu-h3",
+    "kind": "rumble-strips",
+    "road": "NH 66",
+    "what": "Northbound carriageway before the junction: three thin white bars across the road",
+    "lon": 74.804123,
+    "lat": 12.973915,
+    "to": [
+      74.8041982,
+      12.9739363
+    ],
+    "along_m": 2.4,
+    "height_cm": 1,
+    "material": "not-seen",
+    "paint": "worn",
+    "warning_sign": "yes",
+    "note": "height_cm is estimated; it may be paint only. A triangular sign stands on the divider beside it, seen from behind.",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q7UQ-M6KTgnEVclVjxrHhQ&heading=344&pitch=0&fov=90",
+    "basis_position": "measured"
+  }
+]
