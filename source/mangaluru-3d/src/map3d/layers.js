@@ -1,5 +1,5 @@
 // What the 3D map can show. Each layer is a question somebody may ask of the city: where are potholes, where do street lights stand, what is already built?
-// Only things that were seen or reported. Nothing invented for the race, nothing proposed.
+// Only things that were seen or reported; nothing invented for the race. The one exception is the view "Imagined lines": three ideas of our own for a tram or a metro, which say on every card that they are imagined and show only when somebody opens that view.
 // load() gives points {e, n, y?, t: heading, more: [lines], link?, old?: repaired since} and, for stretches, `to`. A new layer is one more entry here.
 import { toMetres } from '../geo.js';
 const day = (s) => { const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s || ''); return m ? `${m[3] ? +m[3] + ' ' : ''}${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m[2] - 1]} ${m[1]}` : s || ''; };
@@ -16,6 +16,8 @@ const big = (d) => { const s = [d.length_m, d.width_m].filter(Boolean).join(' by
 const DRAIN = { open: 'Open drain', covered: 'Covered drain', grate: 'Drain grate', manhole: 'Manhole lid', culvert: 'Stream under the road' }, STATE = { broken: 'broken', blocked: 'blocked', worn: 'worn' };
 const PARKED = { cars: 'cars', bikes: 'scooters and motorcycles', autorickshaws: 'auto rickshaws', mixed: 'all kinds of vehicles' }, RULE = { marked: 'Bays are painted', signed: 'A sign allows it', informal: 'People simply park here', forbidden: 'A sign forbids it' };
 const TREE = { 'Cocos nucifera': 'Coconut palm', 'Dypsis lutescens': 'Areca palm', 'Roystonea regia': 'Royal palm', 'Ficus benghalensis': 'Banyan', 'Terminalia catappa': 'Indian almond', 'Monoon longifolium': 'Mast tree', 'Delonix regia': 'Gulmohar', 'Samanea saman': 'Rain tree', 'Mangifera indica': 'Mango' };
+const lines = async () => (await import('../improve/metro.lines.json', { with: { type: 'json' } })).default, idea = ([e, n], s, what, how) => ({ e, n, t: `${s.en} \u00b7 ${s.kn}`, more: [`Stop of an imagined ${what}. Our own idea; nobody plans it`, how] });
+const stations = async (k, what, how) => { const { STOPS } = await import('../improve/metro.sizes.js'), D = (await lines())[k]; return D.stops.map((s) => { const p = D.pts[Math.round(s.x / D.step)]; return idea(p, STOPS.find((q) => q.id === s.id), what, how(p[3] - p[2])); }); };
 export const LAYERS = [
   { id: 'built', name: 'Streets built in 3D', hue: '42 90% 72%', load: async () => [] }, // the streets themselves glow: see index.js
   { id: 'holes', name: 'Potholes in pictures', hue: '8 95% 62%', load: () => damage((d) => d.found_by !== 'mangalore-potholes' && !FEET.includes(d.kind)) },
@@ -32,11 +34,15 @@ export const LAYERS = [
   { id: 'parking', name: 'Parking places', hue: '250 85% 78%', load: async () => (await street('parking-place')).map((d) => dot(d, `Parking for ${PARKED[d.vehicles] || 'vehicles'}`, [[RULE[d.official], d.spaces && `about ${d.spaces} fit`].filter(Boolean).join(', ')])) },
   { id: 'stops', name: 'Bus shelters and auto stands', hue: '150 70% 60%', load: async () => points((await import('../../../../data/mangaluru-3d/layers/stops-and-stands.geojson?raw')).default).filter((q) => q.p.kind !== 'police-kiosk').map(({ e, n, p }) => ({ e, n, t: p.kind === 'bus-shelter' ? 'Bus shelter' : 'Auto stand', more: ['Placed from pictures'] })) },
   { id: 'seats', name: 'Benches and other street furniture', hue: '18 60% 70%', load: async () => [...points((await import('../../../../data/mangaluru-3d/layers/poles.geojson?raw')).default).filter((q) => q.p.kind === 'bench').map(({ e, n }) => ({ e, n, t: 'Bench', more: ['Placed from pictures'] })), ...(await street(['street-furniture', 'access-aid'])).map((d) => dot(d, (d.item || 'street furniture').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()), [big(d)]))] },
+  // way(): a line to draw on the ground, px: how wide it looks from far away. All three keep to the same road, so the map draws them side by side, `aside` metres apart; the stops stand where they really are
+  { id: 'tramline', name: 'Imagined tram', hue: '42 90% 66%', px: 3.5, aside: -13, way: async () => (await lines()).tram.pts, load: async () => (await lines()).tram.stops.map((s) => idea(s.p, s, 'tram', 'Level with the street')) },
+  { id: 'metroup', name: 'Imagined metro on pillars', hue: '172 75% 58%', px: 3.5, aside: 0, way: async () => (await lines()).over.pts.map((p) => p.slice(0, 2)), load: () => stations('over', 'metro on pillars', (d) => `Rails ${d.toFixed(0)} m above the street`) },
+  { id: 'metrodown', name: 'Imagined metro under the street', hue: '328 85% 70%', px: 3.5, aside: 13, way: async () => (await lines()).under.pts.map((p) => p.slice(0, 2)), load: () => stations('under', 'metro under the street', (d) => `Rails ${(-d).toFixed(0)} m below the street`) },
 ];
 /** What one looks at, one thing at a time. says(count, D): the one line above the map; [layer, words] is written in the colour of that layer and switches it on and off. */
 const num = (n, one, more = one + 's') => `${n.toLocaleString('en')} ${n === 1 ? one : more}`;
 export const VIEWS = [
-  { id: 'contributions', name: 'Contributions', icon: 'heatcity', layers: ['built'], says: (c, D) => [['built', `${D.share_percent}% of Mangaluru\u2019s streets`], ' stand in 3D so far. Yours could be next.'] },
+  { id: 'contributions', name: 'Contributions', icon: 'heatcity', layers: ['built'], says: (c, D) => [['built', `${D.in_3d_percent}% of Mangaluru\u2019s streets`], ' stand in 3D so far. Yours could be next.'] },
   { id: 'damage', name: 'Potholes', icon: 'hole', layers: ['reported', 'holes'], says: (c) => [['reported', `${num(c.reported, 'spot')} reported by people`], ' in 2025 and ', ['holes', `${num(c.holes, 'more', 'more')}`], ' seen in street pictures.'] },
   { id: 'walking', name: 'On foot', icon: 'walk', layers: ['zebra', 'feet', 'walks'], says: (c) => [['zebra', c.zebra ? num(c.zebra, 'zebra crossing') : 'No zebra crossing marked yet'], ', ', ['feet', num(c.feet, 'broken footpath')], ' and ', ['walks', num(c.walks, 'measured width', 'measured widths')], ' so far.'] },
   { id: 'water', name: 'Water', icon: 'drain', layers: ['drains', 'openDrains'], says: (c) => [['drains', num(c.drains, 'drain or lid', 'drains and lids')], ' and ', ['openDrains', num(c.openDrains, 'open drain')], ' recorded so far. Many more are still to be written down.'] },
@@ -44,5 +50,6 @@ export const VIEWS = [
   { id: 'parking', name: 'Parking', icon: 'parked', layers: ['parking'], says: (c) => [['parking', num(c.parking, 'place')], ' where people park, on the road, the footpath or a yard.'] },
   { id: 'lamps', name: 'Street lights', icon: 'heatlight', layers: ['lamps'], says: (c) => [['lamps', num(c.lamps, 'street light')], ' along the streets built so far. Dark gaps have none that we could see.'] },
   { id: 'trees', name: 'Trees', icon: 'leaves', layers: ['trees'], says: (c) => [['trees', num(c.trees, 'tree')], ' placed one by one from pictures.'] },
+  { id: 'ideas', name: 'Imagined lines', icon: 'tramlong', layers: ['tramline', 'metroup', 'metrodown'], says: () => ['Imagined, nobody\u2019s plan: a ', ['tramline', 'tram'], ', a ', ['metroup', 'metro on pillars'], ' and a ', ['metrodown', 'metro under the street'], ', State Bank to KSRTC.'] },
 ];
 export const houses = async () => JSON.parse((await import('../../../../data/mangaluru-3d/layers/buildings.geojson?raw')).default).features.filter((f) => f.properties.status !== 'removed').map((f) => ({ p: f.geometry.coordinates[0].slice(0, -1).map((c) => toMetres(...c)), H: f.properties.height_m || 6 }));

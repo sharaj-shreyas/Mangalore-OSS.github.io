@@ -2,11 +2,14 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sarwin89",
   "github": "sarwin89",
-  "did": "Balmatta Cross Road; Bejai-Kapikad road, 300 m",
+  "did": "Balmatta Cross Road; Bejai Kavoor and Bejai-Kapikad road, 690 m",
   "areas": [
     "balmattacross",
     "bejaikapikad",
-    "kapikadroad"
+    "kapikadroad",
+    "lalbaghbejai",
+    "bejaikavoor",
+    "bejaijunction"
   ],
   "made_with": [
     {

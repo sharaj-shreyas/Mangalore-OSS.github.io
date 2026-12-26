@@ -1,0 +1,27 @@
+{
+ "note": "Water may stand here. Simulation only, 120 mm/h for one hour with assumed drains.",
+ "trials": 20,
+ "places": [
+  {
+   "e": -690,
+   "n": 1158,
+   "street": "MG Road",
+   "mm": 82,
+   "share": 1
+  },
+  {
+   "e": -348,
+   "n": 106,
+   "street": "MG Road",
+   "mm": 430,
+   "share": 0.6
+  },
+  {
+   "e": -658,
+   "n": -1644,
+   "street": "Maidan Road",
+   "mm": 166,
+   "share": 0.6
+  }
+ ]
+}

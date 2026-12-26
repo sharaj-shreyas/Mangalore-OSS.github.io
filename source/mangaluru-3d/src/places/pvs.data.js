@@ -118,7 +118,7 @@ export default {
     // forecourt of the PVS building
     ['scooter', -337.3, -5.2, 264], ['bike', -337.6, -6.3, 272], ['bike', -337.4, -7.4, 258], ['scooter', -337.6, -8.5, 268], ['bike', -338.6, -12.6, 281], ['scooter', -338.2, -13.8, 262], ['bike', -338.7, -15, 274], ['scooter', -338.4, -16.1, 255], ['bike', -339, -18.6, 290], ['scooter', -339.4, -19.9, 268], ['auto', -346.4, -15.4, 325], ['auto', -349, -18.4, 318],
     // taxis under the shelter
-    ['sedan', -357.6, -23.4, 324, { color: '#efeeea' }], ['sedan', -360.4, -24.9, 327, { color: '#e8e8e4' }], ['sedan', -363, -26.6, 322, { color: '#f1f0ec' }],
+    ['sedan', -356.45, -22.17, 330, { color: '#efeeea' }], ['sedan', -358.8, -23.51, 331, { color: '#e8e8e4' }], ['sedan', -361.14, -24.85, 329, { color: '#f1f0ec' }], // nose to the road, side by side (May 2025)
     // the sweet shop's yard: a white van by the steps, a white car across the paving
     ['mpv', -391.6, -42.4, 48, { color: '#eceae6' }], ['suv', -400.6, -48.6, 160, { color: '#efefec' }],
     // two-wheelers in front of the glass buildings

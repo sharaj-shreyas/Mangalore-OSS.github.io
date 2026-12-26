@@ -2,7 +2,7 @@
 // The positions of the first look and the evening video are in src/data/sources.js under `mgroad`.
 const pano = (id, lat, lon, heading) => `https://www.google.com/maps/@?api=1&map_action=pano&pano=${id}${lat ? `&viewpoint=${lat},${lon}` : ''}&heading=${heading}`;
 export const MGROAD = {
-  file: 'src/places/mgroad.data.js, mgroad.build.js, mgroad.kit.js, mgroad.art.js, mgroad.junc.js, mgroad.mid.js, mgroad.lal.js, mgroad.light.js, mgroad.far.js, mgroad.palm.js, mgroad.green.js, mgroad.trees.js, mgroad.wild.js, mgroad.fill.js, mgroad.north.js, mgroad.north.build.js, mgroad.mall.js, mgroad.mall.build.js, mgroad.records.js', what: 'MG Road from PVS Circle to Lalbagh, both sides', imagery: '2025-05', looked: '2026-12-24',
+  file: 'src/places/mgroad.data.js, mgroad.build.js, mgroad.kit.js, mgroad.art.js, mgroad.junc.js, mgroad.mid.js, mgroad.lal.js, mgroad.light.js, mgroad.far.js, mgroad.palm.js, mgroad.green.js, mgroad.trees.js, mgroad.wild.js, mgroad.fill.js, mgroad.north.js, mgroad.north.build.js, mgroad.mall.js, mgroad.mall.build.js, mgroad.gap.js, mgroad.gap.build.js, mgroad.records.js', what: 'MG Road from PVS Circle to Lalbagh, both sides', imagery: '2025-05', looked: '2026-12-24',
   views: [
     { at: 'MG Road, by the law college, south end', link: pano('mtROhuuSBILT_YeHE9YJGA', 12.8793078, 74.8408816, 68), headings: [68, 248, 90, 235, 208, 215, 290] },
     { at: 'MG Road, by the law college, north end', link: pano('9Lom7Em7_q4h4zX_zA_HdA', 12.8795049, 74.8408152, 68), headings: [68, 248, 55, 75, 225, 262] },
@@ -36,6 +36,8 @@ export const MGROAD = {
     { at: 'MG Road, 485 m west and 461 m north of Radha Medicals', link: pano('KWoZ1yBRqJh1MRDd639GaA', 12.8800310, 74.8405922, 337), headings: [337] },
     { at: 'MG Road, 540 m west and 579 m north of Radha Medicals', link: pano('z4SeTaqgMTgU6GZACX0nuw', 12.8810923, 74.8400790, 337), headings: [337] },
     { at: 'MG Road, 595 m west and 698 m north of Radha Medicals', link: pano('J6gFC35vIDPXe9dV0VQH2g', 12.8821690, 74.8395750, 340), headings: [340] },
+    // 26 December 2026: the piece on to Bejai Kavoor Road
+    ...[['by the cream shop block', '12.8864075,74.8414969', [270, 95]], ['before the office, along the road', '12.8866936,74.8415843', [8]], ['before the office', '12.8868738,74.8415978', [270, 95]]].map(([at, q, headings]) => ({ at: `Lalbagh Road, ${at}`, link: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${q}&heading=${headings[0]}`, headings })),
     { at: 'MG Road, at Nehru Avenue, along the road', link: pano('cCxAGCGQmKnO-waZ-GNleA', 12.8840827, 74.8391631, 350), headings: [350] },
   ], newer: [],
 };

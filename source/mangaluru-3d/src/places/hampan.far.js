@@ -18,6 +18,17 @@ const E0 = -1200, N0 = -1560, W = 1440, D = 800, OLD = 800, ST = 20;
 const LANES = [[15, -360, -946, -391, -975, -422, -997, -470, -1032], [12, -190, -898, -150, -902, -90, -908], [7, -392, -917, -440, -926],
   // Noor Masjid Road, Mangalore Railway Station Road, Nandigudda Road, rest of Market Road, Maidan 1st Cross, Bunder Road, Maidan Road, Railway Station Road, Balmatta Road to the clock tower
   [9, -193, -903, -161, -932, -120, -964, -85, -1005, -68, -1034, -62, -1080, -71, -1144], [9, -225, -1010, -216, -1057, -210, -1127, -207, -1150], [9, -207, -1148, -132, -1150, -73, -1144, -16, -1165], [8, -486, -930, -527, -958, -585, -1034, -609, -1063], [7, -594, -1063, -556, -1141], [12, -518, -1141, -548, -1153, -588, -1176], [14, -518, -1141, -524, -1220, -533, -1272], [10, -530, -1266, -452, -1290], [14, -469, -1057, -504, -1138]];
+/** Shapes that stand only here: [outline, floors, tiled, wall]. With 0 floors nothing is drawn, only the ground is kept free. The far town reads the list too, so that it puts no house of the open map on top of them.
+ * The white church at the end of Mother Theresa Road (T4 and T7, heading 95, May 2025) is drawn in src/places/theresa: towers and gable in wall.js, the long side in church.js. The porch before them is on the open map, but trees hide it from the road. On the right before the church the white school block, about 15 m. */
+export const OWN = [
+  [[-90, -921.6, -50, -924.2, -50, -936.5, -90, -934.5], 0, 0, '#f6f6f2'], // nave
+  [[-74.5, -919.2, -60.2, -920.6, -60.2, -936, -74.5, -936], 0, 0, '#f6f6f2'], // its arm to the north
+  [[-82, -911.6, -68.8, -912, -68.8, -919, -82, -919], 0, 0, '#f6f6f2'], // low roof over the cars
+  [[-91, -918.6, -86, -918.2, -85.6, -923.2, -90.6, -923.6], 0, 0, '#f6f6f2'], // north tower
+  [[-89.6, -936.6, -84.6, -936.2, -84.2, -941.2, -89.2, -941.6], 0, 0, '#f6f6f2'], // south tower
+  [[-218, -921, -196, -911, -169, -970, -201, -984], 4, 0, '#eeeee8'], // school block
+  [[-107.1, -913.3, -94, -909.8, -98, -938.6, -110.1, -937], 0, 0, '#f6f6f2'], // porch and the feet of the towers
+];
 // [floors, tiled roof, e, n ...]
 export const HOUSES = [
   [2, 1, -504, -833, -491, -830, -478, -880, -491, -885], [2, 1, -478, -865, -454, -856, -449, -880, -470, -888], [3, 0, -449, -853, -414, -842, -408, -865, -443, -877], [2, 1, -440, -882, -393, -874, -390, -897, -431, -907],
@@ -49,8 +60,7 @@ export function buildSouth(root, cards, blocks) {
   const taken = [];
   { const B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), own = [];
     for (const [l, tile, ...p] of [...HOUSES, ...BEYOND.houses.map((h) => h.slice(1))]) { const v = []; for (let i = 0; i < p.length; i += 2) v.push([p[i], p[i + 1]]); const c = [0, 1].map((k) => v.reduce((s, q) => s + q[k], 0) / v.length); if (B.some((b) => within(b, ...c) || v.some((q) => within(b, ...q)) || b.some((q) => within(v, ...q))) || v.some((q) => { const r = around(...q)[0]; return r && r.gap < 1; })) continue; taken.push(v); own.push({ p, l, tile, src: 1, wall: BEYOND.houses.find((h) => h[3] === p[0] && h[4] === p[1])?.[0], near: Math.hypot(c[0] + 300, c[1] + 880) < 170 }); }
-    // the white church at the end of Mother Theresa Road, only its shape: long roof and two square towers, 23 m high (T4 and T7, heading 95, May 2025); before it on the right the white school block, about 15 m
-    for (const [p, l, tile, wall] of [[[-87, -924, -38, -920, -35, -937, -84, -941], 4, 1, '#f4f4f0'], [[-91, -918.6, -86, -918.2, -85.6, -923.2, -90.6, -923.6], 7, 0, '#f6f6f2'], [[-89.6, -936.6, -84.6, -936.2, -84.2, -941.2, -89.2, -941.6], 7, 0, '#f6f6f2'], [[-218, -921, -196, -911, -169, -970, -201, -984], 4, 0, '#eeeee8']]) { own.push({ p, l, tile, src: 1, wall, near: false }); taken.push([0, 2, 4, 6].map((i) => [p[i], p[i + 1]])); } blocks?.(own); }
+    for (const [p, l, tile, wall] of OWN) { if (l) own.push({ p, l, tile, src: 1, wall, near: false }); taken.push([0, 2, 4, 6].map((i) => [p[i], p[i + 1]])); } blocks?.(own); }
   { const T = { broad: [], fine: [], banyan: [], palm: [] }, B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), yards = PLACES.flatMap((p) => [...(p.areas || []), ...(p.pads || [])].map((a) => a.p)).filter((p) => p[0][1] < -600).concat([PARK, [[-580, -1222], [-628, -1230], [-648, -1262], [-640, -1306], [-606, -1306], [-585, -1262]]]), hit = (e, n) => [...B, ...yards, ...taken].some((p) => within(p, e, n) || p.some((v) => Math.hypot(v[0] - e, v[1] - n) < 3.5));
     for (let q = 0; q < 620; q++) { const ce = rr(-1050, 180), cn = rr(-1500, -800); for (let i = 0, m = Math.floor(rr(1, 6)); i < m; i++) { const e = ce + rr(-13, 13), n = cn + rr(-13, 13); if (inside(e, n) || hit(e, n) || street(e, n, 5)) continue; const r = around(e, n)[0]; if (r && r.gap < 75) continue; /* near the road the trees have records or stand in the belt */ const kind = ['broad', 'fine', 'broad', 'palm', 'banyan'][Math.floor(rnd() * 5)]; const t = { e, n, h: terrainHeight(e, n) - 0.3, s: rr(8, 15), c: rr(0.2, 0.31) }; if (!PLACES.some((p) => p.sideGap?.(e, n) < 14)) T[kind].push(t); /* not in a side street or its houses */ } }
     for (const k in T) if (T[k].length) cards(root, k, T[k], k === 'palm' ? 0.95 : 1.02).name = 'fartrees'; }

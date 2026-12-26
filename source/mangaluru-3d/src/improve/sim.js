@@ -52,10 +52,10 @@ export function run(R, Q, { plan = true, weather = 'dry', flow = 1, busShare = 1
 }
 
 /** People on the road today: would they take the tram? times: minutes from end to end by car and by tram, minutes between trams. */
-export function choose(R, Q, { car, ride, headway }, { weather = 'dry', load = 0.6, people = 600, seed = 5 } = {}) {
+export function choose(R, Q, { car, ride, headway }, { weather = 'dry', load = 0.6, people = 600, seed = 5, stairs = 0 } = {}) {
   const r = stream(seed), w = WEATHER[weather], km = R.length / 1000, X = R.stops.map((s) => s.x - R.stops[0].x), share = { two: [0, 0], car: [0, 0], auto: [0, 0], bus: [0, 0] }, modes = ['two', 'car', 'auto', 'bus'];
   for (let i = 0; i < people; i++) { const m = modes[i % 4], far = r() < Q.through, a = r() * R.length, b = r() * R.length, d = Math.abs(a - b), g = Math.abs, foot = (p) => { const s = Math.min(...X.map((x) => g(x - p))); return s; }, off = () => -Math.log(1 - r() * 0.98) * Q.aside, along = far ? Math.max(d, km * 500) : d; share[m][1]++; if (along < 400) continue;
-    const walk = (foot(a) + off() + (far ? 60 : foot(b) + off())) / 1000 / Q.walkSpeed * 60, wait = headway / 2, inside = along / 1000 / km * ride, taste = 0.6 + 0.8 * r(), tram = walk * Q.walkWeight * w.walk + wait * Q.waitWeight + inside * (1 + Q.crowdWeight * clamp(load, 0, 1.2) ** 2) - Q.comfort * taste * (inside / 8) + (far ? Q.change : 0) + Q.fare / Q.minute;
+    const walk = (foot(a) + off() + (far ? 60 : foot(b) + off())) / 1000 / Q.walkSpeed * 60, wait = headway / 2, inside = along / 1000 / km * ride, taste = 0.6 + 0.8 * r(), tram = (walk * w.walk + stairs) * Q.walkWeight + wait * Q.waitWeight + inside * (1 + Q.crowdWeight * clamp(load, 0, 1.2) ** 2) - Q.comfort * taste * (inside / 8) + (far ? Q.change : 0) + Q.fare / Q.minute;
     const go = along / 1000 / km * car, own = m === 'two' ? go * 0.8 + w.two + along / 1000 * 2 / Q.minute + Q.habit * taste : m === 'car' ? go + Q.parkHassle + along / 1000 * 8 / Q.minute + Q.habit * taste : m === 'auto' ? go + 3 * Q.waitWeight + (35 + 15 * Math.max(0, along / 1000 - 1.5)) / Q.minute / 1.5 : (off() + 150) / 1000 / Q.walkSpeed * 60 * Q.walkWeight * w.walk + 4 * Q.waitWeight + go * 1.35 * (1 + Q.crowdWeight * 0.7) + 12 / Q.minute; const gap = m === 'car' || m === 'two' ? tram - own + 2 * Q.habit * taste : tram - own; if (r() < 1 / (1 + Math.exp(gap / 4))) share[m][0]++; }
   return Object.fromEntries(modes.map((m) => [m, share[m][0] / share[m][1]]));
 }

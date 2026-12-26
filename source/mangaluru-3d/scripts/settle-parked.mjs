@@ -1,0 +1,25 @@
+// Parked vehicles are placed on the ground of the road. Where a place has a raised floor, a porch, steps or a plinth, they stood inside it. This works out for each of them, from the simple versions:
+//   up     the floor is flat, free and low enough to stand on: the vehicle stands on it, at this height (with `to`: shifted a little so that all wheels are on it)
+//   to     there is free ground beside it, outside the carriageway: it stands there, as near as possible
+//   off    neither: it is not shown (the picture shows no vehicle there or its place is not known well enough)
+// Writes src/data/parked-settled.json, read by parking() in src/traffic.js. Run it after check-light.mjs has found something: node scripts/settle-parked.mjs [--dry]
+import { writeFileSync } from 'node:fs'; import { parking, boxOf, overlap } from '../src/traffic.js'; import { EDGE } from '../src/site.js'; import { LAMPS_ALL as LAMPS } from '../src/places/index.js'; import { groundHeight } from '../src/terrain.js'; import { around } from '../src/route/roads.js'; import { faces, feet } from './light-read.mjs';
+const cars = parking(EDGE, LAMPS, null, true), F = faces(cars.map((c) => [c.e, c.n]), 6), LOW = 0.2, HIGH = 1.25, STEP_UP = 0.45, MOST = 0.95, r2 = (v) => Math.round(v * 100) / 100, out = [], say = { up: 0, to: 0, off: 0 };
+const floorAt = (e, n) => { const g = groundHeight(e, n); return Math.max(0, ...F.over(e, n).map(([h]) => h - g).filter((d) => d < HIGH)); }, done = new Map();
+const corners = (B) => [1, -1].flatMap((x) => [1, -1].map((y) => [B.e + B.c * B.l * x + B.s * B.w * y, B.n + B.s * B.l * x - B.c * B.w * y]));
+function stand(c) { // height of the floor if it can stand there
+  const P = feet(c).concat(c.two ? corners(boxOf(c.e, c.n, c.h, c.L, c.W, 0.12)) : []) /* a step of a stair is no place to park */, H = P.map(([e, n]) => { const g = groundHeight(e, n), L = F.over(e, n).map(([h]) => h).filter((h) => h - g > -0.12 && h - g < HIGH); return L.length ? Math.max(g, ...L) : null; }); if (H.some((h) => h === null)) return null; const lo = Math.min(...H), hi = Math.max(...H), y = H[0]; if (hi - lo > 0.09) return null;
+  if (F.over(c.e, c.n).some(([h]) => h > y + 0.12 && h < y + (c.two ? 2 : 2.2))) return null; return F.blocked(boxOf(c.e, c.n, c.h, c.L, c.W, -0.12), y + 0.2, y + 1.3) ? null : y;
+}
+const taken = (c, B) => cars.some((o) => o !== c && done.get(o) !== 'off' && Math.hypot(o.e - B.e, o.n - B.n) < 7 && overlap(B, boxOf(...(Array.isArray(done.get(o)) ? done.get(o) : [o.e, o.n]), o.h, o.L, o.W)));
+function onto(c) { // wholly on the low floor it stands half in, clear of pillars
+  for (let d = 0; d < 2; d += 0.1) for (let a = 0; a < (d ? 24 : 1); a++) { const e = c.e + Math.sin(a * Math.PI / 12) * d, n = c.n + Math.cos(a * Math.PI / 12) * d, q = { ...c, e, n }, y = stand(q); if (y === null || y - groundHeight(e, n) > STEP_UP || y - groundHeight(c.e, c.n) < 0.12 || taken(c, boxOf(e, n, c.h, c.L, c.W, 0.06))) continue; return { up: r2(y), ...(d ? { to: [r2(e), r2(n)] } : {}) }; } return null; }
+function beside(c) { // the nearest free ground
+  for (let d = 0.15; d < 4; d += 0.15) for (let a = 0; a < 24; a++) { const e = c.e + Math.sin(a * Math.PI / 12) * d, n = c.n + Math.cos(a * Math.PI / 12) * d, q = { ...c, e, n }, B = boxOf(e, n, c.h, c.L, c.W, 0.06), g = groundHeight(e, n);
+    if (feet(q).concat(corners(B)).some(([x, y]) => floorAt(x, y) > 0.14)) continue; if (corners(B).some(([x, y]) => { const w = around(x, y)[0]; return w && w.gap < -0.45; })) continue;
+    if (taken(c, B)) continue; if (F.blocked(B, g + 0.2, g + 1.4)) continue; return [r2(e), r2(n)]; } return null; }
+for (const c of cars) { const g = groundHeight(c.e, c.n), over = F.over(c.e, c.n).map(([h]) => h - g).filter((d) => d > LOW && d < HIGH); if (!over.length) continue; const at = { e: r2(c.e), n: r2(c.n) }, low = onto(c), to = low ? null : beside(c), y = low || to ? null : stand(c), q = low || (to ? { to } : y !== null && y - g < MOST ? { up: r2(y) } : { off: true });
+  out.push({ ...at, ...q }); say[q.off ? 'off' : q.up !== undefined ? 'up' : 'to']++; if (q.to || q.off) done.set(c, q.to || 'off');
+  console.log(`${c.kind.padEnd(8)} ${at.e}/${at.n}  floor ${Math.max(...over).toFixed(2)} m  ${q.off ? 'left out' : (q.up !== undefined ? `stands on it (${(q.up - g).toFixed(2)} m)` : 'stands beside it') + (q.to ? `, moved ${Math.hypot(q.to[0] - c.e, q.to[1] - c.n).toFixed(1)} m` : '')}`); }
+if (!process.argv.includes('--dry')) writeFileSync(new URL('../src/data/parked-settled.json', import.meta.url), JSON.stringify({ about: 'Parked vehicles that would stand inside a floor, a porch or steps. Made by scripts/settle-parked.mjs, not by hand. e, n: where the vehicle was placed; up: height of the floor it stands on; to: where it stands instead; off: not shown.', vehicles: out }, null, 1).replace(/\{\n\s+"e"[^}]*\}/g, (t) => t.replace(/\s*\n\s*/g, ' ')) + '\n');
+console.log(`${cars.length} parked vehicles, ${out.length} in a floor: ${say.up} stand on it now, ${say.to} moved beside it, ${say.off} left out`);

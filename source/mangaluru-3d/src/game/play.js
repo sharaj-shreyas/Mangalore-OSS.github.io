@@ -19,7 +19,8 @@ export class Obstacles {
   mark(e, n, d = 1.8) { const i = Math.floor(e / TILE), j = Math.floor(n / TILE), k = i + ',' + j; let t = this.tiles.get(k); if (!t) this.tiles.set(k, (t = new Uint8Array(NT * NT))); const c = Math.min(NT - 1, Math.floor((e - i * TILE) / CELL)) + NT * Math.min(NT - 1, Math.floor((n - j * TILE) / CELL)), v = Math.min(255, Math.ceil(d * 100)); if (v > t[c]) t[c] = v; }
   at(e, n) { return this.top(e, n) >= LOW; }
   /** How far what stands here reaches above the ground, in centimetres; 0 for nothing. Looked at up to 1.8 m only: 160 and more is a wall. */
-  top(e, n) { const i = Math.floor(e / TILE), j = Math.floor(n / TILE), t = this.tiles.get(i + ',' + j); return t ? t[Math.min(NT - 1, Math.floor((e - i * TILE) / CELL)) + NT * Math.min(NT - 1, Math.floor((n - j * TILE) / CELL))] : 0; }
+  top(e, n) { const i = Math.floor(e / TILE), j = Math.floor(n / TILE), t = this.tiles.get(i + ',' + j), v = t ? t[Math.min(NT - 1, Math.floor((e - i * TILE) / CELL)) + NT * Math.min(NT - 1, Math.floor((n - j * TILE) / CELL))] : 0; return v < 160 && this.extra ? Math.max(v, this.extra(e, n)) : v; }
+  /** extra(e, n): what stands there only for now, for example the pillars of an imagined line; same unit as top(). */ extra = null;
   /** Is there a wall on the straight line between two points? Three lines side by side, so a thin pole does not count. Remembered per metre. */
   between(e0, n0, e1, n1) {
     const M = (this.seen ||= new Map()), k = Math.round(e0) + ',' + Math.round(n0) + ',' + Math.round(e1) + ',' + Math.round(n1), m = M.get(k); if (m !== undefined) return m; if (M.size > 4000) M.clear();

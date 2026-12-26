@@ -60,7 +60,7 @@ const steerTo = (mesh, k) => { if (!mesh) return; mesh.morphTargetInfluences[0] 
 
 /** Rain on a windscreen. The drops lie on the glass itself (its own curved shape, and only where glass is drawn), so none sit on a pillar or stop short of the frame.
     A drop shows the street upside down, as a real one does: dark at the top, sky at the bottom. A wiper that really moves takes away every drop it passes. */
-export const DROPS = { col: { value: new THREE.Vector3(0.6, 0.6, 0.6) } };
+export const DROPS = { travel: { value: 0 }, col: { value: new THREE.Vector3(0.6, 0.6, 0.6) } };
 /** The front glass of a vehicle: its triangles in the front drawing, a few millimetres outside. p = metres across and up the slope. */
 function frontGlass(v, at) {
   const g = v.glass, R = v.atlas.R.front, P = g.attributes.position, N = g.attributes.normal, U = g.attributes.uv, X = g.index, n = X ? X.count : P.count, pos = [], uv = [], q = [], c = new THREE.Vector3(), id = (k) => (X ? X.getX(k) : k);
@@ -71,8 +71,8 @@ function frontGlass(v, at) {
 function windscreen(C, { bottom, top, arms, amp, mid }) { // bottom/top = [y, z] of the glass in the middle; arms = [[x, y up the glass, length]]; mid, amp = the middle and half the width of the sweep
   const slope = Math.atan2(top[0] - bottom[0], top[1] - bottom[1]), F = new THREE.Group(), v = C.parent.parent.userData.model; F.position.set(0, bottom[0], bottom[1]); F.rotation.x = Math.PI / 2 - slope; C.add(F); // local y runs up the glass
   const g = frontGlass(v, (c) => [c.x, (c.y - bottom[0]) * Math.sin(slope) + (c.z - bottom[1]) * Math.cos(slope)]);
-  const U = { t: clock.uTime, rain: AIR.rain, wet: AIR.wet, night: AIR.night, col: DROPS.col, amp: { value: amp }, mid: { value: mid }, om: { value: 3.6 }, map: { value: v.atlas.textures()[0] }, arm: { value: arms.map((a) => new THREE.Vector3(...a)) } }, m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: U, vertexShader: 'attribute vec2 q; varying vec2 p,vU; void main(){ p=q; vU=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
-    fragmentShader: `uniform float t,rain,wet,night,amp,mid,om; uniform vec3 col; uniform sampler2D map; uniform vec3 arm[${arms.length}]; varying vec2 p,vU;
+  const U = { t: clock.uTime, rain: AIR.rain, wet: AIR.wet, night: AIR.night, col: DROPS.col, travel: DROPS.travel, amp: { value: amp }, mid: { value: mid }, om: { value: 3.6 }, map: { value: v.atlas.textures()[0] }, arm: { value: arms.map((a) => new THREE.Vector3(...a)) } }, m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: U, vertexShader: 'attribute vec2 q; varying vec2 p,vU; void main(){ p=q; vU=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: `uniform float t,rain,wet,night,amp,mid,om,travel; uniform vec3 col; uniform sampler2D map; uniform vec3 arm[${arms.length}]; varying vec2 p,vU;
     float h(vec2 q){ q=fract(q*vec2(.1031,.1030)); q+=dot(q,q.yx+33.33); return fract((q.x+q.y)*q.x*q.y*91.7); }
     float n1(float x,float k){ float i=floor(x),f=fract(x); f=f*f*(3.-2.*f); return mix(h(vec2(i,k)),h(vec2(i+1.,k)),f); }
     // One size of drop: how much of it is here, how far up inside it, how near its rim. Born small, grows, dries or runs away; only those younger than the last wipe are there.
@@ -84,11 +84,11 @@ function windscreen(C, { bottom, top, arms, amp, mid }) { // bottom/top = [y, z]
       float w=clamp(rain*1.5+wet*.25,0.,1.), swept=step(since,59.);
       vec3 A=drops(p,150.,3.2,.34,.3+.5*w,since),B=drops(p+3.1,74.,6.,.36,.16+.5*w,since),D=drops(p+7.7,34.,9.,.27,.05+.4*w,since);
       // water that has gathered runs down in a thin, wandering line with a drop at its head
-      float cx=p.x*13.,ci=floor(cx),v=.16+.3*h(vec2(ci,3.)),cyc=p.y*.8+t*v*(.5+rain)+h(vec2(ci,9.))*7.,y=fract(cyc),e=h(vec2(ci,floor(cyc))); float wx=(fract(cx)-.5-(e-.5)*.4-(n1(p.y*9.,ci)-.5)*.34)/13.;
-      float on=step(e,rain*.75)*smoothstep(.2,.7,since), head=smoothstep(.0042,.003,length(vec2(wx,(y-.03)/.8*.7))), tail=smoothstep(.0016,.0006,abs(wx))*smoothstep(.02,.05,y)*smoothstep(.42,.06,y)*(.45+.55*n1(p.y*150.,ci));
+      float cx=p.x*13.,ci=floor(cx),v=.16+.3*h(vec2(ci,3.)),cyc=p.y*.8+(travel>0.?travel:t*(.5+rain))*v+h(vec2(ci,9.))*7.,y=fract(cyc),e=h(vec2(ci,floor(cyc))); float wx=(fract(cx)-.5-(e-.5)*.4-(n1(p.y*9.,ci)-.5)*.34)/13.;
+      float on=step(e,rain*.75)*smoothstep(.2,.7,since), head=1.-smoothstep(.003,.0048,length(vec2(wx,(y-.03)/.8*.7))), tail=(1.-smoothstep(.0006,.0023,abs(wx)))*smoothstep(.025,.034,y)*(1.-smoothstep(.06,.42,y))*(.45+.55*n1(p.y*150.,ci));
       vec3 z=vec3(0.); float a=0.; vec3 up=col*1.3,dn=col*vec3(.34,.35,.36); // sky and ground as seen through a drop
       for(int i=0;i<3;i++){ vec3 L=i==0?A:i==1?B:D; vec3 c=mix(up,dn,smoothstep(-.55,.6,L.y)); c+=vec3(.5)*smoothstep(.16,.0,abs(L.y-.42))*(1.-L.z)*(1.-night)*.35; float q=L.x*(.34+.42*L.z)*(i==0?.75:1.); z=mix(z,c,q/(q+a*(1.-q)+1e-4)); a=q+a*(1.-q); }
-      float run=on*max(head*.6,tail*.4); z=mix(z,mix(up,dn,.35),run/(run+a+1e-4)); a=max(a,run);
+      float run=on*max(head*.6,tail*.4); z=mix(z,mix(up,dn,smoothstep(-.002,.002,wx)*.73),run/(run+a+1e-4)); a=max(a,run);
       float smear=swept*rain*exp(-since*5.)*(.35+.65*n1(rad*170.,2.))*.3, ridge=rain*.3*smoothstep(.012,.0,near)*(.4+.6*n1(p.x*90.+p.y*60.,5.)); smear=max(smear,ridge); z=mix(z,col*.95,smear/(smear+a+1e-4)); a=max(a,smear);
       gl_FragColor=vec4(z*mix(1.,1.45,night),clamp(a,0.,.8)*min(1.,rain*3.+wet*.5)); }` });
   const q = new THREE.Mesh(g, m); q.renderOrder = 7; C.add(q); const blades = arms.map(([x, y, l]) => { const G = new THREE.Group(), k = new Cab(G); G.position.set(x, y, -0.016); k.tube('steel', [[0, 0, 0], [0, l * 0.66, -0.014]], 0.0045, '#17181a', 6); k.soft('rubber', 0, l * 0.66, -0.002, 0.009, l * 0.68, 0.014, '#0d0e0f', 0.003); k.cyl('steel', 0, 0, 0, 0.014, 0.03, '#2a2c2e', [Math.PI / 2, 0, 0]); k.done(G); F.add(G); return G; });

@@ -10,7 +10,7 @@ export const RICH = { on: false };
 if (typeof matchMedia === 'function' && typeof location === 'object' && (matchMedia('(pointer: coarse)').matches || asked())) Object.assign(LEAN, { on: true, part: 0.5, mix: 0.375, paint: 0.36 });
 
 /** Computers forget finished drawings too, at full size: they took 1.1 GB for nothing. Not while light versions are made (?bake) or things are taken out of the finished city (?now, scripts/card.mjs): those read them. */
-const KEEP = typeof location === 'object' && ['bake', 'now'].some((k) => new URLSearchParams(location.search).has(k));
+export const KEEP = typeof location === 'object' && ['bake', 'now'].some((k) => new URLSearchParams(location.search).has(k));
 /** Hand finished pictures to the graphics chip and forget the drawing they came from. Only for pictures that are never drawn on or read again. Phones also make them smaller. */
 export function settle(...list) {
   if (KEEP || !LEAN.gl) return; for (const t of list) { const c = t?.image; if (!c?.getContext || c.width < 2 || c.waiting) continue; const s = LEAN.on ? fit(c) : c; if (s !== c) { t.dispose(); t.image = s; t.needsUpdate = true; } LEAN.gl.initTexture(t); c.width = c.height = s.width = s.height = 1; }

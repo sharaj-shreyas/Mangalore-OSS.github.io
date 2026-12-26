@@ -1,0 +1,13 @@
+// People at every stop of the three imagined lines, ten minutes each: node scripts/check-platforms.mjs [tram|up|down]
+// Nobody closer to anybody than shoulder beside shoulder, nobody walks on the spot, nobody waits on the studded strip or over the edge, nobody at a closed door, nobody turns like a top or is thrown about, nobody is stuck.
+import { Passengers, APART } from '../src/improve/passengers.js'; import { metroPlan, metroTrains } from '../src/improve/metro.js'; import { layout } from '../src/improve/section.js'; import { Trams } from '../src/improve/run.js';
+const want = process.argv[2], STRIP = 0.86, dt = 1 / 30; let bad = 0; const say = (ok, t) => { console.log(`${ok ? 'ok  ' : 'BAD '} ${t}`); if (!ok) bad++; };
+for (const w of ['tram', 'up', 'down']) {
+  if (want && want !== w) continue; const R = w === 'tram' ? new Trams('long') : metroTrains(w), M = w === 'tram' ? layout({ tram: 'long' }) : metroPlan(w), plan = w === 'tram' ? M : { line: M.line, T: { ...M.T, platforms: M.T.platforms.filter((p) => p.dir !== 9) } }, f = { near: 9, spot: 0, strip: 0, shut: 0, jump: 0, spin: 0, stuck: 0, on: 0, off: 0, late: 0 };
+  for (const st of [...new Set(plan.T.platforms.map((p) => p.stop))]) { const X = new Passengers(plan, () => R, 26, 3); X.go(st);
+    for (let i = 0; i < 600 / dt; i++) { const was = X.list.map((q) => [q.state, q.x, q.v, q.face]), look = i % 300 === 0; R.step(dt, []); X.step(dt, 1, () => look); const Q = X.list.filter((q) => q.state !== 'away' && q.state !== 'in');
+      for (const q of Q) { const [s, x, v, a] = was[q.i]; if (q.v < 0.2 && !(X.tramAt(q.pf)?.t.door >= 0.35)) f.shut++; if (s === 'away' || s === 'in' || look) continue; const m = Math.hypot(q.x - x, q.v - v) / dt; if (q.sp > 0.2 && m < q.sp * 0.6) f.spot++; if (m > 1.6) f.jump++; if (Math.abs(q.face - a) / dt > 2.7) f.spin++; if (['wait', 'queue', 'leave'].includes(q.state) && q.v < STRIP && q.v <= v) f.strip++; if (q.held > 6) f.stuck += dt; }
+      for (let a = 0; a < Q.length; a++) for (let b = 0; b < a; b++) if (Q[a].pf === Q[b].pf) f.near = Math.min(f.near, Math.hypot(Q[a].x - Q[b].x, Q[a].v - Q[b].v)); }
+    for (const k of ['on', 'off', 'late']) f[k] += X.done[k]; }
+  say(f.near >= APART - 0.01 && !f.spot && !f.strip && !f.shut && !f.jump && !f.spin && f.stuck < 5 && f.on > 50 && f.off > 50, `${w}: ${f.on} got on, ${f.off} got off, ${f.late} stayed behind; closest two ${f.near.toFixed(2)} m; walking on the spot ${f.spot}, on the strip ${f.strip}, at a closed door ${f.shut}, thrown ${f.jump}, spinning ${f.spin}, stuck ${f.stuck.toFixed(0)} s`); }
+console.log(bad ? `${bad} BAD` : 'All checks passed'); process.exit(bad ? 1 : 0);

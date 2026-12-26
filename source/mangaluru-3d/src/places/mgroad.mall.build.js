@@ -12,6 +12,7 @@ import { KIND, things } from './mgroad.junc.js';
 import { GREEN } from './mgroad.green.js';
 import { NKIND } from './mgroad.north.build.js';
 import { buildings, POLES, LALBAGH_POLES, PHASES } from './mgroad.mall.js';
+import { EXTRA as GAP, MKIND as GKIND } from './mgroad.gap.build.js';
 
 const PI = Math.PI, YEL = '#c09a2e', say = (S, k, x, y, z, w, h, t, o = {}) => S.add(k.m, x, y, z, w, h, { word: t, art: 'word', unlit: true, ...o }), wire = (k, pts, r = 0.014) => k.tube('dark', pts, r, '#17181a', 4);
 /** Umbrella open over a stall, eight fields in one or two colours, seen from above and from below. */
@@ -191,12 +192,12 @@ export const EXTRA = {
   mmlow(k, S, L) { // outside stair of eight steps with white rails at its left end
     const n = 8, r = 0.19, d = 0.3, w = 1.5, x0 = 0.25; for (let i = 0; i < n; i++) k.box('conc', x0, -0.5, 0.15 + (n - 1 - i) * d, w, 0.5 + (i + 1) * r, d + 0.01, i % 2 ? '#a39c90' : '#aea79b'); k.box('conc', x0, -0.5, -0.6, w, 0.5 + n * r, 0.8, '#a39c90'); for (const x of [x0 + 0.05, x0 + w - 0.05]) handrail(k, [[x, n * r, -0.1], [x, r, 0.15 + n * d - 0.2]], 0.95, { color: '#eceae4', r: 0.03 }); void S; void L;
   },
-  mmoffice(k, S, L, H) { k.box('plaster', -2, H + 0.3, -47, L + 4, 0.45, 49, '#c9cdc6'); k.box('plaster', -1.4, H - 0.2, -46.4, L + 2.8, 0.5, 47.8, '#aab0ac'); for (let i = 0; i <= 5; i++) k.box('plaster', Math.min(L - 0.5, i * L / 5 - (i ? 0.25 : 0)), 0, 0, 0.5, H, 0.35, '#dfe6ea'); void S; },
+...GAP,
   // concrete frame, floor by floor, props under the last one; a yellow tower crane beside it
   mmframe(k, S, L) { const D = 18, n = 11, h = 3.2; for (let f = 0; f <= n; f++) k.box('conc', -0.3, f * h, -D, L + 0.6, 0.28, D + 0.3, f % 2 ? '#a5a49e' : '#b0afa8'); for (let i = 0; i <= 5; i++) for (const z of [-0.5, -D / 2, -D + 0.1]) k.box('conc', Math.min(L - 0.5, i * L / 5), -1.5, z, 0.5, n * h + 2.8, 0.5, '#a19f98'); for (let f = 0; f < 6; f++) for (let i = 0; i < 5; i++) if ((f * 5 + i * 3) % 4) k.box('laterite', i * L / 5 + 0.5, f * h + 0.28, -0.35, L / 5 - 0.5, h - 1.2, 0.2, '#9a6b54'); for (let i = 0; i < 26; i++) k.tube('metal', [[rr(0, L), n * h - 2.9, -rr(0.2, 8)], [rr(0, L), n * h, -rr(0.2, 8)]], 0.03, '#8a7a5a', 3);
     near(k, L + 5, 0, -6, 0.5, () => { const Y = '#c9a03a', T = 48; for (const [x, z] of [[-0.8, -0.8], [0.8, -0.8], [0.8, 0.8], [-0.8, 0.8]]) k.tube('metal', [[x, -1, z], [x, T, z]], 0.09, Y, 4); for (let y = 0; y < T; y += 2.4) for (const s of [-0.8, 0.8]) { k.tube('metal', [[-0.8, y, s], [0.8, y + 2.4, s]], 0.045, Y, 3); k.tube('metal', [[s, y, 0.8], [s, y + 2.4, -0.8]], 0.045, Y, 3); } for (const [z, y] of [[-0.6, 0], [0.6, 0], [0, 1.2]]) k.tube('metal', [[-13, T + y, z], [38, T + y, z * 0.7]], 0.07, Y, 4); for (let x = -12; x < 37; x += 2.4) k.tube('metal', [[x, T, -0.55], [x + 1.2, T + 1.2, 0], [x + 2.4, T, 0.55]], 0.04, Y, 3); k.box('conc', -13, T - 1.7, -0.8, 3.2, 1.8, 1.6, '#8f8a82'); k.box('metal', 0.9, T - 2.2, -0.7, 1.5, 1.9, 1.4, '#d8d6cc'); k.tube('metal', [[0, T, 0], [0, T + 6.6, 0]], 0.12, Y, 4); k.tube('metal', [[0, T + 6.6, 0], [-11, T + 1, 0]], 0.04, '#77736a', 3); k.tube('metal', [[0, T + 6.6, 0], [26, T + 1.2, 0]], 0.04, '#77736a', 3); k.tube('dark', [[22, T, 0], [22, T - 14, 0]], 0.03, '#2b2b2b', 3); }); void S; },
 };
-Object.assign(KIND, GREEN, NKIND, MKIND);
+Object.assign(KIND, GREEN, NKIND, MKIND, GKIND);
 export const MODELS = Object.fromEntries(buildings.filter((b) => b.look).map((b) => [b.id, (k, S, r, h0, P) => { raised(k, S, r, h0, P, EXTRA[b.id]); things(k, S, r, P); }]));
 
 const AMBER = 4, COL = ['#ff3a28', '#ffb01f', '#25e07f'];

@@ -12,11 +12,11 @@ export const tramLength = (n) => MODULES[n].reduce((s, m) => s + m[0], 0) + JOIN
 
 /** One direction of travel: points every half metre along the middle of the track. */
 export class Rails {
-  constructor(q, x0, x1, dir, L = lines().main) {
+  constructor(q, x0, x1, dir, L = lines().main, push = 0.72) {
     const D = []; for (let i = 0; i <= Math.ceil((x1 - x0) / 0.25); i++) { const x = dir > 0 ? x0 + i * 0.25 : x1 - i * 0.25, c = clamp(x, x0, x1), p = L.at(c, q(c)); D.push([p[0], p[1], c]); }
     this.dir = dir; this.p = [D[0]]; let acc = 0; for (let i = 1; i < D.length; i++) { const a = D[i - 1], b = D[i], l = Math.hypot(b[0] - a[0], b[1] - a[1]); let at = 0; while (acc + l - at >= STEP) { at += STEP - acc; acc = 0; const t = at / l; this.p.push([0, 1, 2].map((k) => a[k] + (b[k] - a[k]) * t)); } acc += l - at; } this.L = (this.p.length - 1) * STEP;
     // Bends: 15 km/h round 25 m, faster as the bend opens out (sideways push of about 0.7 m/s2).
-    this.bend = this.p.map((_, i) => { const a = this.heading(i * STEP - 2.5), b = this.heading(i * STEP + 2.5); let d = Math.abs(b - a); if (d > Math.PI) d = 2 * Math.PI - d; return Math.sqrt(0.72 / Math.max(1e-4, d / 5)); });
+    this.bend = this.p.map((_, i) => { const a = this.heading(i * STEP - 2.5), b = this.heading(i * STEP + 2.5); let d = Math.abs(b - a); if (d > Math.PI) d = 2 * Math.PI - d; return Math.sqrt(push / Math.max(1e-4, d / 5)); });
   }
   at(s) { const f = s / STEP, i = clamp(Math.floor(f), 0, this.p.length - 2), t = f - i, a = this.p[i], b = this.p[i + 1]; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]; }
   heading(s) { const a = this.at(s - 0.6), b = this.at(s + 0.6); return Math.atan2(b[0] - a[0], b[1] - a[1]); }
@@ -24,21 +24,22 @@ export class Rails {
 }
 
 export class Trams {
-  constructor(mode, count, cycle = false) {
-    const T = (this.T = tracks(mode, cycle)), last = T.platforms[T.platforms.length - 1].stop; this.mode = mode; this.n = T.modules; this.len = tramLength(this.n); this.top = mode === 'reserved' || mode === 'long' ? 9.7 : 8.3; // 35 km/h in its own lane, 30 among traffic
-    this.ways = { down: new Rails(T.pathDown, T.x0, T.x1, 1, T.line), up: new Rails(T.pathUp, T.x0, T.x1, -1, T.line) }; this.stops = T.line.stops;
+  /** plan: tracks that are not one of the tram lines of section.js, the metro of metro.js. */
+  constructor(mode, count, cycle = false, plan = null) {
+    const T = (this.T = plan || tracks(mode, cycle)), last = T.platforms[T.platforms.length - 1].stop; this.mode = mode; this.n = T.modules; this.len = tramLength(this.n); this.top = T.top || (mode === 'reserved' || mode === 'long' ? 9.7 : 8.3); // 35 km/h in its own lane, 30 among traffic
+    this.ways = { down: new Rails(T.pathDown, T.x0, T.x1, 1, T.line, T.push), up: new Rails(T.pathUp, T.x0, T.x1, -1, T.line, T.push) }; this.stops = T.line.stops;
     const S = this.stops, slow = [...T.cross, ...T.loops.flatMap((l) => [{ a: l.a - 22, b: l.a }, { a: l.b, b: l.b + 22 }])];
     for (const w of Object.values(this.ways)) { w.lim = w.bend.map((v, i) => { const x = w.p[i][2]; return Math.min(this.top, v, slow.some((c) => x > c.a - 1 && x < c.b + 1) ? 4.4 : 99); }); const n = Math.ceil(this.len / STEP); w.lim = w.lim.map((_, i) => { let m = 99; for (let k = Math.max(0, i - n); k <= i; k++) m = Math.min(m, w.lim[k]); return m; }); w.halts = (w.dir > 0 ? S.slice(1) : S.slice(0, -1).reverse()).map((s) => ({ stop: s, s: w.sOf(s.x + w.dir * this.len / 2), end: !!s.end })); }
     // Stretches of rail that only one tram may hold. Single track: each piece between two passing loops, and each side of a loop.
     this.held = new Map(); const e0 = S[0].x, e1 = last.x; if (mode === 'one') { const o = T.loops; this.zones = [{ id: 'z0', a: -9, b: o[0].a }, ...o.slice(1).map((l, i) => ({ id: 'z' + (i + 1), a: o[i].b, b: l.a })), { id: 'z' + o.length, a: o[o.length - 1].b, b: 1e5 }]; for (const l of o) for (const d of ['down', 'up']) this.zones.push({ id: 'loop' + l.stop.id + d, a: l.a, b: l.b, way: d }); } else this.zones = [{ id: 'end0', a: -9, b: T.cross[0].b + 1 }, { id: 'end1', a: T.cross[1].a - (T.tail ? 0 : 1), b: 1e5 }]; void e0; void e1;
-    const N = count ?? T.count ?? (T.tail ? 2 : 3); this.list = []; const start = mode === 'long' ? [['down', 0], ['up', 8], ['down', 4], ['up', 4], ['down', 2], ['up', 6], ['down', 6], ['up', 2]] : mode === 'one' ? [['down', 0], ['up', S.length - 1], ['down', 2]] : [['down', 0], ['up', S.length - 1], ['down', 2], ['up', 2]];
+    const N = count ?? T.count ?? (T.tail ? 2 : 3); this.list = []; const start = T.start || (mode === 'long' ? [['down', 0], ['up', 8], ['down', 4], ['up', 4], ['down', 2], ['up', 6], ['down', 6], ['up', 2]] : mode === 'one' ? [['down', 0], ['up', S.length - 1], ['down', 2]] : [['down', 0], ['up', S.length - 1], ['down', 2], ['up', 2]]);
     for (let i = 0; i < N; i++) { const [way, k] = start[i % start.length], w = this.ways[way], x = S[k].x; const t = { id: i, way, turned: !!S[k].end, s: w.sOf(x + w.dir * this.len / 2), v: 0, a: 0, door: 0, phase: 'dwell', t: 4 + i * 3.5, left: 14 + i * 5, flip: false, stop: S[k], next: 0, side: 0, blocked: 0, trips: 0, km: 0, pan: 0 }; t.next = w.halts.findIndex((h) => h.s > t.s + 1); this.list.push(t); for (const z of this.over(t, t.s)) this.held.set(z.id, t); t.side = this.doorSide(t); }
     this.pose(); }
   x(t, s = t.s) { return this.ways[t.way].at(clamp(s, 0, this.ways[t.way].L))[2]; }
   /** Zones under the whole tram when its nose is at s. */
   over(t, s, pad = 0) { const w = this.ways[t.way], a = w.at(clamp(s + pad, 0, w.L))[2], b = w.at(clamp(s - this.len, 0, w.L))[2], lo = Math.min(a, b), hi = Math.max(a, b); return this.zones.filter((z) => (!z.way || z.way === t.way) && hi > z.a + 0.01 && lo < z.b - 0.01); }
   /** Which side the platform is on, in the tram's own first direction (+1 right, -1 left when its end A leads). */
-  doorSide(t) { const { T } = this, p = T.platforms.find((q) => q.stop === t.stop && (q.dir === 0 || q.dir === (t.way === 'down' ? 1 : -1))) || T.platforms.find((q) => q.stop === t.stop && (t.way === 'down' ? q.side === 0 : q.side === 1)); const w = this.ways[t.way], x = t.stop.x, q = (w.dir > 0 ? T.pathDown : T.pathUp)(x), mid = p.side === 'island' ? (p.q0 + p.q1) / 2 : p.side === 0 ? p.q1 - 1 : p.q0 + 1, right = (mid > q) === (w.dir > 0) ? 1 : -1; return right * (t.flip ? -1 : 1); }
+  doorSide(t) { const { T } = this, p = T.platforms.find((q) => q.stop === t.stop && (q.dir === 0 || q.dir === (t.way === 'down' ? 1 : -1))) || T.platforms.find((q) => q.stop === t.stop && (t.way === 'down' ? q.side === 0 : q.side === 1)); if (!p) return 0; const w = this.ways[t.way], x = t.stop.x, q = (w.dir > 0 ? T.pathDown : T.pathUp)(x), mid = p.side === 'island' ? (p.q0 + p.q1) / 2 : p.side === 0 ? p.q1 - 1 : p.q0 + 1, right = (mid > q) === (w.dir > 0) ? 1 : -1; return right * (t.flip ? -1 : 1); }
   /** Where the next stop point is: a platform, or the last spot before rails held by someone else. */
   target(t) {
     const w = this.ways[t.way], h = w.halts[t.next]; let d = h ? h.s - t.s : w.L - t.s, why = 'stop'; const mine = (z) => this.held.get(z.id) === t;
@@ -57,7 +58,7 @@ export class Trams {
   step(dt, others = []) {
     for (const t of this.list) {
       const w = this.ways[t.way]; t.t -= dt;
-      if (t.phase === 'dwell') { t.door = Math.min(1, t.door + dt / 2.4); t.v = 0; t.a = 0; if (t.t <= 0) t.phase = 'close'; continue; }
+      if (t.phase === 'dwell') { t.door = t.stop.quiet ? 0 : Math.min(1, t.door + dt / 2.4); /* quiet: a place to turn, nobody gets on */ t.v = 0; t.a = 0; if (t.t <= 0) t.phase = 'close'; continue; }
       if (t.phase === 'close') { t.door = Math.max(0, t.door - dt / 2.8); if (t.door === 0) { if (t.stop.end && !t.turned) { // change ends: the tail becomes the nose
         const to = t.way === 'down' ? 'up' : 'down', tail = this.x(t, t.s - this.len); t.way = to; t.flip = !t.flip; t.s = this.ways[to].sOf(tail); t.next = this.ways[to].halts.findIndex((h) => h.s > t.s + 1); t.turned = true; t.trips++; t.t = 5; t.phase = 'turn'; continue; } t.phase = 'go'; t.turned = false; } continue; }
       if (t.phase === 'turn') { if (t.t <= 0) t.phase = 'go'; continue; }
