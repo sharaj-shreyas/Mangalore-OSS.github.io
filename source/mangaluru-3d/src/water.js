@@ -42,7 +42,7 @@ const TOP = `uniform float uRain,uFlood,uPool,uRun,uScrOn; uniform sampler2D tSc
 const DRY = `
   vec2 w=vec2(vRW.x,-vRW.z), wm=w; vec3 fn=normalize(cross(dFdx(vRW),dFdy(vRW))); if(abs(fn.y)<.62) w=vec2(vRW.x-vRW.z,vRW.y); vec2 wob=vec2(rvN(vRW*1.3)-.5,rvN(vRW.zyx*1.3+9.)-.5)*.5+vec2(rvN(vRW*5.)-.5,rvN(vRW.zyx*5.+3.)-.5)*.18;
   vec3 sp=texture2D(tSplat,(wm+wob*.8-uArea.xy)/uArea.zw).rgb; vec4 dc=texture2D(tDecal,(wm-uArea.xy)/uArea.zw); float cob=smoothstep(.62,.9,min(sp.r,sp.b)); sp.rb*=1.-cob; sp.g=max(sp.g,cob);
-  float along=length(vRW.xz-vec2(-6.,8.)), pave=smoothstep(0.,1.6,uT-(4.5+along*.085+rvN(vRW*.8)*1.4));
+  float along=length(vRW.xz-vec2(-6.,8.)), pave=max(step(900.,uT),smoothstep(0.,1.6,uT-(4.5+along*.085+rvN(vRW*.8)*1.4))); // from 900 on the film of the start is over (src/reveal.js): then the paving lies everywhere, also in a place more than 11.7 km out, where the wave would never arrive
   vec3 cs=two(cA,w/4.), as=two(aA,w/3.), ss=two(sA,w/3.), vs=two(vA,w/3.);
   vec4 wt=vec4(sp.r,sp.g,sp.b,1.-min(1.,sp.r+sp.g+sp.b)); wt.xy*=pave; wt.z=max(wt.z,(1.-pave)*(sp.r+sp.g)); wt.w*=mix(.25,1.,pave); wt.z+=1.-min(1.,dot(wt,vec4(1)));
   wt*=vec4(.6+cs.r,.8+as.r,.6+ss.r*1.4,.5+vs.g*1.6); wt=pow(wt+1e-4,vec4(2.2)); wt/=dot(wt,vec4(1));

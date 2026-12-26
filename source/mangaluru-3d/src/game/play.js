@@ -53,7 +53,8 @@ export const KINDS = { walk: 'Walk', car: 'Drive a car', auto: 'Drive an auto', 
 /** o.room(e, n, how): metres left inside the open area for this way of going ('walk', 'car', 'auto', 'bus'), below 0 outside; o.onFence(): called when the edge holds you back.
  *  o.input: {read(dt)} from src/ui/controls.js.
  *  o.inside(type): a promise of the function that makes the vehicle with its inside, or null where there is none; until it is there, and on phones, the plain one of o.heroes is driven, seen from outside.
- *  o: {scene, camera, height, fleet, heroes: {car(), auto()}, start: {e, n, h}, starts, onChange} */
+ *  o: {scene, camera, height, fleet, heroes: {car(), auto()}, start: {e, n, h}, starts, onChange}
+ *  o.far(e, n, clear): a place on the street where no traffic of ours drives, far from the city, or null (src/route/fence.js). */
 export function buildPlay(o) {
   const { camera, height, fleet } = o, T = fleet.T, grid = new Obstacles(height), keys = new Set(), H = {}; let man = null, self = null, me = null, kind = null, view = 'in', yaw = 0, pitch = 0, zoom = 0, zs = 0, orbit = 0, idle = 9, hero = null, bump = 0, fade = 0, back = 0, rise = 0; const cam = new THREE.Vector3(), aim = new THREE.Vector3(), q = new THREE.Vector3(), eul = new THREE.Euler(0, 0, 0, 'YXZ'), trip = { km: 0 };
   const scan = () => { for (const _ of grid.fill(o.scene)) void _; };
@@ -111,7 +112,7 @@ export function buildPlay(o) {
 
   // ---- stuck, or somewhere you do not want to be: back to the last good place on the road
   /** The lane nearest to a place that goes about the same way as h: where on it, and which way it faces. */
-  const lane = (e, n, h, all = false) => { let b = null; for (const k in T.paths) { const P = T.paths[k]; if (T.closed?.has(P)) continue; const r = P.nearest(e, n), g = P.heading(r.s), c = r.d + Math.abs(wrap(g - h)) * 4; if (r.s < 3 || r.s > P.L - 12 || room(...P.at(r.s)) < 3 || (!all && (r.d > 3 || Math.abs(wrap(g - h)) > 0.8))) continue; if (!b || c < b.c) b = { P, s: r.s, h: g, d: r.d, c }; } return b; };
+  const lane = (e, n, h, all = false) => { let b = null; for (const k in T.paths) { const P = T.paths[k]; if (T.closed?.has(P)) continue; const r = P.nearest(e, n), g = P.heading(r.s), c = r.d + Math.abs(wrap(g - h)) * 4; if (r.d > 1500 /* the traffic of another part of the town */ || r.s < 3 || r.s > P.L - 12 || room(...P.at(r.s)) < 3 || (!all && (r.d > 3 || Math.abs(wrap(g - h)) > 0.8))) continue; if (!b || c < b.c) b = { P, s: r.s, h: g, d: r.d, c }; } return b; };
   const trail = []; let kept = 0, held = 0, spot = null, again = { t: -99, k: 0 }, now = 0;
   /** Once a frame: remember good places, and notice when somebody pushes on and gets nowhere. */
   function keep(dt) {
@@ -188,6 +189,7 @@ export function buildPlay(o) {
     respawn() {
       if (!kind || kind === 'ride') return false; if (kind !== 'walk' && me.auto) { api.put(me.e, me.n, me.h); fade = 1; return true; } const walks = kind === 'walk', soon = now - again.t < 9; again = { t: now, k: soon ? again.k + 1 : 0 }; let to = null; const far = 3 + again.k * 9;
       for (let i = trail.length - 1; i >= 0 && !to; i--) { const q = trail[i], d = Math.hypot(q.e - me.e, q.n - me.n); if (d < (walks ? 2 : far)) continue; if (walks ? many(q.e, q.n) || (!boxHit(boxOf(q.e, q.n, 0, 0.5, 0.5)) && !grid.at(q.e, q.n)) : api.clear(q.e, q.n, q.h)) { to = q; trail.length = i + 1; } }
+      if (!to) to = o.far?.(me.e, me.n, api.clear) || null; // far from the city: the start and the lanes of the traffic lie there
       if (!to && walks) to = o.starts.walk; if (!to) { const L = lane(me.e, me.n, me.h, true); if (L) for (let d = 0; d < 160 && !to; d += 4) for (const g of d ? [-d, d] : [0]) { const s = L.s + g; if (s < 3 || s > L.P.L - 12) continue; const [e, n] = L.P.at(s), h = L.P.heading(s); if (room(e, n) > 2 && api.clear(e, n, h)) { to = { e, n, h }; break; } } } if (!to) return false;
       if (walks) { Object.assign(me, { e: to.e, n: to.n, h: to.h, dir: to.h, v: 0, air: false, high: false, y: to.y ?? height(to.e, to.n) }); yaw = to.h; } else onto(to); pitch = 0; held = 0; spot = null; fade = 0.85; return true;
     },
@@ -206,7 +208,7 @@ export function buildPlay(o) {
         if (at.from || roof) { let to = null; const x = -Math.cos(h0), z = Math.sin(h0); /* out to the left, where the footpath is, as far as nothing stands in the way */ for (let d = at.from ? DRIVE[at.from].W / 2 + 0.5 : 1.6; d < 5.6; d += 0.4) { const e = e0 + x * d, n = n0 + z * d; if (!free(e, n) || (to && Math.abs(height(e, n) - height(to[0], to[1])) > 0.3)) { if (to) break; continue; } to = [e, n]; } if (to) return set(...to, h0, height(...to)); }
         for (let r = 0; r < 40; r += 0.7) for (let k = 0, m = Math.max(1, Math.round(r * 5)); k < m; k++) { const e = e0 + Math.cos(k * 6.283 / m) * r, n = n0 + Math.sin(k * 6.283 / m) * r; if (free(e, n)) return set(e, n, at.h, height(e, n)); } return false;
       }
-      const L = lane(at.e, at.n, at.h, true), S = DRIVE[me.type]; if ((!L || L.d > 14) && at.up < 6 && kind !== 'ride' && room(at.e, at.n) > 3 && api.clear(at.e, at.n, at.h)) { Object.assign(me, { e: at.e, n: at.n, h: at.h, v: 0, auto: false, gear: undefined, snap: true, box: boxOf(at.e, at.n, at.h, S.L, S.W) }); T.cars = T.cars.filter((c) => c !== me); /* no longer one of the traffic, which would hold it back */ Object.assign(guest, me.box, { v: 0 }); T.guests.push(guest); orbit = at.h; return true; }
+      const L = lane(at.e, at.n, at.h, true), S = DRIVE[me.type], to = (!L || L.d > 14) && kind !== 'ride' ? (at.up < 6 && room(at.e, at.n) > 3 && api.clear(at.e, at.n, at.h) ? at : o.far?.(at.e, at.n, api.clear)) : null; if (to) { Object.assign(me, { e: to.e, n: to.n, h: to.h, v: 0, auto: false, gear: undefined, snap: true, box: boxOf(to.e, to.n, to.h, S.L, S.W) }); T.cars = T.cars.filter((c) => c !== me); /* no longer one of the traffic, which would hold it back */ Object.assign(guest, me.box, { v: 0 }); T.guests.push(guest); orbit = to.h; return true; }
       if (!L) return false; me.P = L.P; me.s = Math.max(me.L, Math.min(L.P.L - 12, L.s)); me.auto = me.snap = true; T.pose(me); clear(); orbit = me.h; return true;
     },
     /** Another vehicle, right where this one is: same place, same way, same speed, seen the same way. If it does not fit there (a bus is long), the nearest spot along the road where it does. Returns false when you are not in a vehicle. */
