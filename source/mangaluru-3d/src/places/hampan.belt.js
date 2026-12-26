@@ -16,7 +16,7 @@ export const ROWS = [
   [11, 15, 9, -566, -1236, -572, -1262, -578, -1290], // Gandhi Park, east of the Town Hall, whose front stands free (J19, heading 195; W2, heading 160; c14 (-614.4, -1196.3) heading 150, May 2025)
   [11, 14, 9, -758, -1196, -776, -1226, -812, -1250, -850, -1270], // end of the view down Bunder Road and over the maidan (J19, headings 195 and 280)
   [12, 15, 8, -250, -954, -285, -962, -318, -960, -338, -978], // behind the white school
-  [12, 15, 7, -128, -893, -122, -902, -118, -913, -120, -924], // end of Mother Theresa Road ((-274.7, -893.3), heading 95)
+  [8, 10, 7, -118, -911, -119, -918, -120, -926], // in the church ground beyond the wall of Mother Theresa Road ((-274.7, -893.3), heading 95); until 25 December 2026 the row began in the middle of the road
 ];
 /** Single trees that look over the second row: [e, n, height]. */
 export const DOMES = [[-422, -950, 11], [-453, -958, 11], [-498, -1010, 12], [-500, -985, 11], [-520, -1030, 13], [-529, -1064, 12], [-541, -1074, 12], [-606, -1136, 9], [-612, -1138, 8], [-628, -1120, 12], [-652, -1126, 13], [-668, -1150, 12], [-392, -938, 9], [-364, -1000, 12]];

@@ -2,9 +2,11 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-manasshettyn",
   "github": "manasshettyn",
-  "did": "Milagres Cross Road, both sides",
+  "did": "Milagres Cross, Mother Theresa and Jail Road, 420 m",
   "areas": [
-    "milagres"
+    "milagres",
+    "theresa",
+    "jailroad"
   ],
   "made_with": [
     {

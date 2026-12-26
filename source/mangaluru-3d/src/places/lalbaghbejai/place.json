@@ -1,0 +1,655 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "lalbaghbejai",
+  "place": {
+    "id": "lalbaghbejai",
+    "name": "Lalbagh to Bejai",
+    "about": "Bejai Kavoor Road (SH67), the first 150 m north from the end of the built main road at Lalbagh, both sides: two concrete carriageways with a planted divider, double street lights and paved bays, a high-rise over a mustard podium, a lodge, shops and three rising lanes on the west, a college gateway, an auto-rickshaw stand, an old tiled house, shops and flats under a rain tree on the east.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-25"
+    },
+    "views": [
+      {
+        "id": "lalbaghbejai",
+        "name": "Lalbagh to Bejai",
+        "lon": 74.841518,
+        "lat": 12.8873756,
+        "heading_deg": 0
+      },
+      {
+        "id": "lalbaghbejai-mid",
+        "name": "Lalbagh to Bejai, shops and lanes",
+        "lon": 74.8415249,
+        "lat": 12.8880933,
+        "heading_deg": 0
+      },
+      {
+        "id": "lalbaghbejai-end",
+        "name": "Lalbagh to Bejai, looking back",
+        "lon": 74.8415515,
+        "lat": 12.8885994,
+        "heading_deg": 180
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-north-012",
+        "type": "street-view",
+        "title": "Street View, northbound side, 12 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N4RByG5DSTL95TK8Cb2QeQ&viewpoint=12.8873756,74.841518&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          0,
+          85,
+          110,
+          180,
+          210,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-019",
+        "type": "street-view",
+        "title": "Street View, northbound side, 19 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W8DrQTaizr0KrT__hu3B_g&viewpoint=12.8874324,74.8415247&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-028",
+        "type": "street-view",
+        "title": "Street View, northbound side, 28 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2047xQ5DNK6R4dYLs0BnIg&viewpoint=12.8875218,74.8415279&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          290
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-039",
+        "type": "street-view",
+        "title": "Street View, northbound side, 39 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ymZv2dTkiGxshQRnJRQq3A&viewpoint=12.8876146,74.8415272&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-049",
+        "type": "street-view",
+        "title": "Street View, northbound side, 49 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iH82Bz87r-LmxMTAhUdwug&viewpoint=12.8877035,74.8415232&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          0,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-060",
+        "type": "street-view",
+        "title": "Street View, northbound side, 60 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WtPgg3nffLcX0Gn3_biibQ&viewpoint=12.8878072,74.8415259&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-072",
+        "type": "street-view",
+        "title": "Street View, northbound side, 72 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VpisrW0hhMtP03YSRmZpXQ&viewpoint=12.8879145,74.8415287&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          0,
+          95
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-082",
+        "type": "street-view",
+        "title": "Street View, northbound side, 82 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OlrmxjG1Ec9Ixh-QwoS1kw&viewpoint=12.8880043,74.8415271&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-092",
+        "type": "street-view",
+        "title": "Street View, northbound side, 92 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h2tuVDJmpc1WL_VIaHrV3Q&viewpoint=12.8880933,74.8415249&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          0,
+          85
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-102",
+        "type": "street-view",
+        "title": "Street View, northbound side, 102 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fSdiWHhtlgihp7jo_ysv8A&viewpoint=12.8881883,74.8415268&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          268
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-113",
+        "type": "street-view",
+        "title": "Street View, northbound side, 113 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Peloo_jbFmC7FfnwutCKiQ&viewpoint=12.8882856,74.8415226&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-122",
+        "type": "street-view",
+        "title": "Street View, northbound side, 122 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=o9s8e9B09LZtIEIQt2AKlQ&viewpoint=12.8883716,74.8415139&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          0,
+          85
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-133",
+        "type": "street-view",
+        "title": "Street View, northbound side, 133 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qbOjGOG5haFLQdch5d_B3Q&viewpoint=12.8884648,74.8414972&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-143",
+        "type": "street-view",
+        "title": "Street View, northbound side, 143 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gGnkK-AzBHQguIFYbIJpNQ&viewpoint=12.8885577,74.8414892&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          85
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-north-153",
+        "type": "street-view",
+        "title": "Street View, northbound side, 153 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CuN2zJc0WKlC3yak1tgSdg&viewpoint=12.8886492,74.8414886&heading=275&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          275,
+          292
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-0-5",
+        "type": "street-view",
+        "title": "Street View, southbound side, -5 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HppoCBM4UP0C93AQ1MKgeg&viewpoint=12.8872241,74.8416172&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          0,
+          80,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-006",
+        "type": "street-view",
+        "title": "Street View, southbound side, 6 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VGKwV_P4swOWydY7TfTCAw&viewpoint=12.8873228,74.8416184&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          80,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-023",
+        "type": "street-view",
+        "title": "Street View, southbound side, 23 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZR-Dg4QU2FMAHGWnFj09ZA&viewpoint=12.8874773,74.8416195&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-033",
+        "type": "street-view",
+        "title": "Street View, southbound side, 33 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=moHG8lBZlpp7AzOEcCOliw&viewpoint=12.8875709,74.8416203&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          180
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-043",
+        "type": "street-view",
+        "title": "Street View, southbound side, 43 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=goeS2UUJgnucWfirk3T0PA&viewpoint=12.8876572,74.8416183&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          120,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-053",
+        "type": "street-view",
+        "title": "Street View, southbound side, 53 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oVlfCu9JweXNBCkkVaDskQ&viewpoint=12.8877505,74.8416133&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-066",
+        "type": "street-view",
+        "title": "Street View, southbound side, 66 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9N4cYjsJgJOyGv9kx1pvdw&viewpoint=12.8878617,74.8416078&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          180,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-087",
+        "type": "street-view",
+        "title": "Street View, southbound side, 87 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BxVrdSiT8CMEVzXwLG5XiA&viewpoint=12.8880524,74.841589&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          106,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-097",
+        "type": "street-view",
+        "title": "Street View, southbound side, 97 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yayrnSHMYdduljr5Jee7Jw&viewpoint=12.8881451,74.841581&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          110,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-108",
+        "type": "street-view",
+        "title": "Street View, southbound side, 108 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vqDFwtllPLUloVkTe_7idA&viewpoint=12.8882403,74.8415756&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          180
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-117",
+        "type": "street-view",
+        "title": "Street View, southbound side, 117 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=chU3nCOrcbavuojMkqElIw&viewpoint=12.8883291,74.8415703&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-128",
+        "type": "street-view",
+        "title": "Street View, southbound side, 128 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jMQ-Eu1aDK6pwHM-JsUaNg&viewpoint=12.8884254,74.8415605&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-138",
+        "type": "street-view",
+        "title": "Street View, southbound side, 138 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vvc6JLUto_j1zzmK5tTYRg&viewpoint=12.8885193,74.8415626&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          265
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-south-147",
+        "type": "street-view",
+        "title": "Street View, southbound side, 147 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Tt8x9cYIFgZmx2P91eT3dQ&viewpoint=12.8885994,74.8415515&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          95,
+          0,
+          80,
+          180
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-south",
+        "type": "map",
+        "title": "OpenStreetMap way 131709936, Bejai Kavoor Road, southbound carriageway",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/131709936",
+        "date_looked": "2026-12-25",
+        "licence": "ODbL 1.0. Used for the name, the number, the one-way direction and as a check of the line."
+      },
+      {
+        "id": "osm-north",
+        "type": "map",
+        "title": "OpenStreetMap way 1041902170, Bejai Kavoor Road, northbound carriageway",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/1041902170",
+        "date_looked": "2026-12-25",
+        "licence": "ODbL 1.0. Used for the name, the number, the one-way direction and as a check of the line."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "yes",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture shows this road at night or in the rain. Backs and depths of the buildings, tree species, the top of the flats behind the rain tree, and what lies behind the walls and in the lanes are open."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415947,12.8872684],[74.8415851,12.8873403],[74.8415764,12.8874304],[74.8415763,12.8874575]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-1","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":11.3,"width_right_m":10.7,"line_heights_m":[0.4,0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-012","sv-north-019","sv-north-028","sv-south-0-5","sv-south-006","sv-south-023","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. Of this the two carriageways of concrete are 8 m (west) and 6.4 m (east) wide, the rest are bays of grey blocks where vehicles stand. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415763,12.8874575],[74.8415759,12.8875209],[74.8415755,12.8876114],[74.8415735,12.8876747]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-2","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":10.8,"width_right_m":11.2,"line_heights_m":[0.4,0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-028","sv-north-039","sv-north-049","sv-south-023","sv-south-033","sv-south-043","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. Of this the two carriageways of concrete are 7.9 m (west) and 7.5 m (east) wide, the rest are bays of grey blocks. The divider is open from 17 to 32 m. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415735,12.8876747],[74.841571,12.887756],[74.841569,12.8878827],[74.8415659,12.8879386]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-3","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":9.9,"width_right_m":11,"line_heights_m":[0.4,0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-049","sv-north-060","sv-north-072","sv-south-043","sv-south-053","sv-south-066","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. Of this the two carriageways of concrete are 7.5 m wide each, the rest are bays of grey blocks. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415659,12.8879386],[74.8415619,12.8880091],[74.8415533,12.8881227]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-4","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":9.8,"width_right_m":10.8,"line_heights_m":[0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-072","sv-north-082","sv-north-092","sv-south-066","sv-south-087","sv-south-097","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. Of this the two carriageways of concrete are 7.4 m wide each, the rest are bays of grey blocks. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415533,12.8881227],[74.841553,12.8881262],[74.8415441,12.8882435],[74.8415334,12.8883697],[74.8415222,12.8884777],[74.8415185,12.8885228]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-5","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":7.7,"width_right_m":10.5,"line_heights_m":[0.4,0.4,0.4,0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-102","sv-north-113","sv-north-122","sv-north-133","sv-north-143","sv-south-097","sv-south-108","sv-south-117","sv-south-128","sv-south-138","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. West: only the carriageway, open forecourts without a kerb behind it. East: carriageway of 7.2 m and bays of grey blocks. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415185,12.8885228],[74.8415163,12.8885498],[74.8415123,12.888622]]},"properties":{"layer":"roads","code_id":"lalbaghbejai-6","name":"Bejai Kavoor Road","kind":"road","surface":"concrete","width_left_m":10,"width_right_m":7.7,"line_heights_m":[0.4,0.4,0.4],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-north-143","sv-north-153","sv-south-138","sv-south-147","osm-south","osm-north"],"draw":{"slab":true,"verge":5},"note":"Drawn as one road along the middle of its divider; the widths go from there to the kerb. West: carriageway of 8 m and an unpaved strip up to the kerb. East: only the carriageway, paved ground behind it. Heights: Street View gives 45 m everywhere here, the built main road ends at 0.4 m in the common zero, so the road goes on level from there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414824,12.8872628],[74.841464,12.887451]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-1","side":"left","width_m":1.8,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-north-012","sv-north-019","sv-north-028"],"note":"Concrete behind a worn stone kerb, along the low mossy wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414686,12.8874522],[74.8414668,12.8876364]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-2","side":"left","width_m":1.8,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-north-028","sv-north-039"],"note":"Goes on to the drive of the high-rise; loose slab at its end."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414701,12.8877288],[74.8414645,12.8879277]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-3","side":"left","width_m":2.3,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-north-049","sv-north-060","sv-north-072"],"note":"Before the lodge; cracked kerb."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.841467,12.8879895],[74.8414593,12.8880959]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-4","side":"left","width_m":1.2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-north-082","sv-north-092"],"note":"Low platform before the tea stall and the purple house."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414167,12.88853],[74.8414115,12.8886161]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-6","side":"left","width_m":1.9,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-north-143","sv-north-153"],"note":"Before the building with the hardware shop and the cream block."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417069,12.8872749],[74.8416886,12.8874446]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-1","side":"right","width_m":3,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-south-0-5","sv-south-006"],"note":"Worn, between the kerb and the black railing; huts and a fruit cart stand on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416865,12.887497],[74.8416839,12.8876802]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-2","side":"right","width_m":1.6,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-south-033","sv-south-043"],"note":"Behind the auto-rickshaw stand, under the trees, leaves on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416835,12.8876811],[74.8416758,12.8879437]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-3","side":"right","width_m":1.9,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-south-053","sv-south-066"],"note":"Slabs behind a worn stone kerb, one step high."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416743,12.8879454],[74.8416619,12.8881277]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-4","side":"right","width_m":2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-south-087","sv-south-097"],"note":"Before the fence of the tiled house; rubbish and crates stand on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416567,12.888141],[74.8416234,12.888523]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lalbaghbejai-5","side":"right","width_m":1.7,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-south-108","sv-south-117","sv-south-128","sv-south-138"],"note":"Before the shops; the kerb was painted yellow and black once."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415947,12.8872684],[74.8415769,12.887425]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-1","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-north-012","sv-south-033","sv-north-028"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them. Open from 17.4 to 32.4 m, before the gateway on the east; no pedestrian crossing there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415757,12.8875608],[74.8415735,12.8876747]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-2","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-south-033","sv-north-049"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them. Open from 17.4 to 32.4 m, before the gateway on the east; no pedestrian crossing there."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415735,12.8876747],[74.8415659,12.8879386]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-3","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-north-049","sv-south-066","sv-north-072"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415659,12.8879386],[74.8415533,12.8881227]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-4","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-north-092","sv-south-108"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415533,12.8881227],[74.8415185,12.8885228]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-5","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-north-122","sv-south-108"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415185,12.8885228],[74.8415123,12.888622]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"lalbaghbejai-6","width_m":1.15,"height_m":0.28,"paint":"black and yellow","basis_position":"measured","seen":"yes","sources":["sv-south-147","sv-north-143"],"note":"Two rows of kerb blocks with earth, grass, shrubs and small trees between them."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415838,12.8873539]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-033","sv-north-012"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415756,12.8875653]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-012","sv-south-066"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415709,12.887766]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-049","sv-south-066"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415629,12.887991]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-049","sv-south-108"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415455,12.8882255]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-092","sv-south-147"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415252,12.8884489]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.5,"heads":2,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-122","sv-south-147"],"note":"On the divider, one arm over each carriageway. About 25 m from lamp to lamp."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417213,12.8872988]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-0-5","sv-south-006"],"note":"On the walk before the railing, painted boards tied to it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416947,12.8877401]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-043"],"note":"One of three poles of a steel frame with cables."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416942,12.8877473]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-043"],"note":"One of three poles of a steel frame with cables."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416939,12.8877545]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-043"],"note":"One of three poles of a steel frame with cables."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416635,12.8881313]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-097","sv-south-108"],"note":"With a coil of cable."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416588,12.8883294]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-117","sv-north-122"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416388,12.8885537]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-138","sv-south-147"],"note":"At the corner of the concrete lane, leans a little."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84165,12.8885507]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-138","sv-south-147"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414436,12.8874939]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-028","sv-north-019"],"note":"Behind the low wall, coils of cable hang on it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414539,12.8877371]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-049","sv-north-060"],"note":"One of the two poles of a transformer."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414512,12.8877541]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-049","sv-north-060"],"note":"The other pole of the transformer."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414558,12.8879671]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-082","sv-south-087"],"note":"Leans to the south, coils of cable."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841472,12.8879744]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-082","sv-south-087"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414529,12.8881335]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-092","sv-north-102"],"note":"At the corner of the paved lane."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414209,12.8883427]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-113","sv-north-122"],"note":"Thick with cables."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414201,12.8884386]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-122","sv-north-133"],"note":"With a transformer."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414034,12.8886034]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-143","sv-north-153"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414833,12.8873783]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-012","sv-north-028"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414685,12.8873141]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.85,"height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-012"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841493,12.8876015]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.38,"height_m":4.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-039","sv-south-043"],"note":"Young, large leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414553,12.8878946]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":7.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-072","sv-south-066"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414694,12.8880213]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.46,"height_m":5.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-082","sv-south-087"],"note":"Thin stem before the shops."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414174,12.8882566]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-102","sv-north-113"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414196,12.8886134]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-143","sv-north-153"],"note":"Dense small leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416863,12.8873467]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-006","sv-south-0-5"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416803,12.887321]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.85,"height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-006","sv-south-0-5"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416661,12.8872297]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-0-5"],"note":"Thick rough trunk, creepers on it. Stands just before the stretch."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416825,12.887447]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.62,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-023","sv-south-006"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416776,12.8875019]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":7.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-023","sv-south-033"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416796,12.8875491]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-033","sv-south-043"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416818,12.8875909]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.85,"height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-033","sv-south-043"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416488,12.8876036]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.15,"height_m":11,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-043","sv-south-033"],"note":"Thick leaning trunk at the edge of the carriageway, a ring of concrete round it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416795,12.8876161]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-043","sv-south-033"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416717,12.8877226]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.65,"height_m":6.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-043"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416722,12.8877778]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-066"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416658,12.8878762]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":7.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-066","sv-south-053"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416489,12.8878481]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.55,"height_m":6,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-066","sv-north-072"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam)."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416344,12.8881062]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.55,"height_m":14,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-097","sv-north-092","sv-south-087"],"note":"Very large and dense, like a mango; its crown reaches over the southbound carriageway."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416173,12.888328]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.45,"height_m":5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-117","sv-north-122"],"note":"Young, long hanging leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416103,12.8884209]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.3,"height_m":16,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-128","sv-north-122","sv-south-138"],"note":"Rain tree with a trunk about 1.2 m thick; its crown covers the whole road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416293,12.8884934]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-138","sv-south-147"],"note":"Dense, dark, trimmed round."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841626,12.8886173]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":8.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-147","sv-north-143"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417369,12.8875296]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-033"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417528,12.8875758]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-033"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417272,12.8876196]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-043"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417433,12.8876612]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-043"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417449,12.8877156]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-053"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417355,12.8878011]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-053"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417607,12.8874349]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418346,12.8874335]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418205,12.8875215]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419268,12.8874349]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419215,12.8875305]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417931,12.8873516]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-006"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417874,12.8872879]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-006"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841782,12.8878761]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-066"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416218,12.8886596]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-147"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412327,12.888127]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-102"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412126,12.8876642]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-039"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412495,12.8884865]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-133"],"note":"One of several; what stands behind it was not seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412691,12.8876447]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-039"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412392,12.887682]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-039"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412839,12.8877089]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-039"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841249,12.8880012]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-082"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412746,12.8880388]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-082"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841174,12.8881872]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-102"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411531,12.8882314]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-102"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411881,12.888265]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-113"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411768,12.8884663]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-133"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417909,12.8877191]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-053"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417797,12.8877538]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-053"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417959,12.8877954]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-053"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418287,12.8880325]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-087"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841844,12.8880877]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-087"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418151,12.8886022]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-147"],"note":"Coconut palm behind the houses; how many stand further back cannot be seen."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841517,12.8885408]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.55,"height_m":4.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-147","sv-north-143","sv-south-138"],"note":"Spreads in flat storeys with large leaves, like an Indian almond (badam). On the divider."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415693,12.8878646]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.26,"height_m":2.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-066"],"note":"Sapling. On the divider."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415183,12.8885245]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.24,"height_m":2.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-138"],"note":"Sapling. On the divider."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415492,12.8881759]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.2,"height_m":2.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-092"],"note":"Oleander. On the divider."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415568,12.8880767]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.2,"height_m":2.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-087","sv-south-097"],"note":"Oleander. On the divider."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414622,12.8872613],[74.841454,12.8874238],[74.8414581,12.8875327],[74.8414607,12.8876324]]},"properties":{"layer":"walls","kind":"wall","height_m":0.85,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-012","sv-north-028","sv-north-039","sv-north-019"],"draw":{"color":"#a08a66","cap":"#7d7461"},"note":"Low wall, brown with moss, between the walk and the forecourt; flower pots stand on its north half."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414737,12.88773],[74.841444,12.8877347],[74.841329,12.8877285]]},"properties":{"layer":"walls","kind":"wall","height_m":2.3,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-049","sv-north-039"],"draw":{"color":"#c7b795"},"note":"South boundary of the lodge, stained."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414689,12.8879307],[74.8414377,12.8879281],[74.8413183,12.887918]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-north-072","sv-south-066"],"note":"Holds the lodge ground beside the rising lane."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414624,12.887981],[74.8413887,12.8879789]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.25,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-082"],"note":"Low, partly fallen."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8413931,12.8885251],[74.8412938,12.8885196]]},"properties":{"layer":"walls","kind":"wall","height_m":1.7,"thickness_m":0.25,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-133","sv-north-143"],"note":"North side of the white lane."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417301,12.8872577],[74.84172,12.8874364]]},"properties":{"layer":"walls","kind":"wall","height_m":0.35,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-0-5","sv-south-006"],"draw":{"color":"#b9a48f"},"note":"Foot of a black railing with spikes."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417015,12.8875024],[74.8416908,12.8876937]]},"properties":{"layer":"walls","kind":"wall","height_m":0.55,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-033","sv-south-043"],"note":"Foot of a fence of green metal sheets."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416942,12.8876985],[74.8417013,12.887736],[74.8416989,12.8878118]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-053","sv-south-066"],"note":"Creepers and plants on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416934,12.887893],[74.8416922,12.8879147]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-066"],"draw":{"color":"#8a6a52"}}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.841681,12.888001],[74.8416792,12.8880317]]},"properties":{"layer":"walls","kind":"wall","height_m":0.5,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-087","sv-south-097"],"draw":{"color":"#d8cbb4"},"note":"Foot of the fence of the tiled house."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416773,12.888066],[74.8416753,12.8881021]]},"properties":{"layer":"walls","kind":"wall","height_m":0.5,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-087","sv-north-092"],"draw":{"color":"#d8cbb4"},"note":"Foot of the fence of the tiled house, north of its gate."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416318,12.8885307],[74.8418184,12.8885426]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-138","sv-south-147"],"draw":{"color":"#c9b9a0","cap":"#b29c80"},"note":"Parapet with brick pillars along the south side of the concrete lane."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416324,12.8885687],[74.8418163,12.8885805]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-south-138","sv-south-147"],"draw":{"color":"#c9b9a0","cap":"#b29c80"},"note":"Parapet with brick pillars along the north side of the concrete lane."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416952,12.8874513],[74.8419898,12.8874636]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"draw":{"color":"#b6a58c"},"note":"Parapet beside the way to the college."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416927,12.8874955],[74.8419871,12.8875123]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-023"],"draw":{"color":"#b6a58c"},"note":"Parapet beside the way to the college."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413731,12.8872058],[74.8414642,12.8872107],[74.8414522,12.8874236],[74.8414562,12.8875326],[74.8414589,12.8876323],[74.8413494,12.8876264],[74.8413731,12.8872058]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"cobble","basis_position":"measured","seen":"yes","sources":["sv-north-012","sv-north-019","sv-north-028","sv-south-043"],"note":"Forecourt of the high-rise: red and grey blocks, yellow lines between the cars."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411688,12.8876221],[74.8414754,12.8876386],[74.8414746,12.8876689],[74.8414827,12.8876703],[74.8414812,12.8877286],[74.8411638,12.8877114],[74.8411688,12.8876221]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"measured","seen":"yes","sources":["sv-north-039","sv-north-049"],"note":"Drive beside the high-rise: red blocks, a small yellow gatehouse, a ramp behind."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8410971,12.8879133],[74.8414755,12.8879356],[74.8414732,12.8879762],[74.8410949,12.887953],[74.8410971,12.8879133]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"measured","seen":"yes","sources":["sv-north-072","sv-south-066"],"note":"First metres of a concrete lane that climbs to the west. How it goes on was not mapped."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411245,12.8880814],[74.8414645,12.8880997],[74.8414635,12.8881178],[74.8414828,12.8881197],[74.8414825,12.8881242],[74.8411232,12.8881048],[74.8411245,12.8880814]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"measured","seen":"yes","sources":["sv-north-092","sv-south-097"],"note":"First metres of a lane of grey blocks that climbs to the west. How it goes on was not mapped."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414149,12.8881206],[74.8414823,12.8881242],[74.8414737,12.8882397],[74.841463,12.8883659],[74.8414523,12.8884703],[74.8413908,12.8884669],[74.8413944,12.8883368],[74.8414007,12.8882267],[74.8414089,12.8882271],[74.8414149,12.8881206]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","seen":"yes","sources":["sv-north-102","sv-north-113","sv-north-122","sv-north-133","sv-south-117"],"note":"Open forecourts of grey blocks between the road and the shops, cars and scooters on them."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411221,12.8884543],[74.8414522,12.8884712],[74.8414483,12.888519],[74.8414267,12.8885183],[74.8414266,12.8885215],[74.8411193,12.8885048],[74.8411221,12.8884543]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"measured","seen":"yes","sources":["sv-north-133","sv-north-143"],"note":"First metres of a lane of new white concrete. How it goes on was not mapped."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416748,12.8874448],[74.8417093,12.8874462],[74.841709,12.8874529],[74.8420081,12.8874664],[74.8420056,12.8875115],[74.8417067,12.8874936],[74.8417064,12.8874981],[74.8416779,12.8874956],[74.8416748,12.8874448]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"estimated","seen":"yes","sources":["sv-south-023"],"note":"Paved way to a college, trees and parked cars along it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8418717,12.8872653],[74.8418618,12.8874422],[74.841722,12.8874347],[74.8417319,12.8872578],[74.8418717,12.8872653]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"worn","basis_position":"estimated","seen":"yes","sources":["sv-south-0-5","sv-south-006"],"note":"Yard behind the railing."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.841821,12.8875106],[74.8418038,12.8878175],[74.8417008,12.8878119],[74.8416927,12.8876938],[74.8417033,12.8875043],[74.841821,12.8875106]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-south-033","sv-south-043","sv-south-053"],"note":"Overgrown ground behind the fence; only its edge was seen."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8418348,12.8879224],[74.8418301,12.8880055],[74.8416738,12.887997],[74.8416784,12.887914],[74.8418348,12.8879224]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-south-066","sv-south-087"],"note":"Garden of the restaurant."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416321,12.8885243],[74.8416317,12.8885325],[74.841892,12.8885475],[74.8418899,12.8885836],[74.8415863,12.8885672],[74.8415886,12.888527],[74.8416153,12.8885284],[74.841616,12.8885235],[74.8416321,12.8885243]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"measured","seen":"yes","sources":["sv-south-138","sv-south-147"],"note":"First metres of a concrete lane going east. How it goes on was not mapped."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416728,12.8885727],[74.8416695,12.8886306],[74.8415831,12.8886259],[74.8415863,12.8885681],[74.8416728,12.8885727]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","seen":"yes","sources":["sv-south-147"],"note":"Paved ground before the sheds, cars and auto-rickshaws on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413681,12.8869249],[74.8413552,12.887207],[74.8411893,12.8871988],[74.8412022,12.8869168],[74.8413681,12.8869249]]]},"properties":{"layer":"buildings","code_id":"lbstore","name":"White textile store with a large blue glass front","kind":"building","storeys":4,"ground_floor_height_m":5,"floor_height_m":4,"height_m":17,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-0-5","sv-north-012"],"draw":{"model":true},"note":"Stands just before the stretch, at the south edge of the forecourt. Front put right by the maintainers on 26 December 2026: read from two positions south of the stretch (12.8868738,74.8415978 and 12.8866936,74.8415843, May 2025), good to about 2 m. It had been drawn 11 m nearer to the road, without its south half."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413643,12.8873465],[74.8413488,12.8876218],[74.841151,12.8876111],[74.8411665,12.8873358],[74.8413643,12.8873465]]]},"properties":{"layer":"buildings","code_id":"lbtower","name":"High-rise of flats over a mustard podium with blue glass","kind":"building","storeys":11,"ground_floor_height_m":6.4,"floor_height_m":3,"height_m":36.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-019","sv-north-028","sv-south-043","sv-north-012"],"draw":{"model":true},"note":"Three floors of podium, the tower stands back on it. Floors of the tower counted from the ground, partly behind trees."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414507,12.8877622],[74.8414419,12.8879193],[74.8413095,12.8879121],[74.8413182,12.887755],[74.8414507,12.8877622]]]},"properties":{"layer":"buildings","code_id":"lblodge","name":"Lodge in white and orange with an arched stair bay and a sheet roof","kind":"building","storeys":4,"ground_floor_height_m":4.4,"floor_height_m":3.1,"height_m":10.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-060","sv-south-066","sv-north-049","sv-north-072"],"draw":{"model":true},"note":"Shops half below and half above the road, over them two floors of rooms and a covered terrace."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413794,12.887981],[74.8413758,12.8880442],[74.8412378,12.8880368],[74.8412414,12.8879736],[74.8413794,12.887981]]]},"properties":{"layer":"buildings","code_id":"lbgable","name":"Low cream houses with tiled roofs beside the rising lane","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":5.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-072","sv-north-082"],"draw":{"model":true},"note":"Seen only from the mouth of the lane."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414582,12.8879908],[74.8414538,12.8880684],[74.8413839,12.8880646],[74.8413882,12.887987],[74.8414582,12.8879908]]]},"properties":{"layer":"buildings","code_id":"lbochre","name":"Ochre row of shops under a sheet awning","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":2.5,"height_m":5.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-082","sv-south-087","sv-north-092"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414557,12.8880685],[74.841454,12.8880974],[74.8413731,12.888093],[74.8413747,12.8880641],[74.8414557,12.8880685]]]},"properties":{"layer":"buildings","code_id":"lbpurple","name":"Narrow purple house with a red shop door","kind":"building","storeys":3,"ground_floor_height_m":3.1,"floor_height_m":2.8,"height_m":8.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-092","sv-south-097","sv-south-087"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414138,12.8881241],[74.841408,12.8882262],[74.8412462,12.8882174],[74.8412519,12.8881154],[74.8414138,12.8881241]]]},"properties":{"layer":"buildings","code_id":"lborange","name":"Electronics store with orange and blue bands","kind":"building","storeys":4,"ground_floor_height_m":4.2,"floor_height_m":3.2,"height_m":13.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-102","sv-south-097","sv-north-092","sv-south-087"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413997,12.8882285],[74.8413937,12.888335],[74.841286,12.8883291],[74.8412919,12.8882226],[74.8413997,12.8882285]]]},"properties":{"layer":"buildings","code_id":"lbtiled","name":"Old ochre house with a tiled roof","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":2.9,"height_m":9.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-113","sv-south-117"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413936,12.8883359],[74.8413879,12.8884378],[74.841271,12.8884315],[74.8412767,12.8883295],[74.8413936,12.8883359]]]},"properties":{"layer":"buildings","code_id":"lbpink","name":"Salmon building over dark shop fronts","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":3,"height_m":10.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-122","sv-south-117","sv-south-138"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413883,12.8885284],[74.8413845,12.8885961],[74.8412713,12.88859],[74.8412752,12.8885223],[74.8413883,12.8885284]]]},"properties":{"layer":"buildings","code_id":"lbyellow","name":"Pale yellow building with a hardware shop","kind":"building","storeys":3,"ground_floor_height_m":3.5,"floor_height_m":3.1,"height_m":9.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-143","sv-south-138"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413936,12.8885993],[74.8413868,12.8887202],[74.841246,12.8887126],[74.8412528,12.8885917],[74.8413936,12.8885993]]]},"properties":{"layer":"buildings","code_id":"lbcream","name":"Long cream block with an arched blue entrance","kind":"building","storeys":4,"ground_floor_height_m":3.9,"floor_height_m":3.1,"height_m":12.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-north-153","sv-north-143"],"draw":{"model":true},"note":"Begins inside the stretch and reaches beyond its end; built whole."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416969,12.8879964],[74.8417011,12.8879206],[74.8418069,12.8879264],[74.8418027,12.8880021],[74.8416969,12.8879964]]]},"properties":{"layer":"buildings","code_id":"lbgarden","name":"Garden restaurant under a red sheet roof","kind":"building","storeys":1,"ground_floor_height_m":2.8,"floor_height_m":3,"height_m":4.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-066","sv-south-087","sv-north-072"],"draw":{"model":true},"note":"Largely behind trees and plants."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.841703,12.8881018],[74.8417085,12.8880025],[74.8418024,12.8880075],[74.8417968,12.8881069],[74.841703,12.8881018]]]},"properties":{"layer":"buildings","code_id":"lbhouse","name":"Low white house with an old hipped tiled roof","kind":"building","storeys":1,"ground_floor_height_m":2,"floor_height_m":3,"height_m":3.9,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-087","sv-north-092","sv-south-097"],"draw":{"model":true},"note":"Stands low; its eave is only about 1.4 m above the road."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416579,12.8882623],[74.841664,12.8881549],[74.8417937,12.8881619],[74.8417877,12.8882693],[74.8416579,12.8882623]]]},"properties":{"layer":"buildings","code_id":"lbmarket","name":"Supermarket with a sheet-clad upper floor","kind":"building","storeys":2,"ground_floor_height_m":4.9,"floor_height_m":3,"height_m":8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-108","sv-south-097"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416516,12.8883272],[74.8416552,12.8882631],[74.8417692,12.8882692],[74.8417656,12.8883333],[74.8416516,12.8883272]]]},"properties":{"layer":"buildings","code_id":"lbdine","name":"Dark restaurant with slanting concrete panels","kind":"building","storeys":2,"ground_floor_height_m":3.9,"floor_height_m":3.4,"height_m":7.3,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-117","sv-north-122"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416349,12.8885254],[74.8416457,12.8883322],[74.8418021,12.8883407],[74.8417913,12.8885339],[74.8416349,12.8885254]]]},"properties":{"layer":"buildings","code_id":"lbflats","name":"Block of flats with curved balconies over two floors of shops","kind":"building","storeys":6,"ground_floor_height_m":3,"floor_height_m":3.1,"height_m":18.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-128","sv-south-138","sv-north-122"],"draw":{"model":true},"note":"Height hidden by the rain tree, estimated from the floors that can be seen."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416672,12.888721],[74.8416741,12.8885991],[74.8417597,12.8886037],[74.8417528,12.8887256],[74.8416672,12.888721]]]},"properties":{"layer":"buildings","code_id":"lbsheds","name":"Row of low sheds with red roofs and shutters","kind":"building","storeys":1,"ground_floor_height_m":2.7,"floor_height_m":3,"height_m":4.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-south-147","sv-north-143"],"draw":{"model":true},"note":"Begins inside the stretch and reaches beyond its end; built whole."}}
+  ]
+}

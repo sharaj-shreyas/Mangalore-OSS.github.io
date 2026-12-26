@@ -1,0 +1,132 @@
+{
+ "made": "2026-12-26",
+ "draws": 240,
+ "note": "What-if results for three imagined lines. No forecast. Ranges: 10 to 90 of 100 draws.",
+ "today": {
+  "car": {
+   "mid": 8.4,
+   "low": 7.5,
+   "high": 9.5
+  }
+ },
+ "only_trams": {
+  "to_ksrtc": 0.13,
+  "to_state_bank": 0.19
+ },
+ "lines": {
+  "tram": {
+   "name": "Tram on the road",
+   "off": {
+    "mid": 0.07,
+    "low": 0.03,
+    "high": 0.13
+   },
+   "like": {
+    "mid": 0.13,
+    "low": 0.08,
+    "high": 0.22
+   },
+   "net": {
+    "mid": 0.03,
+    "low": 0.01,
+    "high": 0.07
+   },
+   "room": {
+    "mid": 0.58,
+    "low": 0.58,
+    "high": 0.58
+   },
+   "times": {
+    "mid": 1.86,
+    "low": 1.51,
+    "high": 2.18
+   },
+   "bus": {
+    "mid": 0.3,
+    "low": 0.23,
+    "high": 0.36
+   },
+   "riders": {
+    "mid": 1603,
+    "low": 1047,
+    "high": 2326
+   }
+  },
+  "up": {
+   "name": "Metro on pillars",
+   "off": {
+    "mid": 0.02,
+    "low": 0.01,
+    "high": 0.05
+   },
+   "like": {
+    "mid": 0.05,
+    "low": 0.03,
+    "high": 0.1
+   },
+   "net": {
+    "mid": 0.01,
+    "low": 0,
+    "high": 0.03
+   },
+   "room": {
+    "mid": 0.88,
+    "low": 0.88,
+    "high": 0.88
+   },
+   "times": {
+    "mid": 0.99,
+    "low": 0.94,
+    "high": 0.99
+   },
+   "bus": {
+    "mid": 0.13,
+    "low": 0.08,
+    "high": 0.19
+   },
+   "riders": {
+    "mid": 662,
+    "low": 364,
+    "high": 1106
+   }
+  },
+  "down": {
+   "name": "Metro under the street",
+   "off": {
+    "mid": 0.01,
+    "low": 0,
+    "high": 0.03
+   },
+   "like": {
+    "mid": 0.03,
+    "low": 0.01,
+    "high": 0.07
+   },
+   "net": {
+    "mid": 0.01,
+    "low": 0,
+    "high": 0.02
+   },
+   "room": {
+    "mid": 1,
+    "low": 1,
+    "high": 1
+   },
+   "times": {
+    "mid": 1,
+    "low": 0.96,
+    "high": 1
+   },
+   "bus": {
+    "mid": 0.08,
+    "low": 0.04,
+    "high": 0.14
+   },
+   "riders": {
+    "mid": 427,
+    "low": 205,
+    "high": 776
+   }
+  }
+ }
+}

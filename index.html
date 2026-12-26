@@ -253,6 +253,15 @@
     .t-bus .clock b { color: hsla(40, 95%, 66%, 1); font: 900 18px/1 Raleway, sans-serif; margin-right: 8px; }
 
     /* Open data: a quiet strip. */
+    /* The game: Pili on a bus roof on the right, the words on the left. */
+    .t-run { grid-column: span 12; grid-row: span 3; background: hsla(205, 62%, 15%, 1); color: hsla(200, 50%, 98%, 1); outline-color: hsla(200, 60%, 90%, 0.1); isolation: isolate; }
+    .t-run img { position: absolute; z-index: -1; top: 0; right: 0; width: 58%; height: 100%; object-fit: cover; object-position: 50% 42%; mask-image: linear-gradient(to right, transparent, hsla(0, 0%, 0%, 1) 34%); -webkit-mask-image: linear-gradient(to right, transparent, hsla(0, 0%, 0%, 1) 34%); }
+    .t-run .kicker { --k: hsla(38, 96%, 66%, 1); }
+    .t-run h2 { margin: 11px 0 0; font-size: clamp(28px, 3.2vw, 42px); font-weight: 900; line-height: 1.04; letter-spacing: -0.03em; max-width: 13ch; }
+    .t-run p { margin-top: 12px; max-width: 40ch; color: hsla(202, 36%, 86%, 1); }
+    .t-run .credit { font-size: 11.5px; color: hsla(202, 24%, 72%, 1); }
+    .t-run .go, .t-run:hover .go { color: hsla(200, 50%, 98%, 1); text-shadow: 0 1px 10px hsla(205, 60%, 8%, 0.8); }
+
     .t-data { grid-column: span 12; grid-row: span 1; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; padding: calc(var(--pad-y) - 4px) var(--pad-x); }
     .t-data h2 { margin: 0; font-size: 20px; }
     .t-data p { margin: 4px 0 0; }
@@ -281,6 +290,8 @@
       .t-news { grid-template-columns: minmax(0, 1fr); row-gap: 18px; }
       .t-news .art { grid-column: 1; grid-row: 1; height: 180px; margin-top: 36px; }
       .t-news .copy { grid-column: 1; grid-row: 2; }
+      .t-run { min-height: 520px; }
+      .t-run img { width: 100%; height: 62%; object-position: 50% 30%; mask-image: linear-gradient(to top, transparent, hsla(0, 0%, 0%, 1) 34%); -webkit-mask-image: linear-gradient(to top, transparent, hsla(0, 0%, 0%, 1) 34%); }
       .t-places { min-height: 300px; }
       .t-birth .art { min-height: 210px; }
       .t-bus { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
@@ -323,12 +334,23 @@
         <div class="copy">
           <span class="kicker"><i class="fa-solid fa-person-digging" aria-hidden="true"></i> Work in progress</span>
           <h2 id="city-title">Mangaluru in 3D</h2>
-          <p id="city-about">A digital twin: a copy of the real city, built street by street. The main road stands in one piece, from State Bank by Hampankatta, City Centre and PVS Circle to Lalbagh: 915 buildings, 2,042 trees and 411 street lights so far. Walk through the mall and up the hill, or take any vehicle you see parked.</p>
+          <p id="city-about">A digital twin: a copy of the real city, built street by street. The main road stands in one piece, from State Bank by Hampankatta, City Centre and PVS Circle to Lalbagh: 1,048 buildings, 2,305 trees and 477 street lights so far. Walk through the mall and up the hill, or take any vehicle you see parked.</p>
           <p class="credit">In the picture: KS Rao Road at City Centre<br>Map © OpenStreetMap contributors</p>
         </div>
         <div class="gauge">
-          <p><b>0.27%</b><small>of the city’s streets<br>3.3 of 1,256 km</small></p>
+          <p><b>1.1%</b><small>of the city’s streets in 3D<br>14 of 1,256 km</small></p>
           <canvas id="city-map" role="img" aria-label="Map of all streets of Mangaluru. Only a few streets in the middle, from State Bank in the south-west to Lalbagh in the north, are lit: the part that stands in 3D so far."></canvas>
+        </div>
+      </a>
+
+      <a class="tile t-run" href="visualization/state-bank/">
+        <img src="assets/state-bank.webp" width="900" height="950" loading="lazy" alt="A small furry tiger cub stands on the red roof of a moving bus on MG Road, with the green tracks of an imagined tram beside it.">
+        <i class="go fa-solid fa-arrow-right" aria-hidden="true"></i>
+        <div class="copy">
+          <span class="kicker"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Game</span>
+          <h2>Can you make it to State Bank?</h2>
+          <p>Hop from roof to roof, from Lalbagh to State Bank, on the streets of the 3D city. Left and right is all you need, on a phone or a computer.</p>
+          <p class="credit">The tram line is imagined, not planned. Map © OpenStreetMap contributors</p>
         </div>
       </a>
 

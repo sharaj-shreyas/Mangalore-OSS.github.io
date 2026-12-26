@@ -1,0 +1,432 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "jailroad",
+  "place": {
+    "id": "jailroad",
+    "name": "Jail Road, Kodialbail",
+    "about": "Jail Road from the mouth of the side road by the prison gate, on past the prison wall and the institute, to the bend 150 m after the join, both sides.",
+    "status": "built",
+    "made": {
+      "by": "Mangalore OSS",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-24"
+    },
+    "views": [
+      {
+        "id": "jailroad",
+        "name": "Jail Road by the prison wall",
+        "lon": 74.8428847,
+        "lat": 12.8780251,
+        "heading_deg": 84
+      },
+      {
+        "id": "jailroad-east",
+        "name": "Jail Road by the institute",
+        "lon": 74.8438798,
+        "lat": 12.8780703,
+        "heading_deg": 80
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-a",
+        "type": "street-view",
+        "title": "Jail Road, position A, -2 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2abMsp1u6kt-aM8gQbH-0g&viewpoint=12.8780339,74.8428309&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90,
+          180,
+          270
+        ]
+      },
+      {
+        "id": "sv-b",
+        "type": "street-view",
+        "title": "Jail Road, position B, 8 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GZcnG6-Ah_ILmeuCJmqwlQ&viewpoint=12.8780319,74.8429243&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-c",
+        "type": "street-view",
+        "title": "Jail Road, position C, 18 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gxB04yeTdqTSH80xJpiHWA&viewpoint=12.8780329,74.8430191&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90,
+          180
+        ]
+      },
+      {
+        "id": "sv-d",
+        "type": "street-view",
+        "title": "Jail Road, position D, 28 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NiktRVKd-a8g7M2XqCyiPw&viewpoint=12.8780389,74.8431117&heading=180",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          180
+        ]
+      },
+      {
+        "id": "sv-e",
+        "type": "street-view",
+        "title": "Jail Road, position E, 38 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HVKqHUrCB_b6XPq6dZ9tnw&viewpoint=12.8780468,74.8432028&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-f",
+        "type": "street-view",
+        "title": "Jail Road, position F, 48 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SVpeBdJg2gX6yR_NomV-dQ&viewpoint=12.8780559,74.8432972&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90,
+          180,
+          270
+        ]
+      },
+      {
+        "id": "sv-g",
+        "type": "street-view",
+        "title": "Jail Road, position G, 59 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aoLeDZ5XIJFauIdc4dxxJw&viewpoint=12.8780626,74.8433913&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-h",
+        "type": "street-view",
+        "title": "Jail Road, position H, 69 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ob8NlbAveC3EGbcCDIwv0w&viewpoint=12.8780634,74.8434835&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90,
+          180
+        ]
+      },
+      {
+        "id": "sv-i",
+        "type": "street-view",
+        "title": "Jail Road, position I, 79 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LJkP_Pu89JbysEvoXrpFSw&viewpoint=12.8780604,74.8435756&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-j",
+        "type": "street-view",
+        "title": "Jail Road, position J, 89 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0O6DgDwsniPC0yQadsbd3w&viewpoint=12.8780612,74.8436697&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90,
+          180
+        ]
+      },
+      {
+        "id": "sv-k",
+        "type": "street-view",
+        "title": "Jail Road, position K, 99 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=raBEDNtr1EbcpLXmdUEGKQ&viewpoint=12.8780661,74.8437662&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-l",
+        "type": "street-view",
+        "title": "Jail Road, position L, 109 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JFMiJ-6hTLBHPZtNoYk59w&viewpoint=12.878068,74.8438588&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-m",
+        "type": "street-view",
+        "title": "Jail Road, position M, 120 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dkS_B_EWT0pSw5AEo7K8Pw&viewpoint=12.8780689,74.8439533&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180,
+          270
+        ]
+      },
+      {
+        "id": "sv-n",
+        "type": "street-view",
+        "title": "Jail Road, position N, 130 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q1PbdCfmRHOLxD-owATldg&viewpoint=12.8780742,74.8440474&heading=180",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          180
+        ]
+      },
+      {
+        "id": "sv-o",
+        "type": "street-view",
+        "title": "Jail Road, position O, 141 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gXtHnfflQxCS5r3HU0dCxQ&viewpoint=12.8780914,74.8441461&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-p",
+        "type": "street-view",
+        "title": "Jail Road, position P, 150 m after the join with the finished road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OSFnCyCTomaCPo3iMmYrIQ&viewpoint=12.8781326,74.8442322&heading=150",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          150,
+          270,
+          340
+        ]
+      },
+      {
+        "id": "sv-w1",
+        "type": "street-view",
+        "title": "Jail Road, 12 m west of the join",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kM8Wq_vTh_KscVUHijzUXw&viewpoint=12.878039,74.8427399&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      },
+      {
+        "id": "sv-w2",
+        "type": "street-view",
+        "title": "Jail Road, 35 m west of the join, in the mouth of the side road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VzZ-P6VRhPHgNJzqFHNWjg&viewpoint=12.8779739,74.8425292&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          90
+        ]
+      },
+      {
+        "id": "sv-w3",
+        "type": "street-view",
+        "title": "Jail Road, 54 m west of the join",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qAlSyzmULS1dyWEpKY8hCA&viewpoint=12.8781135,74.8423502&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-24",
+        "headings_deg": [
+          0,
+          180
+        ]
+      }
+    ],
+    "passes": {
+      "roads": "part",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "no",
+      "windows": "no",
+      "boards": "no",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "simple pass only: gates, lattice blocks, the transformer, fronts and boards, wear; night and rain, for which no picture was found; backs of the buildings; the side roads"
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    },
+    "hides_map_buildings": [
+      [
+        74.8438135,
+        12.8777982
+      ],
+      [
+        74.8441811,
+        12.8778253
+      ],
+      [
+        74.8434034,
+        12.8778741
+      ],
+      [
+        74.8436117,
+        12.877922
+      ]
+    ]
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426451,12.8780775],[74.8427409,12.8780621],[74.8428515,12.8780513]]},"properties":{"layer":"roads","code_id":"jail-0","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":4.6,"width_right_m":7.2,"line_heights_m":[0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"From the mouth of the side road by the prison gate to the join. That side road, south of here, is not built. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-w1","sv-w2","sv-w3","sv-a"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428515,12.8780413],[74.8429243,12.8780413],[74.8429676,12.8780413]]},"properties":{"layer":"roads","code_id":"jail-1","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":6.1,"width_right_m":6.1,"line_heights_m":[0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"Kerb to kerb 12.0 and 12.4 m. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-a","sv-b","sv-w1"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429676,12.8780413],[74.8430192,12.8780418],[74.8431114,12.8780468],[74.8432026,12.8780531],[74.8432625,12.8780549]]},"properties":{"layer":"roads","code_id":"jail-2","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":6.1,"width_right_m":6.1,"line_heights_m":[0.3,0.3,0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"Kerb to kerb 12.1 and 12.2 m. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-b","sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432625,12.8780567],[74.8432975,12.8780585],[74.8433915,12.878063],[74.8434836,12.8780667],[74.8435112,12.878068]]},"properties":{"layer":"roads","code_id":"jail-3","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":5.75,"width_right_m":5.75,"line_heights_m":[0.3,0.3,0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"Kerb to kerb 11.2 and 11.3 m. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-e","sv-f","sv-g","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435112,12.878068],[74.8435757,12.8780716],[74.8436697,12.8780757],[74.8437665,12.878082],[74.8438586,12.8780865],[74.8439535,12.8780893],[74.8440475,12.8780938],[74.8441009,12.8780965]]},"properties":{"layer":"roads","code_id":"jail-4","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":5.75,"width_right_m":5.75,"line_heights_m":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"Kerb to kerb 11.3 and 11.4 m at 79 and 89 m, 11.6 to 12.0 m from 99 to 120 m. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-h","sv-i","sv-j","sv-k","sv-l","sv-m","sv-n","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8441009,12.8780965],[74.8441516,12.8781028],[74.8441977,12.87812],[74.8442281,12.8781363]]},"properties":{"layer":"roads","code_id":"jail-5","name":"Jail Road","kind":"road","surface":"concrete","width_left_m":5.75,"width_right_m":5.75,"line_heights_m":[0.3,0.3,0.3,0.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","note":"The bend: about 11 m from kerb to kerb. A piece of its own because the footpath on the north side is wider here. Height carried on level from the finished road. Street View gives whole metres only: 40 (less 41 = -1) up to 79 m after the join, 41 (= 0) from 89 m on, so the road may lie up to a metre lower at the west end.","draw":{"slab":true,"grey":0.42,"verge":0.3},"seen":"yes","sources":["sv-n","sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433122,12.8780079],[74.843315,12.8779482],[74.8433196,12.877885]]},"properties":{"layer":"roads","code_id":"jail-side","name":"Side road off Jail Road","kind":"lane","surface":"worn","width_left_m":4.2,"width_right_m":4.2,"line_heights_m":[0.3,0.3,0.19999999999999998],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","note":"Only its mouth. It forks there around a small island with a kerb, which is not drawn.","seen":"yes","sources":["sv-e","sv-f","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426531,12.8781257],[74.8427473,12.8781105],[74.8428565,12.8780999]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-0","side":"left","width_m":1.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-w1","sv-w2"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8427336,12.8779902],[74.8428442,12.8779793]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-0","side":"right","width_m":1.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-w1","sv-a"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428515,12.8781046],[74.8429243,12.8781046],[74.8429676,12.8781046]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-1","side":"left","width_m":2.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428515,12.8779781],[74.8429243,12.8779781],[74.8429676,12.8779781]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-1","side":"right","width_m":1.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.842967,12.8781046],[74.8430167,12.878105],[74.8431073,12.8781099],[74.843199,12.8781163],[74.8432605,12.8781182]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-2","side":"left","width_m":1.3,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Red and black tiles in a chequer. Along the foot of the prison wall.","seen":"yes","sources":["sv-b","sv-c","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429682,12.8779781],[74.8430217,12.8779786],[74.8431154,12.8779836],[74.8432061,12.8779899],[74.8432644,12.8779917]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-2","side":"right","width_m":1.7,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432593,12.8781154],[74.8432945,12.8781172],[74.8433888,12.8781217],[74.8434811,12.8781254],[74.8435083,12.8781267]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-3","side":"left","width_m":1.4,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Red and black tiles in a chequer. Along the foot of the prison wall.","seen":"yes","sources":["sv-f","sv-g","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433678,12.878003],[74.8433941,12.8780043],[74.8435138,12.8780093]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-3","side":"right","width_m":1.9,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-f","sv-g","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435078,12.8781267],[74.8435728,12.8781303],[74.8436664,12.8781344],[74.843763,12.8781407],[74.8438562,12.8781453],[74.8439737,12.8781489]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-4","side":"left","width_m":1.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-i","sv-j","sv-k","sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8440135,12.8781511],[74.8440446,12.8781525],[74.8440978,12.8781552]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-4","side":"left","width_m":1.6,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer. Broken off for the gate of the institute.","seen":"yes","sources":["sv-m","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435147,12.8780093],[74.8435787,12.8780129],[74.843673,12.878017],[74.84377,12.8780234],[74.843861,12.8780278],[74.8439559,12.8780305],[74.8440505,12.8780351],[74.844104,12.8780378]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-4","side":"right","width_m":1.9,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-i","sv-j","sv-k","sv-l","sv-m","sv-n","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8440934,12.8781548],[74.8441372,12.8781599],[74.8441733,12.8781737],[74.8441994,12.8781878]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-5","side":"left","width_m":2.1,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer. Wider than before the bend; it reaches the wall.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8441085,12.8780382],[74.844166,12.8780458],[74.8442221,12.8780663],[74.8442568,12.8780847]]},"properties":{"layer":"footpaths","kind":"footpath","road":"jail-5","side":"right","width_m":1.9,"material":"paver","basis_line":"measured","basis_width":"estimated","note":"Red and black tiles in a chequer.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429022,12.878101]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436089,12.8781281]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8437471,12.8781372]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8438844,12.8781444]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8441553,12.8781607]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8440245,12.8781489]},"properties":{"layer":"street-lights","kind":"street-light","height_m":5.2,"heads":1,"arm_deg":180,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429833,12.8779817]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431215,12.8779871]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435343,12.8780115]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8438199,12.8780278]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"measured","basis_height":"measured","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428451,12.8779826]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432477,12.8779925]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433942,12.8780061]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-g"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436826,12.8780196]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8439618,12.8780332]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8441092,12.8780404]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-o"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8442401,12.8780748]},"properties":{"layer":"street-lights","kind":"street-light","height_m":4.4,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","note":"A short post with one flat LED head on its top.","seen":"yes","sources":["sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429455,12.8779763]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"At least 7.6 m; its top was sighted from two places below the upper cross arm.","seen":"yes","sources":["sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432532,12.8780061]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"A double pole, standing in the edge of the road. Its top is out of the picture.","seen":"yes","sources":["sv-e","sv-f"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435803,12.8780251]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","note":"Stands in the edge of the road. Its top is out of the picture.","seen":"yes","sources":["sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8439498,12.8780314]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","note":"Its top is out of the picture.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8442161,12.8780694]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429142,12.8781064]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"measured","note":"One of the two poles that carry a transformer between them. The transformer itself is not drawn yet.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429363,12.8781055]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"measured","note":"One of the two poles that carry a transformer between them. The transformer itself is not drawn yet.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429685,12.8782194],[74.8429685,12.87811],[74.8432035,12.8781218],[74.8433915,12.8781308],[74.8435085,12.8781372],[74.8435085,12.8782538]]},"properties":{"layer":"walls","code_id":"jail-prison-wall","name":"Outer wall of the prison","kind":"wall","height_m":4.6,"thickness_m":0.6,"material":"laterite","basis_position":"measured","basis_height":"measured","note":"Only the outer face, as anybody sees it from the public road: 59 m along the road, both corners sighted from two positions. The two short returns are drawn only as far as they are seen from the road; the length of the western one and the thickness are estimated. The fence on top and everything behind the wall are left out on purpose.","draw":{},"seen":"yes","sources":["sv-b","sv-c","sv-e","sv-f","sv-g","sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428515,12.8781272],[74.8429648,12.8781227]]},"properties":{"layer":"walls","kind":"wall","height_m":2.1,"thickness_m":0.23,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#d8c79a","cap":"#8f4034"},"seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433205,12.8779790],[74.8433189,12.8779500]]},"properties":{"layer":"walls","kind":"wall","height_m":0.3,"thickness_m":0.4,"material":"laterite","basis_position":"measured","basis_height":"estimated","note":"Low brick kerb on the island in the mouth of the side road, a rough stone at its tip. Weeds and the steel mast with the two boxes stand behind it.","draw":{},"seen":"yes","sources":["sv-f","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435122,12.8781372],[74.8435324,12.8781363]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.3,"material":"laterite","basis_position":"estimated","basis_height":"estimated","draw":{},"seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435334,12.8781363],[74.8436697,12.8781444],[74.8438337,12.8781543],[74.8439019,12.8781571],[74.8439747,12.8781589]]},"properties":{"layer":"walls","kind":"wall","height_m":2.3,"thickness_m":0.3,"material":"laterite","basis_position":"measured","basis_height":"estimated","note":"Laterite below, a row of cream lattice blocks above, piers between; piers and holes are not drawn.","draw":{"cap":"#8f4034"},"seen":"yes","sources":["sv-h","sv-i","sv-j","sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8440143,12.8781616],[74.8440715,12.8781634],[74.844135,12.8781751],[74.844171,12.8781869],[74.8441912,12.8781995]]},"properties":{"layer":"walls","kind":"wall","height_m":2,"thickness_m":0.3,"material":"laterite","basis_position":"measured","basis_height":"estimated","note":"Laterite below, a row of cream lattice blocks above, piers between; piers and holes are not drawn.","draw":{"cap":"#8f4034"},"seen":"yes","sources":["sv-m","sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8441912,12.8781995],[74.8442152,12.8782294]]},"properties":{"layer":"walls","kind":"wall","height_m":2,"thickness_m":0.3,"material":"laterite","basis_position":"measured","basis_height":"measured","draw":{},"seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428515,12.8779744],[74.8428921,12.8779735]]},"properties":{"layer":"walls","kind":"wall","height_m":1.3,"thickness_m":0.23,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d9cdb0","cap":"#a5472f"},"seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429123,12.8779726],[74.84301,12.8779708],[74.8431243,12.8779763],[74.843209,12.8779808],[74.8432717,12.8779889]]},"properties":{"layer":"walls","kind":"wall","height_m":1.3,"thickness_m":0.23,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#d9cdb0","cap":"#a5472f"},"seen":"yes","sources":["sv-b","sv-c","sv-d","sv-e","sv-f"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438171,12.8780079],[74.843854,12.8780097]]},"properties":{"layer":"walls","kind":"wall","height_m":2,"thickness_m":0.23,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#c9c3b4"},"seen":"yes","sources":["sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438973,12.8780097],[74.843936,12.8780133],[74.8439793,12.8780178]]},"properties":{"layer":"walls","kind":"wall","height_m":1.9,"thickness_m":0.23,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#c9c3b4"},"seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.84376,12.8780151],[74.8438171,12.8780079]]},"properties":{"layer":"walls","kind":"wall","height_m":1.9,"thickness_m":0.23,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#c9c3b4"},"seen":"yes","sources":["sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429796,12.8779464],[74.8428257,12.8779392],[74.8428294,12.8778361],[74.8429842,12.8778434],[74.8429796,12.8779464]]]},"properties":{"layer":"buildings","code_id":"jailbungalow","name":"Tiled bungalow behind a garden wall","kind":"building","storeys":1,"ground_floor_height_m":2.4,"floor_height_m":3,"height_m":6.3,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Eaves 2.2 m, ridge 6.3 m.","draw":{"style":"verandah","roof":"tile","wall":"#d8cdb0","trim":"#8a5a3c","roofc":"#ffe9d2","bay":3.4,"old":0.5},"seen":"yes","sources":["sv-a","sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8434311,12.8779952],[74.8433675,12.8779925],[74.8433601,12.8779374],[74.8434283,12.8779401],[74.8434311,12.8779952]]]},"properties":{"layer":"buildings","code_id":"jailcornerhouse","name":"Low tiled house at the side road","kind":"building","storeys":1,"ground_floor_height_m":2,"floor_height_m":3,"height_m":3.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Eaves only 1.7 m above the road. Its height is that of the eaves as measured and a ridge by eye. Doors and windows are not drawn yet.","draw":{"style":"blank","roof":"tile","wall":"#ece7dc","trim":"#7d6a4a","roofc":"#ffe9d2","old":0.8,"faces":["blank","blank","blank","blank"]},"seen":"yes","sources":["sv-f","sv-g","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8435158,12.8780016],[74.843432,12.8779979],[74.8434357,12.8779347],[74.8435195,12.8779383],[74.8435158,12.8780016]]]},"properties":{"layer":"buildings","code_id":"jailshops","name":"Two-storey shop building","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.5,"height_m":5.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Names and trades of shops are not recorded.","draw":{"style":"ribbon","roof":"flat","wall":"#d6cfc4","trim":"#8f3a30","bay":4.6,"shops":[{"open":true,"board":"#d08a2c"},{"open":true,"board":"#e6e2dc"}],"old":0.3},"seen":"yes","sources":["sv-g","sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8435721,12.878007],[74.8435361,12.8780061],[74.843538,12.8779618],[74.8435739,12.8779627],[74.8435721,12.878007]]]},"properties":{"layer":"buildings","code_id":"jailstall","name":"Food stall under a sheet roof","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3.5,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","note":"The back was not seen; its depth is estimated. Its western end was sighted from two positions.","draw":{"style":"blank","roof":"flat","wall":"#5d8f82","trim":"#7a3a30","shops":[{"open":true,"board":"#b7372c","awning":"#c9a98a"}],"old":0.6},"seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.843678,12.878007],[74.8436181,12.8780043],[74.8436218,12.8779256],[74.8436817,12.8779283],[74.843678,12.878007]]]},"properties":{"layer":"buildings","code_id":"jailhouselow","name":"One-storey part of a house","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated.","draw":{"style":"highwindow","roof":"flat","wall":"#d9a574","trim":"#e6dccb","bay":2.8,"old":0.3},"seen":"yes","sources":["sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8437259,12.8780088],[74.8436789,12.878007],[74.8436826,12.8779283],[74.8437296,12.8779302],[74.8437259,12.8780088]]]},"properties":{"layer":"buildings","code_id":"jailhousegable","name":"Two-storey part of a house, gable to the road","kind":"building","storeys":2,"ground_floor_height_m":2.7,"floor_height_m":2,"height_m":5.7,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Ridge 5.7 m; the gable faces the road, which the general builder does not draw yet.","draw":{"style":"punched","roof":"gable","wall":"#ded3bd","trim":"#a5523c","roofc":"#d8d2c6","bay":2.5,"old":0.2},"seen":"yes","sources":["sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8439167,12.8779175],[74.8437978,12.8779274],[74.8437904,12.8778199],[74.8439093,12.8778099],[74.8439167,12.8779175]]]},"properties":{"layer":"buildings","code_id":"jailthreestorey","name":"Three-storey house, set back","kind":"building","storeys":3,"ground_floor_height_m":3.7,"floor_height_m":3.4,"height_m":10.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Terraces that stand forward to about 7 m from the road are not drawn yet.","draw":{"style":"balcony","roof":"overhang","wall":"#d9d0ba","trim":"#a89c86","bay":4.2,"old":0.35},"seen":"yes","sources":["sv-k","sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8440383,12.8779663],[74.8439498,12.8779609],[74.8439554,12.8778624],[74.8440438,12.8778678],[74.8440383,12.8779663]]]},"properties":{"layer":"buildings","code_id":"jailsheetroof","name":"Two-storey house with a sheet roof over its terrace","kind":"building","storeys":2,"ground_floor_height_m":3.1,"floor_height_m":3,"height_m":6.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","note":"The back was not seen; its depth is estimated. Walls 6.5 m, the sheet roof 8 to 9.5 m.","draw":{"style":"balcony","roof":"sheet","wall":"#e2dccd","trim":"#9c4638","roofc":"#a7988a","bay":3.4,"old":0.4},"seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.844136,12.8778443],[74.8440622,12.8778425],[74.8440641,12.8777629],[74.8441378,12.8777647],[74.844136,12.8778443]]]},"properties":{"layer":"buildings","code_id":"jailbackhouse","name":"Two-storey house far back from the road","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.2,"height_m":7,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","note":"Half hidden by trees; its eastern corner was sighted from two positions at a flat angle.","draw":{"style":"balcony","roof":"tile","wall":"#d8cba9","trim":"#8f6a4a","bay":3.4,"old":0.4},"seen":"yes","sources":["sv-n","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8442465,12.8779708],[74.8441636,12.8779482],[74.8441876,12.8778624],[74.8442705,12.877885],[74.8442465,12.8779708]]]},"properties":{"layer":"buildings","code_id":"jailwhitehouse","name":"White two-storey house with a sheet roof","kind":"building","storeys":2,"ground_floor_height_m":3.1,"floor_height_m":3,"height_m":6.3,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","note":"Place and turn by eye: two sightings did not agree well.","draw":{"style":"punched","roof":"sheet","wall":"#e9e7e0","trim":"#8f4a3a","roofc":"#a7988a","bay":3.6,"old":0.2},"seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436762,12.8783379],[74.8438291,12.878346],[74.8438245,12.8784364],[74.8436716,12.8784283],[74.8436762,12.8783379]]]},"properties":{"layer":"buildings","code_id":"jailinstitute","name":"Two-storey building of the institute","kind":"building","storeys":2,"ground_floor_height_m":4,"floor_height_m":3.8,"height_m":8,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","note":"Seen in part between the trees; the back was not seen; its depth is estimated.","draw":{"style":"arch","roof":"tile","wall":"#a8623c","trim":"#d8a54a","bay":2,"old":0.3},"seen":"yes","sources":["sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8441323,12.8782456],[74.8442226,12.8782601],[74.8442087,12.8783424],[74.8441184,12.8783279],[74.8441323,12.8782456]]]},"properties":{"layer":"buildings","code_id":"jailredhouse","name":"Red two-storey building with arched windows","kind":"building","storeys":2,"ground_floor_height_m":4,"floor_height_m":3.6,"height_m":7.7,"basis_front":"estimated","basis_depth":"estimated","basis_height":"measured","note":"Its south-eastern corner was sighted from two positions; the rest is hidden behind a rusty sheet screen and trees.","draw":{"style":"arch","roof":"flat","wall":"#8f4436","trim":"#e2cf9a","bay":2.4,"old":0.4},"seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436577,12.8781679]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.9,"basis_position":"measured","note":"Probably a rain tree: fine leaves, a very wide crown.","seen":"yes","sources":["sv-i","sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843713,12.8781643]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.8,"basis_position":"measured","note":"Probably a rain tree: fine leaves, a very wide crown. Its trunk leans far over the road.","seen":"yes","sources":["sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8442327,12.8782303]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.6,"basis_position":"measured","note":"Probably a rain tree: fine leaves, a very wide crown.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429289,12.8781598]},"properties":{"layer":"trees","kind":"fine","height_m":16,"drawn_size":1.5,"basis_position":"measured","basis_height":"estimated","note":"Tall and light, perhaps a eucalyptus.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843537,12.8781598]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"basis_position":"estimated","note":"Large leaves; the species was not settled.","seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435757,12.8781616]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435988,12.8781652]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8437969,12.8781742]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8438476,12.8781797]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8439535,12.8781833]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.844041,12.8781887]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8440733,12.8781887]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-m","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8441102,12.8781977]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.844147,12.8782068]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"basis_position":"estimated","note":"A narrow, dark, hanging tree, probably a mast tree; height and width by eye.","seen":"yes","sources":["sv-o","sv-p"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428755,12.8781607]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"basis_position":"estimated","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428663,12.8781471]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.1,"basis_position":"estimated","note":"Coconut.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430376,12.8778859]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"measured","note":"Coconut.","seen":"yes","sources":["sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430478,12.8778813]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"measured","note":"Coconut.","seen":"yes","sources":["sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435527,12.8779302]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"estimated","note":"Coconut.","seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843585,12.8779256]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"estimated","note":"Coconut.","seen":"yes","sources":["sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8439784,12.8779989]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"measured","note":"Coconut, its trunk covered by a creeper.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8440503,12.8779862]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"basis_position":"measured","note":"Coconut.","seen":"yes","sources":["sv-n","sv-o"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430966,12.8779265]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"basis_position":"estimated","note":"One of the trees and tall shrubs of an overgrown garden.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431519,12.8779166]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"basis_position":"estimated","note":"One of the trees and tall shrubs of an overgrown garden.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432072,12.8779428]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"basis_position":"estimated","note":"One of the trees and tall shrubs of an overgrown garden.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432459,12.8779356]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"basis_position":"estimated","note":"One of the trees and tall shrubs of an overgrown garden.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84294,12.8777991]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"basis_position":"estimated","seen":"yes","sources":["sv-a","sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427981,12.877903]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"basis_position":"estimated","note":"A mango or like it.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8441009,12.8780169]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.65,"basis_position":"estimated","note":"Low, spreading over the footpath.","seen":"yes","sources":["sv-n","sv-o"]}}
+  ]
+}

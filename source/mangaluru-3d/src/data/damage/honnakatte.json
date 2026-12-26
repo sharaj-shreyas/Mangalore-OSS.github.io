@@ -1,0 +1,112 @@
+[
+  {
+    "id": "honnakatte-1",
+    "kind": "no-footpath",
+    "what": "West side, 0 to 53 m north of the junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8053172,
+    "lat": 12.9679906,
+    "to": [
+      74.8051498,
+      12.9684407
+    ],
+    "length_m": 53,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2nqji3V9ZqZfoOtx7eR7rA&heading=346&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakatte-2",
+    "kind": "no-footpath",
+    "what": "West side, 53 to 106 m north of the junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8051498,
+    "lat": 12.9684407,
+    "to": [
+      74.804992,
+      12.9688991
+    ],
+    "length_m": 53,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lvUwWD6PbFHBud6556D5fw&heading=343&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakatte-3",
+    "kind": "no-footpath",
+    "what": "West side, 106 to 158 m north of the junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.804992,
+    "lat": 12.9688991,
+    "to": [
+      74.8048666,
+      12.9693592
+    ],
+    "length_m": 52,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ErJuTCTOhT-kU-6ZhTurwA&heading=345&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakatte-4",
+    "kind": "no-footpath",
+    "what": "East side north of the lane: only a strip of grass and earth before the wall",
+    "lon": 74.8051297,
+    "lat": 12.9691641,
+    "to": [
+      74.8050698,
+      12.9694078
+    ],
+    "length_m": 28,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ogX2zjHHVkOefdzh4cWLmw&heading=76&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakatte-5",
+    "kind": "open-drain",
+    "what": "West side: overgrown ditch right beside the road from the oil shop to the next gate",
+    "lon": 74.8049977,
+    "lat": 12.9688101,
+    "to": [
+      74.8049544,
+      12.9689304
+    ],
+    "length_m": 13.8,
+    "width_m": 1.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ErJuTCTOhT-kU-6ZhTurwA&heading=256&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "honnakatte-6",
+    "kind": "open-drain",
+    "what": "East side at the lane: ditch between the pole and the parked motorcycles, nothing before it",
+    "lon": 74.8052058,
+    "lat": 12.9691093,
+    "to": [
+      74.8052469,
+      12.9691333
+    ],
+    "length_m": 5,
+    "width_m": 1.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-25",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hm9XVfG47yXhUvJ4KyiEMA&heading=100&pitch=-25&fov=90",
+    "basis_position": "estimated"
+  }
+]

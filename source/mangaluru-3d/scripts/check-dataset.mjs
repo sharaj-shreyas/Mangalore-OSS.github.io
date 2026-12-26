@@ -15,7 +15,7 @@ export const today = () => { const d = new Date(); return [d.getFullYear(), d.ge
 export const ORIGIN = { lat: 12.87586, lon: 74.8450592, mPerLon: 108530, mPerLat: 110620 };
 export const toLL = ([e, n]) => [+(ORIGIN.lon + e / ORIGIN.mPerLon).toFixed(7), +(ORIGIN.lat + n / ORIGIN.mPerLat).toFixed(7)];
 export const toEN = ([lon, lat]) => [(lon - ORIGIN.lon) * ORIGIN.mPerLon, (lat - ORIGIN.lat) * ORIGIN.mPerLat];
-const BOX = [74.78, 12.8, 74.93, 12.96]; // Mangaluru, with room to grow: west, south, east, north
+const BOX = [74.78, 12.8, 74.93, 13.04]; // Mangaluru, with room to grow: west, south, east, north
 export const points = (g) => (g.type === 'Point' ? [g.coordinates] : g.type === 'Polygon' ? g.coordinates[0].slice(0, -1) : g.coordinates);
 export const middle = (g) => { const P = points(g); return [0, 1].map((i) => P.reduce((s, v) => s + v[i], 0) / P.length); };
 export const lineLength = (P) => { let l = 0; for (let i = 1; i < P.length; i++) l += Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); return l; };

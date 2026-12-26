@@ -42,7 +42,7 @@ export const LAYERS = [
 /** What one looks at, one thing at a time. says(count, D): the one line above the map; [layer, words] is written in the colour of that layer and switches it on and off. */
 const num = (n, one, more = one + 's') => `${n.toLocaleString('en')} ${n === 1 ? one : more}`;
 export const VIEWS = [
-  { id: 'contributions', name: 'Contributions', icon: 'heatcity', layers: ['built'], says: (c, D) => [['built', `${D.share_percent}% of Mangaluru\u2019s streets`], ' stand in 3D so far. Yours could be next.'] },
+  { id: 'contributions', name: 'Contributions', icon: 'heatcity', layers: ['built'], says: (c, D) => [['built', `${D.in_3d_percent}% of Mangaluru\u2019s streets`], ' stand in 3D so far. Yours could be next.'] },
   { id: 'damage', name: 'Potholes', icon: 'hole', layers: ['reported', 'holes'], says: (c) => [['reported', `${num(c.reported, 'spot')} reported by people`], ' in 2025 and ', ['holes', `${num(c.holes, 'more', 'more')}`], ' seen in street pictures.'] },
   { id: 'walking', name: 'On foot', icon: 'walk', layers: ['zebra', 'feet', 'walks'], says: (c) => [['zebra', c.zebra ? num(c.zebra, 'zebra crossing') : 'No zebra crossing marked yet'], ', ', ['feet', num(c.feet, 'broken footpath')], ' and ', ['walks', num(c.walks, 'measured width', 'measured widths')], ' so far.'] },
   { id: 'water', name: 'Water', icon: 'drain', layers: ['drains', 'openDrains'], says: (c) => [['drains', num(c.drains, 'drain or lid', 'drains and lids')], ' and ', ['openDrains', num(c.openDrains, 'open drain')], ' recorded so far. Many more are still to be written down.'] },

@@ -129,7 +129,7 @@
                 "type": "number",
                 "description": "Latitude in degrees, WGS84. About 12.9.",
                 "minimum": 12.8,
-                "maximum": 12.96
+                "maximum": 13.04
               },
               "heading_deg": {
                 "type": "number",

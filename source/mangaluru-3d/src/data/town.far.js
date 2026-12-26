@@ -9,7 +9,7 @@ import { BUILDINGS, PLACES } from '../places/index.js';
 import { around, roads, road } from '../route/roads.js';
 import { covered } from '../route/ground.js';
 import { terrainHeight as withHumps, without } from '../terrain.js';
-import { HOUSES as SOUTH } from '../places/hampan.far.js';
+import { HOUSES as SOUTH, OWN } from '../places/hampan.far.js';
 import { ROWS, DOMES } from '../places/hampan.belt.js';
 
 /** The area asked for: [e from, e to, n from, n to]. Up to where one can see from its edge (REACH) the town is only filled in. */
@@ -60,7 +60,7 @@ export class Taken {
 const pairs = (p, x = 0, y = 0) => { const o = []; for (let i = 0; i < p.length; i += 2) o.push([p[i] + x, p[i + 1] + y]); return o; };
 /** Everything that stands or lies there already: all that a place draws, the streets, the rough town (also outlines that were taken out of it for good), the houses round Hampankatta. */
 export function* taken() {
-  const T = new Taken(); yield null; for (const b of BUILDINGS) T.fill(b.p, HOUSE); yield null; for (const b of [...AROUND.buildings, ...TOWN.buildings]) T.fill(pairs(b.p, ...SHIFT), HOUSE); for (const [, , ...p] of SOUTH) T.fill(pairs(p), HOUSE); yield null;
+  const T = new Taken(); yield null; for (const b of BUILDINGS) T.fill(b.p, HOUSE); yield null; for (const b of [...AROUND.buildings, ...TOWN.buildings]) T.fill(pairs(b.p, ...SHIFT), HOUSE); for (const [, , ...p] of SOUTH) T.fill(pairs(p), HOUSE); for (const [p] of OWN) T.fill(pairs(p), HOUSE); yield null;
   for (const [a, b, c, d] of [HILL]) T.fill([[a, c], [b, c], [b, d], [a, d]], KEEP); for (const o of TOWN.open) T.fill(pairs(o.p, ...SHIFT), KEEP);
   for (const R of roads) { const P = [], w = Math.max(R.left, R.right); for (let s = 0; s < R.length; s += 4) P.push(R.at(s, 0).slice(0, 2)); P.push(R.at(R.length, 0).slice(0, 2)); T.line(P, w + 3, ROAD); T.line(P, w + 13, VERGE); yield null; }
   for (const [i, r] of STREETS.entries()) { T.line(r.p, r.half + 1, STREET); if (i % 80 === 0) yield null; }

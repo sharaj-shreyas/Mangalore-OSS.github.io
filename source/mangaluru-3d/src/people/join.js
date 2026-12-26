@@ -168,7 +168,7 @@ export function* joinSteps(scene, { height, fleet, night = 0.5, detail = 'balanc
     /** 0 nobody .. 1 as many as this device should draw. */
     setAmount(k) { amount = clamp(k); crowd.setAmount(amount * share); show(); },
     /** The street was changed or changed back: feet find the new ground, and bend(e, n) moves people off the new lanes, see crowd.js. */
-    street(bend) { foot.forget(); crowd.street(bend); },
+    street(bend, shut = null) { foot.forget(); crowd.street(bend, shut); },
     /** Bodies within r metres of a place: for whoever drives. */
     bodies: (e, n, m = 3) => (on && amount ? crowd.people.filter((x) => x.out && Math.hypot(x.e - e, x.n - n) < m) : []),
     get on() { return on; }, get amount() { return amount; }, crowd, lines, spots, crossings: over, look: G.look, stats: Object.assign(crowd.stats, { build: { walls: Math.round(t1 - t0), lines: Math.round(t2 - t1), bodies: Math.round(performance.now() - t2) }, walkers: walks.reduce((s, w) => s + w.count, 0), standing: spots.length }),

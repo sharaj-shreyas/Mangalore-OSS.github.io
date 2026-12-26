@@ -49,7 +49,7 @@
       "lat": {
         "type": "number",
         "minimum": 12.8,
-        "maximum": 12.96
+        "maximum": 13.04
       },
       "to": {
         "type": "array",

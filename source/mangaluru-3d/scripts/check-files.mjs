@@ -12,7 +12,7 @@ const form = (f, S, v) => { const L = against(S, v); for (const [at, t] of L.sli
 
 const only = process.argv[2] && resolve(process.argv[2]), want = (f) => !only || f === only || f.startsWith(only + sep);
 const { toMetres } = await import('../src/geo.js'), { fromMap } = await import('../src/places/frommap.js'), { PLACES } = await import('../src/places/index.js');
-const CITY = { lon: [74.78, 74.93], lat: [12.8, 12.96] }, area = (P) => P.reduce((s, a, i) => { const b = P[(i + 1) % P.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0) / 2, deep = (c) => (typeof c[0] === 'number' ? [c] : c.flatMap(deep));
+const CITY = { lon: [74.78, 74.93], lat: [12.8, 13.04] }, area = (P) => P.reduce((s, a, i) => { const b = P[(i + 1) % P.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0) / 2, deep = (c) => (typeof c[0] === 'number' ? [c] : c.flatMap(deep));
 
 // ---- places
 const PLACE = schema('place.schema.json'), folders = [...readdirSync(join(HOME, 'src/places')).map((d) => join(HOME, 'src/places', d)).filter((d) => statSync(d).isDirectory() && existsSync(join(d, 'place.json'))), join(HOME, 'templates/place')], seen = { place: 0, game: 0 };

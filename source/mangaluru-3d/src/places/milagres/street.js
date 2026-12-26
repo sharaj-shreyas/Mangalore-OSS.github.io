@@ -27,8 +27,8 @@ const queue = [[-83, -729.6, 'eauto'], [-83.4, -734, 'eauto'], [-82.7, -738.4, '
 const standing = [...west, ...queue, ['suv', -83.3, -782.4, 352], ['hatch', -80.7, -804.6, 352, { color: '#4a5a5c' }], ['hatch', -79.9, -812.6, 352, { color: '#b9bcbd' }], ['hatch', -76.4, -758.6, 100, { color: '#27384e' }], ['scooter', -77.8, -765.4, 80], ['ace', -75.2, -785.6, 352], ['auto', -78.1, -855.2, 200], ['auto', -78.4, -869.6, 170], ['mpv', -98.4, -733.2, 246], ['hatch', -103, -735.4, 246, { color: '#a5262b' }]];
 // the gates are all drawn in build.js
 const gates = [];
-/** Mother Theresa Road is the next piece: only its near half, as bare ground before the mouth, so that the street does not end in the air. Not recorded. */
-const areas = [{ p: [[-108, -884.4], [-90, -882], [-82, -880], [-78.6, -876.6], [-71.6, -876.6], [-69, -883], [-58, -887], [-58, -894], [-108, -894]], surface: 'concrete' }];
+/** The mouth on Mother Theresa Road, whose own record stands in src/places/theresa: concrete between the kerbs of the two corners. */
+const areas = [{ p: [[-84.2, -879.6], [-80.8, -876.6], [-71.6, -876.6], [-69, -880.4], [-69, -882], [-86, -882]], surface: 'concrete' }];
 // Which shape a tree takes, by its number in place.json. A shape says nothing about the species: what is known of that stands in the note of each tree.
 const BIG = { r: 0.27, fork: 3.3, leaf: 'broad', size: 1.05, density: 4.6, twigs: 8, tone: 0.72, bark: '#8a7965', crown: [[0.2, 6.5, 0.3, 2.9, 2], [1.4, 5.5, -2.6, 3, 1.9], [2.6, 5.7, 0.2, 2.6, 1.9], [-1.7, 5.6, -1.5, 2.3, 1.6], [0.2, 5.9, 1, 1.9, 1.5], [0.4, 5, -4, 2, 1.4]] }; // dense and dark, hangs low to the south (p13, p14, p15)
 const ROUND = { r: 0.09, fork: 2, leaf: 'broad', size: 0.6, density: 19, twigs: 7, tone: 1.8, bark: '#8a7965', crown: [[0, 5.2, 0, 1.8, 1.9], [0.7, 3.9, -0.5, 1.5, 1.5], [-0.7, 3.8, 0.5, 1.5, 1.5]] }; // small light green ball on a thin trunk (p13 to p16)

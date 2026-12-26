@@ -2,7 +2,7 @@ layer,field,type,unit,required,allowed_values,meaning
 *,id,text,,yes,,Name of this thing for good. Never changed and never given to another thing.
 *,code_id,text,,no,,The id the app code uses for the same thing; only roads, buildings, floors, rooms and ways have one.
 *,name,text,,no,,Name on the sign or a plain description. No names of private persons.
-*,area,text,,yes,junction|bunts|krrwest|court|bishop|ksr|pvs|ornate|aloysius|lobo|jyoti|mgroad|courts|hampan|clocktower|statebank|balmatta|balmattacross|milagres|bejaikapikad|kapikadroad|elsewhere,Part of the route: hampan = Hampankatta junction; clocktower = clock tower and the road to Hampankatta; statebank = State Bank with bus stand and market streets (lanes of the market being built); balmatta = Balmatta Road to Collector's Gate Circle (being built); balmattacross = Balmatta Cross Road south-west of Jyoti Circle; milagres = Milagres Cross Road; bejaikapikad and kapikadroad = Bejai-Kapikad road north of the Bejai junction; junction = foot of Court Road; bunts = Bunts Hostel circle; krrwest = KRR Road by the hotel; court = Court Road over the hill; bishop = Bishop's House and KS Rao Road north; ksr = KS Rao Road and City Centre; lobo = Lobo Prabhu Court on Light House Hill Road; jyoti = Jyoti Circle with Light House Hill Road and Balmatta Road on both sides of it; mgroad = MG Road from PVS Circle to Lalbagh; courts = grounds of the District and Sessions Court on Court Road; elsewhere = in the city, but not on a street that is built yet.
+*,area,text,,yes,junction|bunts|krrwest|court|bishop|ksr|pvs|ornate|aloysius|lobo|jyoti|mgroad|courts|hampan|clocktower|statebank|balmatta|balmattacross|milagres|bejaikapikad|kapikadroad|lalbaghbejai|bejaikavoor|bejaijunction|theresa|jailroad|honnakatte|elsewhere,Part of the route: hampan = Hampankatta junction; clocktower = clock tower and the road to Hampankatta; statebank = State Bank with bus stand and market streets (lanes of the market being built); balmatta = Balmatta Road to Collector's Gate Circle (being built); balmattacross = Balmatta Cross Road south-west of Jyoti Circle; milagres = Milagres Cross Road; bejaikapikad and kapikadroad = Bejai-Kapikad road north of the Bejai junction; lalbaghbejai = Bejai Kavoor Road from the end of the main road at Lalbagh 150 m north; bejaikavoor = Bejai Kavoor Road from there 122 m north; bejaijunction = Bejai Kavoor Road from there 122 m north to the Bejai junction; theresa = Mother Theresa Road from the college gate to Milagres Cross Road; jailroad = Jail Road in Kodialbail from the prison wall to the bend (being built); junction = foot of Court Road; bunts = Bunts Hostel circle; krrwest = KRR Road by the hotel; court = Court Road over the hill; bishop = Bishop's House and KS Rao Road north; ksr = KS Rao Road and City Centre; lobo = Lobo Prabhu Court on Light House Hill Road; jyoti = Jyoti Circle with Light House Hill Road and Balmatta Road on both sides of it; mgroad = MG Road from PVS Circle to Lalbagh; courts = grounds of the District and Sessions Court on Court Road; honnakatte = NH 66 in Surathkal north of Honnakatte junction; elsewhere = in the city, but not on a street that is built yet.
 *,kind,text,,yes,,What sort of thing it is inside this layer; the values are listed for each layer below.
 *,status,text,,yes,present|removed|proposed,present = it stands there. removed = it is gone or was never there; the line stays so that the id is not used again. proposed = only for files in proposals/.
 *,seen,text,,yes,yes|no|unknown,Has the thing itself been seen in a picture? no = it was filled in and may not exist. unknown = the code does not say.
@@ -226,7 +226,7 @@ corrections,field,text,,yes,,"Field to change; or position, geometry, status, ne
 corrections,was,text,,no,,The value that is in the file now.
 corrections,should_be,text,,no,,The right value. For a new thing: field=value; field=value.
 corrections,lon,number,degrees,no,74.78 to 74.93,"Longitude, for a new or moved thing."
-corrections,lat,number,degrees,no,12.8 to 12.96,"Latitude, for a new or moved thing."
+corrections,lat,number,degrees,no,12.8 to 13.04,"Latitude, for a new or moved thing."
 corrections,source_url,text,,no,,Link to a picture or page that shows it.
 corrections,by,text,,yes,,Who says so. A nickname is enough.
 corrections,state,text,,yes,open|applied|declined,"open = waiting; applied = in the layers; declined = not taken, with the reason in note."
@@ -238,7 +238,7 @@ traffic-counts,place,text,,yes,,"Where the counter stood, in words."
 traffic-counts,road,text,,yes,,Name as in the layer roads.
 traffic-counts,direction,text,,yes,,"Towards which place the vehicles went, or both."
 traffic-counts,lon,number,degrees,yes,74.78 to 74.93,Longitude of the counter.
-traffic-counts,lat,number,degrees,yes,12.8 to 12.96,Latitude of the counter.
+traffic-counts,lat,number,degrees,yes,12.8 to 13.04,Latitude of the counter.
 traffic-counts,motorcycles,integer,,no,0 to 100000,Number of motorcycles that passed. Empty = not counted; 0 = none passed.
 traffic-counts,autorickshaws,integer,,no,0 to 100000,Number of autorickshaws that passed. Empty = not counted; 0 = none passed.
 traffic-counts,cars,integer,,no,0 to 100000,Number of cars that passed. Empty = not counted; 0 = none passed.

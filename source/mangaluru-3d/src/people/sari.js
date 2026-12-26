@@ -45,10 +45,24 @@ export function blouse(b, rec, { S, W, outline, near, far, G, skin }) {
 
 const read = {}, shapeAt = (way, k) => (read[way + k] ||= (() => { const b = atob(DRAPES[way][k]), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return new Int16Array(a.buffer); })());
 /** The settled cloth for this build and size, three numbers a point, on the resting skeleton. */
-export function settled(way, build, s) { const x = clamp((build - BUILDS[0]) / (BUILDS[1] - BUILDS[0]) , 0, 1) + clamp((build - BUILDS[1]) / (BUILDS[2] - BUILDS[1]), 0, 1), k = Math.min(BUILDS.length - 2, Math.floor(x)), f = x - k, A = shapeAt(way, k), B = shapeAt(way, k + 1), P = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) P[i] = (A[i] * (1 - f) + B[i] * f) * 1e-4 * s; return P; }
+export function settled(way, build, s, seated = false) { const x = clamp((build - BUILDS[0]) / (BUILDS[1] - BUILDS[0]) , 0, 1) + clamp((build - BUILDS[1]) / (BUILDS[2] - BUILDS[1]), 0, 1), k = Math.min(BUILDS.length - 2, Math.floor(x)), f = x - k, A = shapeAt(way, k), B = shapeAt(way, k + 1), P = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) P[i] = (A[i] * (1 - f) + B[i] * f) * 1e-4 * s;
+  // Gather the two loose ends over the front of the kurta. The baked
+  // rest shape has them spread across the arm swing on both sides.
+  if (!seated && way === 'vee') for (let j = 0; j <= NV; j++) {
+    const row = Math.min(j, NV - j);
+    if (row >= 14) continue;
+    const k = ss(14, 9, row), g = j < 14 ? -1 : 1;
+    for (let i = 0; i <= NU; i++) {
+      const a = 3 * AT(i, j), u = i / NU;
+      P[a] = lerp(P[a], g * (.064 + .093 * u) * s, k);
+      P[a + 2] = lerp(P[a + 2], -(.148 + .05 * Math.max(0, build) + .008 * Math.cos(u * 15)) * s, k);
+    }
+  }
+  return P;
+}
 /** The free end: out of the wrap at the right hip, across the front, over the left shoulder and arm, down the back. Shapes come from the cloth in cloth.js. */
 export function pallu(b, rec, { J, W, near, far, seated, held }) {
-  const d = rec.drape, k = rec.bottom, s = J.s, P = settled(d.way, rec.build, s), du = near ? 1 : far ? NU / 6 : 2, dv = near ? 1 : far ? 4.4 : 2, out = near ? 0 : (far ? 0.016 : 0.006) * s, nu = Math.round(NU / du), nv = Math.round(NV / dv), from = b.n, sc = WAYS[d.way].scarf, by = sc ? carryScarf : carry; b.on(CELL['pallu' + (d.pat === 'plain' || !d.pat ? '' : d.pat)]);
+  const d = rec.drape, k = rec.bottom, s = J.s, P = settled(d.way, rec.build, s, seated), du = near ? 1 : far ? NU / 6 : 2, dv = near ? 1 : far ? 4.4 : 2, out = near ? 0 : (far ? 0.016 : 0.006) * s, nu = Math.round(NU / du), nv = Math.round(NV / dv), from = b.n, sc = WAYS[d.way].scarf, by = sc ? carryScarf : carry; b.on(CELL['pallu' + (d.pat === 'plain' || !d.pat ? '' : d.pat)]);
   b.grid(nu, nv, (i, j) => { const q = AT(Math.round(i * du), Math.round(j * dv)) * 3, l = Math.hypot(P[q], P[q + 2]) || 1, f = 1 + out / l, p = [P[q] * f, P[q + 1], P[q + 2] * f], t = j / nv; b.ink(k.ombre && t > 0.5 ? mixc(d.color, k.ombre, ss(0.5, 1, t)) : d.color, d.color2, 'cloth'); return [p, 0.012 + 0.976 * (i / nu), sc ? 1 - Math.abs(2 * t - 1) : 1 - t, by(p, s, W, J)]; }, { flip: false });
   if (near) return [from, b.n]; if (!held && (!seated || sc)) return null; const map = []; for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) map.push(AT(Math.round(i * du), Math.round(j * dv))); return b.n - from === map.length ? [from, b.n, map] : null; // a sari over a lap is worked out as cloth on the coarser figures too
 }
@@ -62,7 +76,7 @@ export function lay(q, rec, outline, W, o) {
 export const across = (o, s) => (o.hands || []).some((h) => h && Math.abs(h[0] - o.hip[0]) < 0.17 * s && Math.abs(h[2]) > 0.15 * s && h[1] < 1.25 * s);
 /** The same cloth, running. It starts from the settled shape moved along with the bones, so nothing jumps when it takes over. */
 export class Drape {
-  constructor(rec, J, outline, W, seated) { const g = Math.max(0, rec.build), s = J.s, way = rec.drape.way, sc = WAYS[way].scarf, F = sc ? kurtaForm(outline, rec).form : form(g), P = settled(way, rec.build, s), sh = shapeOf(outline, F, J, rec.build, sc ? 0 : undefined, seated), by = sc ? carryScarf : carry; this.w = []; for (let i = 0; i < N; i++) { const p = [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]]; let l = by(p, s, W, J).sort((a, b) => b[1] - a[1]).slice(0, 4), t = l.reduce((a, e) => a + e[1], 0); this.w.push(l.map(([b, k]) => [b * 12, k / t])); } this.rest = P; this.c = new Cloth(sh, pins(way, sh, F, W, s), s, P, way, rec.bottom.sheer || sc ? 0.6 : 1); this.pos = new Float32Array(N * 3); this.nor = new Float32Array(N * 3); }
+  constructor(rec, J, outline, W, seated) { const g = Math.max(0, rec.build), s = J.s, way = rec.drape.way, sc = WAYS[way].scarf, F = sc ? kurtaForm(outline, rec).form : form(g), P = settled(way, rec.build, s, seated), sh = shapeOf(outline, F, J, rec.build, sc ? 0 : undefined, seated), by = sc ? carryScarf : carry; this.w = []; for (let i = 0; i < N; i++) { const p = [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]]; let l = by(p, s, W, J).sort((a, b) => b[1] - a[1]).slice(0, 4), t = l.reduce((a, e) => a + e[1], 0); this.w.push(l.map(([b, k]) => [b * 12, k / t])); } this.rest = P; this.c = new Cloth(sh, pins(way, sh, F, W, s), s, P, way, rec.bottom.sheer || sc ? 0.6 : 1); this.pos = new Float32Array(N * 3); this.nor = new Float32Array(N * 3); }
   /** Put the cloth where the bones carry it. */
   place(M) { const { c, w, rest } = this, p = c.p; for (let i = 0; i < N; i++) { const x = rest[i * 3], y = rest[i * 3 + 1], z = rest[i * 3 + 2]; let a = 0, b = 0, d = 0; for (const [k, v] of w[i]) { a += v * (M[k] * x + M[k + 1] * y + M[k + 2] * z + M[k + 3]); b += v * (M[k + 4] * x + M[k + 5] * y + M[k + 6] * z + M[k + 7]); d += v * (M[k + 8] * x + M[k + 9] * y + M[k + 10] * z + M[k + 11]); } p[i * 3] = a; p[i * 3 + 1] = b; p[i * 3 + 2] = d; } c.q.set(p); c.body(M, 1 / 60, true); return this; }
   /** Hold still and let it fall into place: for people who sit, stand or ride without moving. */

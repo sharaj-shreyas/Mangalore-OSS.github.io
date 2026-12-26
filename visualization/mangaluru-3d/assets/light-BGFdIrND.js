@@ -1,1 +1,0 @@
-export{t as SHADE,n as SIZE,r as VERSION,i as build,o as read,a as t}from"./light-DoZlWzpO.js";

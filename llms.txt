@@ -14,6 +14,7 @@ If you were asked to help build or add something, read AGENTS.md first and to th
 ## Mangaluru in 3D
 
 - [The 3D city](https://mangalore-oss.github.io/visualization/mangaluru-3d/): walk, drive or race in it
+- [Can you make it to State Bank?](https://mangalore-oss.github.io/visualization/state-bank/): a running game on the streets from Lalbagh to State Bank; its tram line is imagined
 - [Map of what is built](https://mangalore-oss.github.io/visualization/mangaluru-3d/contributions/): which streets are finished, and who built them
 - [The dataset](https://mangalore-oss.github.io/data/mangaluru-3d/README.md): roads, buildings, street lights, trees, crossings, potholes and more, with sources and dates
 - [File guide](https://mangalore-oss.github.io/source/mangaluru-3d/docs/FILE-GUIDE.md): every kind of file, with an example

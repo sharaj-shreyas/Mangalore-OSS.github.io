@@ -32,7 +32,7 @@ Trip times come from simple trains in this model, without signals, crowds or fau
 - At least 5.5 m stay free over the road.
 - The line bends more tightly (about 41 m) than an ordinary metro may. Opened to 60 m it would touch four houses. An ordinary metro asks for 120 m or more, and then the line would not fit over this road at all. That is why it is a light one.
 - Close to junctions the island of a pillar narrows the lane beside it below 2.95 m, on 17 m in all. A real plan would have to solve these places one by one.
-- Platforms: one at each side, 36 m long and about 3.6 m wide, under one roof. Yellow strips that can be felt, marks where the doors stop, seats, fans, glass against the rain from the side, boards with the next trains, a lift and stairs on both sides of the road. There is no ticket hall: tickets are for the phone or the post on the platform.
+- Platforms: one at each side, 36 m long and about 3.6 m wide, under one closed, smooth roof without fans or openings. The sides and ends stay open to the air; the edges of the roof reach out 1 m so that monsoon rain from the side stays off. No doors along the edge: a white line, a strip with studs that can be felt, and marks where the doors stop. Pale stone floor, long teak seats, glass to above the head at the back, one line of light along the ceiling of each platform, boards that show the next trains. The wires hang from the roof, so no mast stands between the tracks.
 - What it does to the street: shade and noise under the deck, trains level with the windows of the first and second floors, and at City Centre stairs that take most of the footpath.
 
 ## Under the street

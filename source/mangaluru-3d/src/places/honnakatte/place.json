@@ -1,0 +1,4383 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "honnakatte",
+  "place": {
+    "id": "honnakatte",
+    "name": "Honnakatte, Surathkal",
+    "about": "NH 66 in Surathkal from Honnakatte junction 158 m to the north, both sides: two asphalt carriageways with a grass divider and double street lights, an auto stand, workshops, tiled houses and a marble hall on the west; a showroom, a new concrete strip under straw, a bus shelter, stalls under trees, a lane and a wall on the east.",
+    "status": "built",
+    "made": {
+      "by": "sharaj-shreyas",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-25"
+    },
+    "views": [
+      {
+        "id": "honnakatte",
+        "name": "Honnakatte junction",
+        "lon": 74.8053598,
+        "lat": 12.9680345,
+        "heading_deg": 342
+      },
+      {
+        "id": "honnakatte-stop",
+        "name": "Honnakatte, bus shelter",
+        "lon": 74.8052519,
+        "lat": 12.968621,
+        "heading_deg": 20
+      },
+      {
+        "id": "honnakatte-end",
+        "name": "Honnakatte, looking back",
+        "lon": 74.8050497,
+        "lat": 12.9693286,
+        "heading_deg": 165
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-n0",
+        "type": "street-view",
+        "title": "Street View, northbound side, 0 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6x4Pn4KuC8rITAqV149hfw&viewpoint=12.9679986,74.8053463&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          346
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n1",
+        "type": "street-view",
+        "title": "Street View, northbound side, 10 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2nqji3V9ZqZfoOtx7eR7rA&viewpoint=12.9680901,74.805314&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          346
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n2",
+        "type": "street-view",
+        "title": "Street View, northbound side, 30 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eG3T-ny1PJf6yd354O3ZbA&viewpoint=12.9682596,74.8052478&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n3",
+        "type": "street-view",
+        "title": "Street View, northbound side, 51 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lvUwWD6PbFHBud6556D5fw&viewpoint=12.9684297,74.8051817&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          343,
+          76
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n4",
+        "type": "street-view",
+        "title": "Street View, northbound side, 61 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vj5TG28Wmr2M4krmGmXj7A&viewpoint=12.9685168,74.8051498&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n5",
+        "type": "street-view",
+        "title": "Street View, northbound side, 81 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9jlySoja0Ka2Br7jnGyvsQ&viewpoint=12.9686895,74.8050884&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          165
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n6",
+        "type": "street-view",
+        "title": "Street View, northbound side, 101 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ErJuTCTOhT-kU-6ZhTurwA&viewpoint=12.9688671,74.8050352&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          345,
+          230
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n7",
+        "type": "street-view",
+        "title": "Street View, northbound side, 112 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XY5xp9W6yriNtM30S3iPrw&viewpoint=12.9689611,74.8049998&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n8",
+        "type": "street-view",
+        "title": "Street View, northbound side, 132 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rNjUHJZLbI6vAmgeM_r60w&viewpoint=12.9691369,74.8049361&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n9",
+        "type": "street-view",
+        "title": "Street View, northbound side, 152 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Unj_yTDdOkB8dokisJw1JA&viewpoint=12.9693122,74.8048947&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-n10",
+        "type": "street-view",
+        "title": "Street View, northbound side, 162 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BCQPdLTpzv5mVa-Zv5C-AA&viewpoint=12.969398,74.804878&heading=256&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s0",
+        "type": "street-view",
+        "title": "Street View, southbound side, 2 m before the start of the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=x1BVDtSb2TFKKuVgS5MYsA&viewpoint=12.9680377,74.8055093&heading=346&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          346
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s1",
+        "type": "street-view",
+        "title": "Street View, southbound side, 16 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bVU-Gjsxk4IwqimAbBQi5g&viewpoint=12.9681803,74.8054228&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          20
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s2",
+        "type": "street-view",
+        "title": "Street View, southbound side, 26 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xGy3AFJrFGiXHDtnK9_qWA&viewpoint=12.9682639,74.805388&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s3",
+        "type": "street-view",
+        "title": "Street View, southbound side, 46 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uiOq2hIgrThkkij0q6C7gw&viewpoint=12.968436,74.8053264&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          343
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s4",
+        "type": "street-view",
+        "title": "Street View, southbound side, 65 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oaytPCudq2jksvEJQCBkYQ&viewpoint=12.9686006,74.8052636&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s5",
+        "type": "street-view",
+        "title": "Street View, southbound side, 87 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t5PHKOSFFP_zApONMAm4xQ&viewpoint=12.9687788,74.8052025&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          165
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s6",
+        "type": "street-view",
+        "title": "Street View, southbound side, 106 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V05_cMYWN70-_PcwhFE2bA&viewpoint=12.9689525,74.8051538&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          346,
+          256
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s7",
+        "type": "street-view",
+        "title": "Street View, southbound side, 126 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hm9XVfG47yXhUvJ4KyiEMA&viewpoint=12.9691255,74.8051062&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76,
+          166,
+          100
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s8",
+        "type": "street-view",
+        "title": "Street View, southbound side, 137 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ogX2zjHHVkOefdzh4cWLmw&viewpoint=12.9692167,74.8050854&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-s9",
+        "type": "street-view",
+        "title": "Street View, southbound side, 156 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NnaOAKb2lPuya1heLBghFw&viewpoint=12.9693869,74.8050466&heading=76&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          76
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "aerial",
+        "type": "map",
+        "title": "Aerial picture in Google Maps, used for the depth of houses and to check the line of the road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@12.96875,74.80518,102m/data=!3m1!1e3",
+        "date_looked": "2026-12-25",
+        "licence": "Only positions were read; no picture is kept. The date of the picture is not shown. It is older than Street View of November 2025: the new concrete strip is missing. Its points were moved 4.6 m east and 1.5 m south to fit Street View."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "yes",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture of this stretch at night or in rain was looked at. Backs and depths of the buildings, most tree species, the far part of the lane and of Vidya Nagar Road are open. The south-west corner (shops before the start) belongs to the next stretch."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8054126,
+            12.9680243
+          ],
+          [
+            74.80536,
+            12.9681672
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "honnakatte-1",
+        "name": "NH 66",
+        "kind": "road",
+        "surface": "asphalt",
+        "width_left_m": 9.6,
+        "width_right_m": 9.2,
+        "line_heights_m": [
+          -15.6,
+          -15.6
+        ],
+        "basis_line": "measured",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-n0",
+          "sv-n1",
+          "sv-s0",
+          "sv-s1"
+        ],
+        "note": "The junction with Vidya Nagar Road, no divider. Heights: the altitude in Street View is 25 or 26 m, whole metres only; minus 41. The road is level to the eye."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.80536,
+            12.9681672
+          ],
+          [
+            74.8053532,
+            12.9681859
+          ],
+          [
+            74.8052562,
+            12.9684495
+          ],
+          [
+            74.8051715,
+            12.96868
+          ],
+          [
+            74.8051095,
+            12.9688778
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "honnakatte-2",
+        "name": "NH 66",
+        "kind": "road",
+        "surface": "asphalt",
+        "width_left_m": 9.7,
+        "width_right_m": 9.1,
+        "line_heights_m": [
+          -15.6,
+          -15.6,
+          -15.6,
+          -15.6,
+          -15.6
+        ],
+        "basis_line": "measured",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-n1",
+          "sv-n2",
+          "sv-n3",
+          "sv-n4",
+          "sv-n5",
+          "sv-s2",
+          "sv-s3",
+          "sv-s4",
+          "sv-s5"
+        ],
+        "note": "Drawn as one road along the middle of its divider. The line runs through the lamp posts, each sighted from two or three positions. Heights: the altitude in Street View is 25 or 26 m, whole metres only; minus 41. The road is level to the eye."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8051095,
+            12.9688778
+          ],
+          [
+            74.8050914,
+            12.9689357
+          ],
+          [
+            74.8050325,
+            12.9691496
+          ],
+          [
+            74.804974,
+            12.9693849
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "honnakatte-3",
+        "name": "NH 66",
+        "kind": "road",
+        "surface": "asphalt",
+        "width_left_m": 10.6,
+        "width_right_m": 9.3,
+        "line_heights_m": [
+          -15.6,
+          -15.6,
+          -15.6,
+          -15.6
+        ],
+        "basis_line": "measured",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-n7",
+          "sv-n8",
+          "sv-n9",
+          "sv-s6",
+          "sv-s7",
+          "sv-s8",
+          "sv-s9"
+        ],
+        "note": "The west edge runs out into the earth and moves a little outwards from here. Heights: the altitude in Street View is 25 or 26 m, whole metres only; minus 41. The road is level to the eye."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8054735,
+            12.9681036
+          ],
+          [
+            74.8055876,
+            12.9681344
+          ],
+          [
+            74.8057105,
+            12.968173
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "honnakatte-vidya",
+        "name": "Vidya Nagar Road",
+        "kind": "road",
+        "surface": "worn",
+        "width_left_m": 4.3,
+        "width_right_m": 4.6,
+        "line_heights_m": [
+          -15.6,
+          -15.6,
+          -15.6
+        ],
+        "basis_line": "mapped",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-s0",
+          "sv-s1",
+          "aerial"
+        ],
+        "note": "Only its mouth, so that the junction does not end in the air. Old grey surface. Line from the aerial picture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8051244,
+            12.9691383
+          ],
+          [
+            74.8051859,
+            12.9691471
+          ],
+          [
+            74.8052777,
+            12.9691602
+          ],
+          [
+            74.8053705,
+            12.9691698
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "honnakatte-lane",
+        "name": "Lane east of NH 66",
+        "kind": "lane",
+        "surface": "worn",
+        "width_left_m": 2.3,
+        "width_right_m": 2.3,
+        "line_heights_m": [
+          -15.6,
+          -15.6,
+          -15.6,
+          -15.6
+        ],
+        "basis_line": "estimated",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ],
+        "note": "Unpaved lane of red earth; a gate closes a yard at its far end."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8053591,
+            12.9681698
+          ],
+          [
+            74.8051095,
+            12.9688778
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "crossings-and-dividers",
+        "kind": "divider-kerb",
+        "road": "honnakatte-2",
+        "width_m": 1.3,
+        "height_m": 0.25,
+        "paint": "plain",
+        "basis_position": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-s5",
+          "sv-s6"
+        ],
+        "note": "Plain worn kerb, earth and mown grass between, a few low bushes. The south end stands 2 m before the first lamp. Drawn 1.3 m wide."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8051095,
+            12.9688778
+          ],
+          [
+            74.804974,
+            12.9693849
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "crossings-and-dividers",
+        "kind": "divider-kerb",
+        "road": "honnakatte-3",
+        "width_m": 1.3,
+        "height_m": 0.25,
+        "paint": "plain",
+        "basis_position": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-s6",
+          "sv-s7"
+        ],
+        "note": "Plain worn kerb with mown grass. No gap in this stretch."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053532,
+          12.9681859
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.6,
+        "heads": 2,
+        "arm_deg": 70,
+        "basis_position": "measured",
+        "basis_height": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n0",
+          "sv-n1",
+          "sv-s0"
+        ],
+        "note": "First post on the divider, at the junction. Cameras hang on it. One arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8051715,
+          12.96868
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.6,
+        "heads": 2,
+        "arm_deg": 73,
+        "basis_position": "measured",
+        "basis_height": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-s3",
+          "sv-s5"
+        ],
+        "note": "The next post to the south is 58 m away: the one that would stand between is missing. One arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050914,
+          12.9689357
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.6,
+        "heads": 2,
+        "arm_deg": 75,
+        "basis_position": "measured",
+        "basis_height": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-s3",
+          "sv-s7"
+        ],
+        "note": "29 m from the last one. One arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050325,
+          12.9691496
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.6,
+        "heads": 2,
+        "arm_deg": 75,
+        "basis_position": "measured",
+        "basis_height": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-s6"
+        ],
+        "note": "25 m from the last one. One arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052994,
+          12.9679805
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n0",
+          "sv-n1"
+        ],
+        "note": "Concrete post before the shops at the auto stand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8051503,
+          12.9681968
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n2"
+        ],
+        "note": "Dark post with insulators beside the yellow gate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049913,
+          12.9685172
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n4",
+          "sv-n3"
+        ],
+        "note": "Behind the building with the shutters"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049767,
+          12.9686024
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5",
+          "sv-n3"
+        ],
+        "note": "Dark post before the tiled house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049226,
+          12.9689594
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 8.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7",
+          "sv-n6"
+        ],
+        "note": "Wholly covered by a creeper"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.804852,
+          12.9693074
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 9.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9",
+          "sv-n8"
+        ],
+        "note": "West post of a double pole with crossed steel between"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048476,
+          12.9693249
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 9.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9",
+          "sv-n8"
+        ],
+        "note": "East post of the double pole"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805529,
+          12.9682857
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.3,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2"
+        ],
+        "note": "Behind the blue kiosk; a lamp hangs on it. Many wires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054635,
+          12.9684345
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s3",
+          "sv-s5"
+        ],
+        "note": "One of two poles close together before the tile showroom"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053342,
+          12.9688283
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ],
+        "note": "Behind the bus shelter, thin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052383,
+          12.9691404
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 7.8,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ],
+        "note": "At the lane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052513,
+          12.9693377
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "steel",
+        "height_m": 11,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8",
+          "sv-s7"
+        ],
+        "note": "Double pole with a transformer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050336,
+          12.9686431
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.81,
+        "height_m": 7.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5",
+          "sv-n3"
+        ],
+        "note": "Large leaves, half bare in November; two trees close together."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805048,
+          12.9686588
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.75,
+        "height_m": 7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049721,
+          12.9688118
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n6"
+        ],
+        "note": "Large oval leaves; the stem stands in the ditch before the oil shop."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049208,
+          12.9688493
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-n7"
+        ],
+        "note": "Edge of a thicket."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048819,
+          12.9688659
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048457,
+          12.9688922
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.804873,
+          12.9688018
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048608,
+          12.9687177
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5",
+          "sv-n6"
+        ],
+        "note": "Behind the tiled house; more stand further back."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048649,
+          12.9686433
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048927,
+          12.9685323
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049059,
+          12.9688988
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.54,
+        "height_m": 7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7"
+        ],
+        "note": "Young coconut palm, its leaves almost reach the ground."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050058,
+          12.9680918
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.69,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049763,
+          12.9679853
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.85,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049449,
+          12.9680174
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.88,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8046397,
+          12.9691654
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.69,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.804807,
+          12.9693394
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9",
+          "sv-n10"
+        ],
+        "note": "Mango: dense dark crown, long hanging leaves."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805471,
+          12.9682651
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 0.8,
+        "height_m": 10.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2"
+        ],
+        "note": "Cut back hard: two bare forks with a few leaves, a fuller part on the north side."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805455,
+          12.9683431
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2"
+        ],
+        "note": "Mango: dense round crown, dark long leaves."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054773,
+          12.9683971
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054688,
+          12.9684229
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.54,
+        "height_m": 7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s3"
+        ],
+        "note": "Short coconut palm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053948,
+          12.9685361
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s4",
+          "sv-s3"
+        ],
+        "note": "Orchid or fern grows on the stem."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053697,
+          12.9686098
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s4",
+          "sv-s3"
+        ],
+        "note": "Pale stem of several strands, open crown."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053554,
+          12.9686326
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s4",
+          "sv-s3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052993,
+          12.9689181
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052806,
+          12.9689531
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.29,
+        "height_m": 12,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s6",
+          "sv-s7"
+        ],
+        "note": "The tallest here, straight stem before the stalls."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052521,
+          12.9690176
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s6"
+        ],
+        "note": "Large leaves."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052293,
+          12.9690519
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.86,
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s6"
+        ],
+        "note": "Large pale green leaves."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8052543,
+          12.9690894
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.29,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7"
+        ],
+        "note": "High dense crown over the parked motorcycles."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054153,
+          12.9688708
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.92,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5",
+          "sv-s6"
+        ],
+        "note": "Leans to the north."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8055566,
+          12.9688661
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.88,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8055647,
+          12.9689631
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.92,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8056319,
+          12.9688131
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.88,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8056671,
+          12.9683605
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 1.0,
+        "height_m": 13,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s0",
+          "sv-s1",
+          "sv-s2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8056037,
+          12.9683995
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.92,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054523,
+          12.9692196
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.92,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054561,
+          12.969171
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.88,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805474,
+          12.9692812
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.77,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053892,
+          12.9692235
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.81,
+        "height_m": 7.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ],
+        "note": "Mango in the yard behind the gate."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053901,
+          12.9692751
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.81,
+        "height_m": 7.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050849,
+          12.9679564
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1"
+        ],
+        "note": "Seen through the frame of the auto stand."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050106,
+          12.9681319
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.62,
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1",
+          "sv-n2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8049353,
+          12.9679371
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.85,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8050454,
+          12.967904
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.86,
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n0"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048777,
+          12.9680138
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.77,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048942,
+          12.9684751
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-n4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048344,
+          12.9685868
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8047978,
+          12.9687649
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8048026,
+          12.968842
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-n7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8047733,
+          12.9689123
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7"
+        ],
+        "note": "Over the gate."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8046615,
+          12.968937
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7",
+          "sv-n8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8047447,
+          12.9691626
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.75,
+        "height_m": 7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n8",
+          "sv-n9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8046969,
+          12.9692023
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8047129,
+          12.9692527
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.81,
+        "height_m": 7.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8045862,
+          12.9691898
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.69,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n8",
+          "sv-n9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8045585,
+          12.9692251
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.73,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8055674,
+          12.968893
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054997,
+          12.9689861
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5",
+          "sv-s6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054482,
+          12.9690273
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.77,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054606,
+          12.9690504
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.97,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s6",
+          "sv-s7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054135,
+          12.9691868
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.81,
+        "height_m": 7.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054246,
+          12.9692508
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.86,
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ],
+        "note": "Mango trees stand close behind the yard, one dark line."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054104,
+          12.9693079
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.86,
+        "height_m": 8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054297,
+          12.9693451
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8055205,
+          12.9692489
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 1.0,
+        "height_m": 13,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8055078,
+          12.9693358
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.96,
+        "height_m": 12.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8054635,
+          12.9693997
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.85,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8053877,
+          12.9694374
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.81,
+        "height_m": 10.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.805398,
+          12.9694724
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.81,
+        "height_m": 10.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8051446,
+          12.9693281
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 0.53,
+        "height_m": 4.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8",
+          "sv-s9"
+        ],
+        "note": "Young trees and creepers stand close behind the wall; three stand here for all."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8051438,
+          12.9693697
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 0.55,
+        "height_m": 5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8051261,
+          12.9694027
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 0.51,
+        "height_m": 4.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.805066,
+            12.9683649
+          ],
+          [
+            74.8050491,
+            12.9684108
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 0.95,
+        "thickness_m": 0.25,
+        "material": "concrete",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-n4"
+        ],
+        "note": "Low wall with posts, banners hang on it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8050245,
+            12.9684828
+          ],
+          [
+            74.8050162,
+            12.968527
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1,
+        "thickness_m": 0.25,
+        "material": "concrete",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n4"
+        ],
+        "note": "Pierced blocks between posts"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8049039,
+            12.9691672
+          ],
+          [
+            74.8048702,
+            12.969295
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 0.55,
+        "thickness_m": 0.35,
+        "material": "concrete",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n8"
+        ],
+        "note": "Parapet over the stream and along the wild plot"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8048314,
+            12.9691573
+          ],
+          [
+            74.8046919,
+            12.9691462
+          ],
+          [
+            74.8045622,
+            12.9691338
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1.9,
+        "thickness_m": 0.25,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n8"
+        ],
+        "note": "Green and grey boundary wall along the stream"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8047462,
+            12.969256
+          ],
+          [
+            74.8047234,
+            12.969325
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1.6,
+        "thickness_m": 0.25,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n9",
+          "sv-n10"
+        ],
+        "note": "Green wall with red posts behind the wild plot"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.80514,
+            12.9691864
+          ],
+          [
+            74.8051098,
+            12.9692965
+          ],
+          [
+            74.8050796,
+            12.9694102
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 0.78,
+        "thickness_m": 0.38,
+        "material": "concrete",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8",
+          "sv-s9"
+        ],
+        "note": "Parapet at the road, old yellow and black paint nearly gone. It ends at the lane."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8052713,
+            12.9691904
+          ],
+          [
+            74.8053841,
+            12.9692071
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1.35,
+        "thickness_m": 0.25,
+        "material": "laterite",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8"
+        ],
+        "note": "Along the lane, plants grow over it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.805264,
+            12.9692217
+          ],
+          [
+            74.8052494,
+            12.9692917
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "fence",
+        "height_m": 1.15,
+        "thickness_m": 0.05,
+        "material": "steel",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s8",
+          "sv-s7"
+        ],
+        "note": "Rusty gate and fence of a yard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052947,
+              12.9679826
+            ],
+            [
+              74.8052322,
+              12.9681527
+            ],
+            [
+              74.8051767,
+              12.9681331
+            ],
+            [
+              74.8052392,
+              12.967963
+            ],
+            [
+              74.8052947,
+              12.9679826
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "parking-lot",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n0",
+          "sv-n1"
+        ],
+        "note": "Autorickshaw stand under a steel frame"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052641,
+              12.9681698
+            ],
+            [
+              74.8052338,
+              12.9682494
+            ],
+            [
+              74.8051107,
+              12.9682058
+            ],
+            [
+              74.8051436,
+              12.9681271
+            ],
+            [
+              74.8052641,
+              12.9681698
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n2"
+        ],
+        "note": "Way in to the yellow gate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8051819,
+              12.9683905
+            ],
+            [
+              74.8051619,
+              12.968445
+            ],
+            [
+              74.8050461,
+              12.9684136
+            ],
+            [
+              74.8050588,
+              12.968347
+            ],
+            [
+              74.8051819,
+              12.9683905
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n3"
+        ],
+        "note": "Way in to the workshop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8050764,
+              12.9686787
+            ],
+            [
+              74.8050372,
+              12.968804
+            ],
+            [
+              74.8049541,
+              12.9687648
+            ],
+            [
+              74.8049892,
+              12.9686524
+            ],
+            [
+              74.8050764,
+              12.9686787
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n5"
+        ],
+        "note": "Bare earth before the tiled house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8049776,
+              12.9689815
+            ],
+            [
+              74.8049449,
+              12.9691001
+            ],
+            [
+              74.8048373,
+              12.969096
+            ],
+            [
+              74.8048832,
+              12.9689639
+            ],
+            [
+              74.8049776,
+              12.9689815
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "worn",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-n7",
+          "sv-n8",
+          "aerial"
+        ],
+        "note": "Gravel and grey dust before the marble hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8053901,
+              12.9684104
+            ],
+            [
+              74.8055423,
+              12.9684412
+            ],
+            [
+              74.8054613,
+              12.9686615
+            ],
+            [
+              74.8053227,
+              12.9686124
+            ],
+            [
+              74.8053901,
+              12.9684104
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "worn",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-s3",
+          "sv-s4"
+        ],
+        "note": "Pale worn ground up to the steps of the showroom"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8051018,
+              12.9682248
+            ],
+            [
+              74.8050537,
+              12.9683557
+            ],
+            [
+              74.8049453,
+              12.9683174
+            ],
+            [
+              74.8049935,
+              12.9681864
+            ],
+            [
+              74.8051018,
+              12.9682248
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkpink",
+        "name": "Pink building of three floors with two phone masts",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 4.2,
+        "floor_height_m": 3.3,
+        "height_m": 11.8,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n1",
+          "sv-n2",
+          "sv-n3",
+          "aerial"
+        ],
+        "note": "Workshops in the ground floor. The masts reach about 25 m above the road."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8050308,
+              12.9684178
+            ],
+            [
+              74.8049999,
+              12.968502
+            ],
+            [
+              74.8048959,
+              12.9684652
+            ],
+            [
+              74.8049268,
+              12.968381
+            ],
+            [
+              74.8050308,
+              12.9684178
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkvig",
+        "name": "Pink building of three floors with roller shutters on two of them",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 3.3,
+        "floor_height_m": 3,
+        "height_m": 9.4,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-n4",
+          "aerial"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8050102,
+              12.9685325
+            ],
+            [
+              74.8049949,
+              12.9685954
+            ],
+            [
+              74.8049169,
+              12.9685677
+            ],
+            [
+              74.8049322,
+              12.9685049
+            ],
+            [
+              74.8050102,
+              12.9685325
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkshut",
+        "name": "Low shed with a shutter shop",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 4.2,
+        "floor_height_m": 3,
+        "height_m": 4.2,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n3",
+          "sv-n4",
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8049906,
+              12.9686358
+            ],
+            [
+              74.8049711,
+              12.968698
+            ],
+            [
+              74.8049006,
+              12.9686768
+            ],
+            [
+              74.8049201,
+              12.9686146
+            ],
+            [
+              74.8049906,
+              12.9686358
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hktile",
+        "name": "Old tiled house in red and pink",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.4,
+        "floor_height_m": 3,
+        "height_m": 4.1,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n5",
+          "sv-n6"
+        ],
+        "note": "Its eave hangs at 2.2 m."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8049691,
+              12.9687012
+            ],
+            [
+              74.8049513,
+              12.9687582
+            ],
+            [
+              74.8048676,
+              12.968733
+            ],
+            [
+              74.8048855,
+              12.968676
+            ],
+            [
+              74.8049691,
+              12.9687012
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkgrille",
+        "name": "Shop with a black grille before a white tiled house",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 3,
+        "height_m": 5.4,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n5",
+          "sv-n6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.804949,
+              12.9687623
+            ],
+            [
+              74.8049352,
+              12.9688064
+            ],
+            [
+              74.8048868,
+              12.9687918
+            ],
+            [
+              74.8049006,
+              12.9687477
+            ],
+            [
+              74.804949,
+              12.9687623
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkoil",
+        "name": "Oil shop under a low sheet roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.7,
+        "floor_height_m": 3,
+        "height_m": 3,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-n5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8048485,
+              12.9687878
+            ],
+            [
+              74.8048382,
+              12.9688206
+            ],
+            [
+              74.804803,
+              12.96881
+            ],
+            [
+              74.8048133,
+              12.9687772
+            ],
+            [
+              74.8048485,
+              12.9687878
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkblue",
+        "name": "Small blue house among trees",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.4,
+        "floor_height_m": 3,
+        "height_m": 2.7,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8048834,
+              12.968963
+            ],
+            [
+              74.8048237,
+              12.969135
+            ],
+            [
+              74.8046715,
+              12.9690986
+            ],
+            [
+              74.8047322,
+              12.968923
+            ],
+            [
+              74.8048834,
+              12.968963
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkmarble",
+        "name": "Marble hall, open to the road",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 6.1,
+        "floor_height_m": 3,
+        "height_m": 6.1,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-n6",
+          "sv-n7",
+          "sv-n8",
+          "aerial"
+        ],
+        "note": "A steel hall without a front wall; a white office stands in its south corner."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8054693,
+              12.9686451
+            ],
+            [
+              74.8055441,
+              12.9684419
+            ],
+            [
+              74.8056914,
+              12.968494
+            ],
+            [
+              74.8056167,
+              12.9686973
+            ],
+            [
+              74.8054693,
+              12.9686451
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkshowroom",
+        "name": "Dark grey showroom for tiles and kitchens",
+        "kind": "building",
+        "storeys": 2,
+        "ground_floor_height_m": 5.2,
+        "floor_height_m": 5.4,
+        "height_m": 10.7,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2",
+          "sv-s3",
+          "sv-s4",
+          "aerial"
+        ],
+        "note": "A row of wide shutters behind steps, glass above. Closed in the picture. A sheet hall stands behind."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8055477,
+              12.9683096
+            ],
+            [
+              74.8056309,
+              12.9682669
+            ],
+            [
+              74.8056604,
+              12.9683226
+            ],
+            [
+              74.8055772,
+              12.9683652
+            ],
+            [
+              74.8055477,
+              12.9683096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkcorner",
+        "name": "Row of small shops on Vidya Nagar Road",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 3,
+        "height_m": 3.9,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s0",
+          "sv-s1",
+          "sv-s2"
+        ],
+        "note": "Stands aslant to both roads and looks at the junction."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8056144,
+              12.968461
+            ],
+            [
+              74.8056488,
+              12.9683675
+            ],
+            [
+              74.8057442,
+              12.9684012
+            ],
+            [
+              74.8057098,
+              12.9684947
+            ],
+            [
+              74.8056144,
+              12.968461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkhome",
+        "name": "House of two floors behind the small shops",
+        "kind": "building",
+        "storeys": 2,
+        "ground_floor_height_m": 3.7,
+        "floor_height_m": 3.4,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "balcony",
+          "roof": "overhang",
+          "wall": "#d8d2c4",
+          "trim": "#8f867a",
+          "bay": 3.4,
+          "old": 0.4
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s0",
+          "sv-s1",
+          "sv-s2"
+        ],
+        "note": "Only its upper floor can be seen."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8055035,
+              12.9682939
+            ],
+            [
+              74.8055169,
+              12.9682573
+            ],
+            [
+              74.8055386,
+              12.968265
+            ],
+            [
+              74.8055251,
+              12.9683016
+            ],
+            [
+              74.8055035,
+              12.9682939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkkiosk",
+        "name": "Blue sheet kiosk",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.7,
+        "floor_height_m": 3,
+        "height_m": 2.8,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s1",
+          "sv-s2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8055077,
+              12.9683598
+            ],
+            [
+              74.8055214,
+              12.9683224
+            ],
+            [
+              74.8055474,
+              12.9683316
+            ],
+            [
+              74.8055337,
+              12.968369
+            ],
+            [
+              74.8055077,
+              12.9683598
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkkiosk2",
+        "name": "Kiosk with a brown shutter",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.8,
+        "floor_height_m": 3,
+        "height_m": 2.9,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8053551,
+              12.9689216
+            ],
+            [
+              74.8053743,
+              12.9688603
+            ],
+            [
+              74.8054668,
+              12.9688882
+            ],
+            [
+              74.8054475,
+              12.9689495
+            ],
+            [
+              74.8053551,
+              12.9689216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkhotel",
+        "name": "Low pink eating house",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.5,
+        "floor_height_m": 3,
+        "height_m": 3.7,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s5",
+          "sv-s6",
+          "aerial"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8054059,
+              12.968867
+            ],
+            [
+              74.8054216,
+              12.9688169
+            ],
+            [
+              74.8054921,
+              12.9688381
+            ],
+            [
+              74.8054764,
+              12.9688883
+            ],
+            [
+              74.8054059,
+              12.968867
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkhotel2",
+        "name": "Pink wing with an outside stair behind the eating house",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 3,
+        "height_m": 5.2,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.805528,
+              12.9688282
+            ],
+            [
+              74.8055529,
+              12.9686784
+            ],
+            [
+              74.8056267,
+              12.9687042
+            ],
+            [
+              74.8056028,
+              12.9688507
+            ],
+            [
+              74.805528,
+              12.9688282
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkold",
+        "name": "Old white building of two floors under a rusty roof frame",
+        "kind": "building",
+        "storeys": 2,
+        "ground_floor_height_m": 3.9,
+        "floor_height_m": 3.6,
+        "height_m": 8.4,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "measured",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s4",
+          "sv-s5",
+          "sv-s6"
+        ],
+        "note": "Stained by rain. South end taken back by 1.5 m by the maintainers: it stood inside the showroom beside it."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052569,
+              12.9690105
+            ],
+            [
+              74.8052658,
+              12.9689789
+            ],
+            [
+              74.8052922,
+              12.9689869
+            ],
+            [
+              74.8052836,
+              12.9690176
+            ],
+            [
+              74.8052569,
+              12.9690105
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkstall",
+        "name": "Tea stall under a sheet roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.5,
+        "floor_height_m": 3,
+        "height_m": 2.7,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052766,
+              12.9689784
+            ],
+            [
+              74.805286,
+              12.9689481
+            ],
+            [
+              74.8053089,
+              12.968955
+            ],
+            [
+              74.8052995,
+              12.9689853
+            ],
+            [
+              74.8052766,
+              12.9689784
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkstall2",
+        "name": "Shed of rusty sheets",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.4,
+        "floor_height_m": 3,
+        "height_m": 2.5,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052906,
+              12.9689457
+            ],
+            [
+              74.8053036,
+              12.9689042
+            ],
+            [
+              74.8053301,
+              12.9689122
+            ],
+            [
+              74.8053171,
+              12.9689537
+            ],
+            [
+              74.8052906,
+              12.9689457
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkstall3",
+        "name": "Dark blue stall under a sheet roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.5,
+        "floor_height_m": 3,
+        "height_m": 2.6,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052475,
+              12.9690829
+            ],
+            [
+              74.8052614,
+              12.9690323
+            ],
+            [
+              74.8053023,
+              12.9690431
+            ],
+            [
+              74.8052884,
+              12.9690938
+            ],
+            [
+              74.8052475,
+              12.9690829
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkgarage",
+        "name": "Motorcycle garage in blue and yellow",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.8,
+        "floor_height_m": 3,
+        "height_m": 3,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s6",
+          "sv-s7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8053849,
+              12.9691521
+            ],
+            [
+              74.8054066,
+              12.9690736
+            ],
+            [
+              74.8054777,
+              12.9690924
+            ],
+            [
+              74.8054561,
+              12.969171
+            ],
+            [
+              74.8053849,
+              12.9691521
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkcream",
+        "name": "Cream house on the lane",
+        "kind": "building",
+        "storeys": 2,
+        "ground_floor_height_m": 3.3,
+        "floor_height_m": 3.1,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "balcony",
+          "roof": "flat",
+          "wall": "#ddd6bf",
+          "trim": "#8b8f86",
+          "bay": 3.2,
+          "old": 0.3
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s8"
+        ],
+        "note": "Half hidden by trees."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8052701,
+              12.9693767
+            ],
+            [
+              74.8052853,
+              12.9693152
+            ],
+            [
+              74.8053301,
+              12.9693259
+            ],
+            [
+              74.8053148,
+              12.9693874
+            ],
+            [
+              74.8052701,
+              12.9693767
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hkhut",
+        "name": "Old low house with a brown sheet roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.8,
+        "floor_height_m": 3,
+        "height_m": 3.2,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s7",
+          "sv-s8",
+          "sv-s9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8051353,
+              12.9696747
+            ],
+            [
+              74.8052271,
+              12.9693664
+            ],
+            [
+              74.8053059,
+              12.9693852
+            ],
+            [
+              74.8052105,
+              12.9696927
+            ],
+            [
+              74.8051353,
+              12.9696747
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "hklong",
+        "name": "Long low hall behind the thicket",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 4,
+        "floor_height_m": 3,
+        "height_m": 4.6,
+        "basis_front": "mapped",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-s9",
+          "aerial"
+        ],
+        "note": "Only the edge of its roof can be seen; its length is from the aerial picture."
+      }
+    }
+  ]
+}
